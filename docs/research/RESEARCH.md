@@ -194,4 +194,14 @@ SkyLyn 依赖宿主暴露真实且合法的观察与操作接口。
 
 ---
 
-引用方式与许可见 [CITATION.md](CITATION.md) 及 [LICENSE](LICENSE)。
+引用方式与许可见 [CITATION.md](CITATION.md) 及 [LICENSE](../../LICENSE)。
+
+
+## 9. 后续研究路线（2026-12-20）
+
+本轮研究内容统一由 [RESEARCH-INDEX](RESEARCH-INDEX.md) 导航，含 RM-001–011、Q01–Q63 答复及原则编号。文献入口见 [RELATED-WORK](RELATED-WORK.md)，形式化模型与随机化实验路线见 [TR-001](TR-001-形式化验证与实证研究体系.md)。本文既有 H1–H6 仍是 `RESEARCH:H*` 工作假设；不与 CONFORMANCE 的同名假设混用。新增研究不构成新的 MUST 或实际实现验收。
+
+
+## 10. v2.0 统一开发基线
+
+[ARCHITECTURE](../../ARCHITECTURE.md) 及六份配套文档已收口 Q01–Q63；[V2-MIGRATION](V2-MIGRATION.md) 记录版本变化。研究假设仍待检验。先验证 VERA20K、Minecraft、SC2，再抽离通用库。公平条件与完整候选、截止期限见 RM-011；真实宿主验收仍 UNTESTED。

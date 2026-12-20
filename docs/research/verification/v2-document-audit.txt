@@ -1,0 +1,30 @@
+SkyLyn v2.0 documentation integration audit
+Date: 2026-12-20
+Input archive: skylyn-research-RM010-2026-12-20.zip
+Input SHA-256: 2b5a9f43c330b5651bd520c067427935cfbd89b135e14d4171790a5a01925526
+
+Checks:
+- 7 current root specification/reference documents present; SHA-256 recorded in PROVENANCE.
+- Original 4 v1.0 documents byte-identical to archived originals.
+- Original .git file contents preserved; no commit or push.
+- 11 research memoranda present.
+- Q01–Q63 indexed.
+- 38 original invariant IDs retained; 21 added; 59 total.
+- All new invariant IDs appear in CONFORMANCE.
+- Modified/new Markdown code fences and local inline file links checked.
+- No original files removed.
+
+Re-run of existing finite-state authority model:
+Python 3.13.5
+Exit: 0
+Finite authority model; MAX_EPOCH=2; one pending result.
+none: states=9; violation=True; valid_admission=True
+  counterexample: start analysis -> toggle authority -> deliver result: admit
+boolean: states=8; violation=True; valid_admission=True
+  counterexample: start analysis -> toggle authority -> toggle authority -> deliver result: admit
+epoch: states=7; violation=False; valid_admission=True
+Model expectations satisfied. No claim about a host implementation.
+
+Limitations: documentation/static checks and a bounded abstract model only.
+No domain implementation, C0/C1/C2 conformance certification, game performance,
+native/WASM migration or new scenario tests performed. English translations pending.

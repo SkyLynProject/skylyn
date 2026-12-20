@@ -1,33 +1,27 @@
-# SkyLyn 主仓库文档索引
+# SkyLyn 文档索引 / Documentation
 
-主仓库保存跨游戏设计、研究论证、论文准备与项目关联。根目录保留治理/冻结基线文件，其余文档按主题归入 `docs/` 子目录。
+当前统一开发基线：**v2.0 · 2026-12-20**。Q01–Q63 已整理，旧 v1.0 保留原文。规范不是实际实现认证。
 
-## 根目录（治理与冻结基线）
+## 现行规范 / Current specification
 
-| 文件 | 说明 |
+| 文档 | 定位 |
 |---|---|
-| `README.md` | 项目总览、五层架构、文档导航（双语政策见 AGENTS.md） |
-| `PROJECTS.md` | 关联仓库索引：实现项目、远端地址与链接维护约定 |
-| `AGENTS.md` | 仓库工作规范（拟议，双语） |
-| `LICENSE` | 研究文本许可（CC BY-SA 4.0；logo 与商标另有声明） |
-| `ARCHITECTURE.md` | **冻结 v1.0**：五职责、行动权限、协作原则（SHA 见 PROVENANCE） |
-| `CONTRACTS.md` | **冻结 v1.0**：层间交互、任务、权限、运行时反馈契约 |
-| `INVARIANTS.md` | **冻结 v1.0**：不可违反的架构不变量 |
-| `CONFORMANCE.md` | **冻结 v1.0**：符合性场景、验证等级、实验计划 |
-| `PROVENANCE.md` | 冻结文档来源、SHA-256 与版本层次说明 |
+| [ARCHITECTURE](../ARCHITECTURE.md) | 总体架构与五层权责（规范性） |
+| [CONTRACTS](../CONTRACTS.md) | 行为与运行契约（规范性） |
+| [INVARIANTS](../INVARIANTS.md) | MUST 检查表（规范性） |
+| [INTERACTION](../INTERACTION.md) | 交互接口、宿主、迁移及公平（规范性） |
+| [L0-SDK](../L0-SDK.md) | L0 工具、候选、时效及规则更新（规范性） |
+| [REFERENCE](../REFERENCE.md) | 工程参考与场景（informative） |
+| [CONFORMANCE](../CONFORMANCE.md) | 验收及研究证据（验收要求与计划） |
 
-## docs/
+## 研究、版本与治理
 
-| 路径 | 说明 |
-|---|---|
-| `research/` | 研究纲领与论文准备（MANIFESTO / RESEARCH / CITATION） |
-| `policy/` | 名称与标识使用政策（TRADEMARKS） |
-| `proposals/` | 拟议治理与标准化研究报告（含实现材料） |
+- [V2-MIGRATION](research/V2-MIGRATION.md)：v1.0 → v2.0 语义及不变量映射。
+- [研究索引](research/RESEARCH-INDEX.md)：RM-001–011、Q01–Q63、原则及场景。
+- [TR-001](research/TR-001-形式化验证与实证研究体系.md)：有限状态模型、随机化及真实宿主研究。
+- [相关文献](research/RELATED-WORK.md)、[研究纲领](research/MANIFESTO.md)、[RESEARCH](research/RESEARCH.md)、[引用](research/CITATION.md)。
+- [v1.0 原始归档](archive/v1.0/README.md)：冻结四件套，逐字节保存。
+- [历史后续设计提案](proposals/post-v1.0-design-clarifications.md)：已被 v2.0 取代；保留来源。
+- [README](../README.md)、[AGENTS](../AGENTS.md)、[PROJECTS](../PROJECTS.md)、[PROVENANCE](../PROVENANCE.md)、[LICENSE](../LICENSE)、[商标及标识](policy/TRADEMARKS.md)。
 
-## 阅读顺序建议
-
-1. `README.md` 了解项目定位与五层架构；
-2. `PROJECTS.md` 了解各独立实现仓库及其远端地址；
-3. `MANIFESTO.md`（研究纲领 v0.1）理解设计动机；
-4. 冻结四件套（ARCHITECTURE/CONTRACTS/INVARIANTS/CONFORMANCE）作为实现验收基线；
-5. 需要引用或治理细节时查阅 `docs/` 下对应子目录。
+开发者先阅读七份根目录规范、迁移说明，再查相关 RM。按实际运行路径映射、修复与验证；不要求逐份重读历史问答或提前实现全部扩展。当前中文为权威文本，英文全文待译。

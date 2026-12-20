@@ -1,0 +1,12 @@
+2026-12-20
+Python 3.13.5
+Command: python docs/research/verification/authority_model.py
+Exit: 0
+
+Finite authority model; MAX_EPOCH=2; one pending result.
+none: states=9; violation=True; valid_admission=True
+  counterexample: start analysis -> toggle authority -> deliver result: admit
+boolean: states=8; violation=True; valid_admission=True
+  counterexample: start analysis -> toggle authority -> toggle authority -> deliver result: admit
+epoch: states=7; violation=False; valid_admission=True
+Model expectations satisfied. No claim about a host implementation.

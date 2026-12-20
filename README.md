@@ -38,6 +38,10 @@ L2 不决定每个实体的微观路线；L3 不把队友的能力当作自己�
 
 **完整文档导航见 [docs/README.md](docs/README.md)。**
 
+**当前开发基线：SkyLyn v2.0（2026-12-20）**  
+Q01–Q63 的设计方向已收口。请首先阅读 [统一规范](ARCHITECTURE.md)、[工程参考](REFERENCE.md) 与 [版本迁移](docs/research/V2-MIGRATION.md)。  
+研究资料：[RM-001–011 与问题索引](docs/research/RESEARCH-INDEX.md) · [相关文献](docs/research/RELATED-WORK.md) · [TR-001](docs/research/TR-001-形式化验证与实证研究体系.md)。v2.0 是设计基线，不是实测认证。
+
 ## 研究主仓库
 
 本仓库只保存跨游戏设计、研究论证、论文准备和项目关联。
@@ -53,15 +57,21 @@ L2 不决定每个实体的微观路线；L3 不把队友的能力当作自己�
 - [LICENSE](LICENSE)：研究文本许可。
 - [TRADEMARKS.md](docs/policy/TRADEMARKS.md)：项目名称与标识使用政策。
 
-**架构规范 v1.0（核心设计冻结基线）** — 回答「工程上冻结哪些原则、如何验收」：
+**架构规范 v2.0（当前统一开发基线）** — 回答「工程上必须遵守什么、如何验收」：
 
-- [ARCHITECTURE.md](ARCHITECTURE.md)：五职责、行动权限与协作原则的冻结规范（MUST/SHOULD/MAY）。
-- [CONTRACTS.md](CONTRACTS.md)：层间交互、任务、权限、运行时反馈的工程化契约。
-- [INVARIANTS.md](INVARIANTS.md)：不可违反的架构不变量（审查检查表）。
-- [CONFORMANCE.md](CONFORMANCE.md)：符合性场景、验证等级（C0–C2/E1–E2）与实验计划。
-- [PROVENANCE.md](PROVENANCE.md)：外来文档入库来源与版本层次说明。
+| 文档 | 作用 |
+|---|---|
+| [ARCHITECTURE](ARCHITECTURE.md) | 宗旨、五层权责、持续发展与异步 |
+| [CONTRACTS](CONTRACTS.md) | 委托、任务、OA、协作、生命周期 |
+| [INVARIANTS](INVARIANTS.md) | 强制行为不变量 |
+| [INTERACTION](INTERACTION.md) | 宿主交互、迁移、标准公平及非对称配置 |
+| [L0-SDK](L0-SDK.md) | 规则解释、候选、妥协、时效及经验契约 |
+| [REFERENCE](REFERENCE.md) | 非强制工程参考、数据类型与场景 |
+| [CONFORMANCE](CONFORMANCE.md) | 验收、形式化及实证评价 |
 
-> v1.0 是 v0.1 纲领的下游工程细化，不是对当前代码的符合性认证；CONFORMANCE 中的验收仍为待执行计划。
+[历史 v1.0](docs/archive/v1.0/README.md) 四份原文完整归档，哈希见 [PROVENANCE](PROVENANCE.md)；[版本迁移说明](docs/research/V2-MIGRATION.md) 记录语义变化。当前规范为中文权威文本，英文完整译文待制作。研究纲领 v0.1 仍是历史动机，不替代 v2.0。
+
+> VERA20K、Minecraft、SC2 先依据统一语义完成真实工程验证，再提取公共库反哺各项目；不要求立即使用同一实现。新增验收尚未运行。
 
 **实现项目（独立仓库，通过链接关联）**：
 
