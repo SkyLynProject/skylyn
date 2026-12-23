@@ -37,8 +37,8 @@ RG 归档：`REF-RG-regression-governance.zip` CRC 与 `RG-MANIFEST.json` 登记
 
 | 仓库 | 本地提交 | 变更 |
 |---|---|---|
-| `skylyn` | 本轮归档提交（含本报告） | 新增 `SHARING.zh.md`、`SHARING.md`（状态 PROPOSED → APPROVED v1.0，2026-12-23）；`AGENTS.md`、`README.md`、`REFERENCE.md`、`PROJECTS.md`、`docs/research/RESEARCH-INDEX.md` 补导航与项目关联；新增本报告 |
-| `skylyn-reference` | `99f039f` | 54 文件 / +4901：完整 RG 归档 38 文件；建立 `sharing/`（schema、INDEX、贡献记录、验证事件、采用/通知目录、不可变归档及受限原件）；更新 `AGENTS.md`、`INDEX.md`、`START-HERE.md` 入口 |
+| `skylyn` | `8b4f1ba`（归档提交） | 新增 `SHARING.zh.md`、`SHARING.md`（状态 PROPOSED → APPROVED v1.0，2026-12-23）；`AGENTS.md`、`README.md`、`REFERENCE.md`、`PROJECTS.md`、`docs/research/RESEARCH-INDEX.md` 补导航与项目关联；新增本报告 |
+| `skylyn-reference` | `99f039f` + `7864077` | 54 文件 / +4901：完整 RG 归档 38 文件；建立 `sharing/`（schema、INDEX、贡献记录、验证事件、采用/通知目录、不可变归档及受限原件）；更新 `AGENTS.md`、`INDEX.md`、`START-HERE.md` 入口；`7864077` 修正 `sharing/` 内指向主仓库的相对链接 |
 | `skylyn-vera20k` | `e5fe9d4` | `AGENTS.md` 追加双语「跨项目成果共享」一节（+24 行） |
 | `skylyn-sc2` | `6e087f9` | `AGENTS.md` 追加「跨项目成果共享入口」（+18 行） |
 | `skylyn-minecraft` | `4f0cea4` | 新建 `AGENTS.md`（+29 行），只提供共享流程入口 |
