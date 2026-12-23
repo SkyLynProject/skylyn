@@ -97,7 +97,7 @@ Q01–Q63 为冻结设计基线；Q64–Q72 及后续资源、许可与治理讨
 
 Yang, Haojun; Chen, Botao (2026). *SkyLyn: A Rule-Grounded Architecture for Delegated Autonomy and Cooperative Game Intelligence*. Technical Report, version `1.0-RC3`, Zenodo, 2026-12-23. DOI: **[10.5281/zenodo.25557639](https://doi.org/10.5281/zenodo.25557639)** · [Zenodo 记录](https://zenodo.org/records/25557639) · CC BY 4.0。
 
-报告包含英文技术报告、中文阅读版、可编辑 LaTeX 与 Markdown 源码、架构插图、选定实验数据与统计复现脚本；**未经正式同行评审**，不宣称完整架构符合性或经实验确立的无障碍收益。规范与引用入口见 [CITATION.cff](CITATION.cff) 与 [学术引用](docs/research/CITATION.md)。
+报告包含英文技术报告、中文阅读版、可编辑 LaTeX 与 Markdown 源码、架构插图、选定实验数据与统计复现脚本；**未经正式同行评审**，不宣称完整架构符合性或经实验确立的无障碍收益。可编译源码与发布镜像见 [SkyLynProject/skylyn-paper](https://github.com/SkyLynProject/skylyn-paper)（标签 `1.0-RC3`）；规范与引用入口见 [CITATION.cff](CITATION.cff) 与 [学术引用](docs/research/CITATION.md)。
 名称表达获得行动能力后如翼展于天空的自由感。
 历史代号 Starweave / 星织 已停止用于新工作。
 领域实现采用 `skylyn-<domain>` 的命名约定。

@@ -48,10 +48,10 @@ SkyLyn Project（临时项目署名）. (2026). *SkyLyn Architecture Specificati
 
 引用原始研究不等于合著：独立研究者应注明 SkyLyn 及原始作者的实际来源，不强制邀请创始人或贡献者成为论文作者。既有结论、数据、表达及实现不得改名后冒充原创；新贡献独立归属。正常引用无需官方授权；代表项目或贡献者投稿、列名、声明须取得相应授权。见 [RESEARCH-INTEGRITY](../../RESEARCH-INTEGRITY.md) 与 [REPRESENTATION-POLICY](../../REPRESENTATION-POLICY.md)。
 
-建议维护者确认作者信息、权属和许可证后，通过真实版本 Release 归档到 Zenodo 等科研平台，取得实际版本 DOI 和可能的项目级 DOI；不要提前填写虚构标识。引用 DOI 能提高可追溯性，但不证明论文已发表、原创性已审查或专利无效。操作入口：https://zenodo.org/ ；GitHub 引用说明：https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-citation-files 。
+2026-12-23 已发布的技术报告 DOI 见下节；未来版本应继续通过真实版本 Release 归档到 Zenodo 等科研平台，不要提前填写虚构标识。引用 DOI 能提高可追溯性，但不证明论文已发表、原创性已审查或专利无效。操作入口：https://zenodo.org/ ；GitHub 引用说明：https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-citation-files 。
 
 ## 2026-12-23：已发布技术报告 DOI
 
 Yang, Haojun; Chen, Botao. (2026). *SkyLyn: A Rule-Grounded Architecture for Delegated Autonomy and Cooperative Game Intelligence*. Technical Report, version `1.0-RC3`. Zenodo. https://doi.org/10.5281/zenodo.25557639 （记录页：https://zenodo.org/records/25557639 ；概念 DOI：https://doi.org/10.5281/zenodo.25557638 ；许可 CC BY 4.0；发布日期 2026-12-23）。
 
-作者 ORCID：Yang, Haojun `0000-0002-2285-0503`；Chen, Botao `0009-0003-8314-3807`。报告含英文技术报告、中文阅读版、LaTeX/Markdown 源码、架构插图、选定实验数据与统计复现脚本；**未经正式同行评审**，不宣称完整架构符合性或经实验确立的无障碍收益。仓库级 [CITATION.cff](../../CITATION.cff) 以 `preferred-citation` 指向该报告。历史研究纲领与设计规范的引用方式仍按上节执行，具体实现的版本与证据另附。
+作者 ORCID：Yang, Haojun `0000-0002-2285-0503`；Chen, Botao `0009-0003-8314-3807`。报告含英文技术报告、中文阅读版、LaTeX/Markdown 源码、架构插图、选定实验数据与统计复现脚本；**未经正式同行评审**，不宣称完整架构符合性或经实验确立的无障碍收益。仓库级 [CITATION.cff](../../CITATION.cff) 以 `preferred-citation` 指向该报告；可编译源码与逐字节发布镜像见 https://github.com/SkyLynProject/skylyn-paper （标签 `1.0-RC3`）。历史研究纲领与设计规范的引用方式仍按上节执行，具体实现的版本与证据另附。

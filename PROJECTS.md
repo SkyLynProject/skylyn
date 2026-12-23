@@ -9,6 +9,7 @@
 | 项目 | 定位与状态 | 远端仓库 | 本地目录（相对） |
 |---|---|---|---|
 | **skylyn** | 研究主仓库：v0.1 研究纲领、v2.0 冻结规范、后续研究及 Rust 公共工具 | [GitHub](https://github.com/SkyLynProject/skylyn) | 当前仓库 |
+| **skylyn-paper** | 技术报告仓库：TR-001 `1.0-RC3` 发布镜像、可编译源码与证据边界 | [GitHub](https://github.com/SkyLynProject/skylyn-paper) | `../skylyn-paper` |
 | **skylyn-vera20k** | 第一个实现项目：红色警戒 2 / VERA20K | [GitHub](https://github.com/SkyLynProject/skylyn-vera20k) | `../skylyn-vera20k` |
 | **skylyn-sc2** | 实现项目：StarCraft II | [GitHub](https://github.com/SkyLynProject/skylyn-sc2) | `../skylyn-sc2` |
 | **vera20k-autoplay** | VERA20K AutoPlay 原始项目，早期架构与对局数据来源 | [GitHub](https://github.com/HaoJun0823/vera20k-autoplay) | `../vera20k-autoplay` |
@@ -19,7 +20,8 @@
 
 ### 逐项说明
 
-- **skylyn**：本仓库。五层 v2.0 冻结基线、后续研究与论文资料、[公共工具 crate](crates/skylyn-tools/README.md) 均在此维护。
+- **skylyn**：本仓库。五层 v2.0 冻结基线、后续研究与引用入口、[公共工具 crate](crates/skylyn-tools/README.md) 均在此维护。
+- **skylyn-paper**：技术报告 TR-001 `1.0-RC3` 的独立发布仓库，以 Zenodo DOI `10.5281/zenodo.25557639` 为永久锚点；`release-1.0-RC3/` 与 Zenodo 发布 ZIP 逐字节一致，标签 `1.0-RC3` 固定该版本，不改写历史版本。
 - **skylyn-vera20k**：五层架构的第一个落地实现，针对红色警戒 2 / VERA20K。曾以子模块形式固定在父仓库，现独立维护。
 - **skylyn-sc2**：StarCraft II 方向的实现项目，按领域独立拥有源码与实验记录。
 - **vera20k-autoplay**：SkyLyn 之前的 VERA20K AutoPlay 工作，是早期设计证据与历史对局数据的来源；保留其独立历史，不并入主仓库。
