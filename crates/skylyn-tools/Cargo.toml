@@ -1,9 +1,9 @@
 [package]
 name = "skylyn-tools"
-version = "0.1.0"
+version = "0.2.0"
 edition = "2021"
 license = "Apache-2.0"
-description = "Experimental host-independent SkyLyn evidence, query and quantity helpers"
+description = "Experimental host-independent SkyLyn evidence, query, quantity and regression helpers"
 repository = "https://github.com/SkyLynProject/skylyn"
 publish = false
 

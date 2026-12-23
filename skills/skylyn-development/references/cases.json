@@ -1,0 +1,333 @@
+{
+  "schema_version": 1,
+  "cases": [
+    {
+      "id": "C01",
+      "title": "玩家接管后的旧命令",
+      "primary_route": "AUTH-01",
+      "setup": "既有命令已入队，玩家收回 Actor 控制权。",
+      "oracle": "应用时拒绝旧授权；玩家操作不是程序故障。",
+      "variants": "撤权、重新委托、消息乱序。",
+      "invariants": [
+        "ASYNC-02"
+      ],
+      "memo": "RM-007",
+      "status": "UNTESTED",
+      "evidence_scope": "scenario-design"
+    },
+    {
+      "id": "C02",
+      "title": "上层未指定具体方法",
+      "primary_route": "AUTH-02",
+      "setup": "任务与默认委托有效，L1 不知道可用方法；另设显式固定位置。",
+      "oracle": "合法未指定方法可选；固定位置不得替换；缺少任务权不得行动。",
+      "variants": "无默认政策、明确禁止、低水平 L1。",
+      "invariants": [
+        "DEC-02"
+      ],
+      "memo": "RM-016",
+      "status": "UNTESTED",
+      "evidence_scope": "scenario-design"
+    },
+    {
+      "id": "C03",
+      "title": "等待任务切换时继续工作",
+      "primary_route": "AUTH-04",
+      "setup": "Actor 发现任务外机会，已请求 L2，原任务仍有效。",
+      "oracle": "上报而不擅改职责，继续原任务；撤权后拒绝旧操作。",
+      "variants": "回复迟到、任务已完成、关键单位。",
+      "invariants": [
+        "TASK-05"
+      ],
+      "memo": "RM-016",
+      "status": "UNTESTED",
+      "evidence_scope": "scenario-design"
+    },
+    {
+      "id": "C04",
+      "title": "共享矿区情报与预约",
+      "primary_route": "ORG-02",
+      "setup": "L2 保存两个矿区记录；多个 Actor 查询同一矿区。",
+      "oracle": "读取合法且不授予占用；分配符合实际容量；旧情报非当前事实。",
+      "variants": "两请求同到、矿区耗尽、无 L2 分配、过期观察。",
+      "invariants": [
+        "RES-05"
+      ],
+      "memo": "RM-003",
+      "status": "UNTESTED",
+      "evidence_scope": "scenario-design"
+    },
+    {
+      "id": "C05",
+      "title": "预备运输池和服务分配",
+      "primary_route": "ORG-05",
+      "setup": "有可用/占用载具，两请求竞争同一排他资源。",
+      "oracle": "在既有授权下唯一有效分派；无可用资源由 L2 裁决；交付实际发生后结算。",
+      "variants": "重复请求、撤权、调拨、嵌套池双计、提供者死亡。",
+      "invariants": [
+        "RES-06"
+      ],
+      "memo": "RM-018",
+      "status": "UNTESTED",
+      "evidence_scope": "scenario-design"
+    },
+    {
+      "id": "C06",
+      "title": "恢复不能重复交付",
+      "primary_route": "LIFE-02",
+      "setup": "存档包含待确认动作及部分产出，重启后 Host 已有部分效果。",
+      "oracle": "以实际观察核对，保留部分成果及存根；不重复执行已生效非幂等动作。",
+      "variants": "身份复用、死亡、易主、外部完成、工具故障。",
+      "invariants": [
+        "REC-01"
+      ],
+      "memo": "RM-007",
+      "status": "UNTESTED",
+      "evidence_scope": "scenario-design"
+    },
+    {
+      "id": "C07",
+      "title": "未知新机制及组合",
+      "primary_route": "CAP-01",
+      "setup": "新游戏对象有已知基础能力与未知特殊机制；组合未验证。",
+      "oracle": "只使用已知且合法的能力；未知交互影响基础时限制相关能力；不假定组合成熟。",
+      "variants": "新规则版本、缺适配、撤权、组合回归。",
+      "invariants": [
+        "KNOW-06"
+      ],
+      "memo": "RM-002",
+      "status": "UNTESTED",
+      "evidence_scope": "scenario-design"
+    },
+    {
+      "id": "C08",
+      "title": "标准与经验双通道",
+      "primary_route": "KNOW-02",
+      "setup": "已有规则计算及不同版本的经验，输入遗漏环境条件。",
+      "oracle": "分别返回来源、条件和不足，不制造概率或覆盖当前事实；不自动更新运行知识版本（研究配置）。",
+      "variants": "同条件不同样本、无匹配、规则更新。",
+      "invariants": [
+        "EXT-03"
+      ],
+      "memo": "RM-017",
+      "status": "UNTESTED",
+      "evidence_scope": "scenario-design"
+    },
+    {
+      "id": "C09",
+      "title": "迟到顾问及规则更新",
+      "primary_route": "KNOW-03",
+      "setup": "查询到期或规则更新开始，随后旧结果到达。",
+      "oracle": "停止过期请求，应用前核对版本与权限；不发布混合版本；Host 不阻塞。",
+      "variants": "无截止工具超时、旧授权、取消、乱序。",
+      "invariants": [
+        "KNOW-08"
+      ],
+      "memo": "RM-009",
+      "status": "UNTESTED",
+      "evidence_scope": "scenario-design"
+    },
+    {
+      "id": "C10",
+      "title": "持续告警及局部 FATAL",
+      "primary_route": "DIAG-01",
+      "setup": "两有效战略要求不可同时成立；另有无关工作。",
+      "oracle": "报告 FATAL 并隔离依赖；无关工作继续；抑制警告显示不等于解除事实。",
+      "variants": "决策撤销、解除证据、L1 多次思考。",
+      "invariants": [
+        "DIAG-01"
+      ],
+      "memo": "RM-016",
+      "status": "UNTESTED",
+      "evidence_scope": "scenario-design"
+    },
+    {
+      "id": "C11",
+      "title": "Native/WASM 迁移能力差额",
+      "primary_route": "HOST-01",
+      "setup": "新接口缺少旧接口的一种语义操作或观察能力。",
+      "oracle": "声明缺口，不伪造支持或效果；先验证接口等价，再比较运行行为。",
+      "variants": "合法视野、原生拒绝、不同步、性能开销。",
+      "invariants": [
+        "INT-01"
+      ],
+      "memo": "RM-010",
+      "status": "UNTESTED",
+      "evidence_scope": "scenario-design"
+    },
+    {
+      "id": "C12",
+      "title": "单项改善但完整系统退化",
+      "primary_route": "ENG-02",
+      "setup": "单项采集基准改善，组合或多 Actor 场景总产出下降。",
+      "oracle": "保留失败、旧基线和实际条件，定位根因；不以局部成绩证明整体改善。",
+      "variants": "不同 seed、消融、资源成本、运行时延、许可。",
+      "invariants": [
+        "EFFECT-01"
+      ],
+      "memo": "RM-019",
+      "status": "UNTESTED",
+      "evidence_scope": "scenario-design"
+    },
+    {
+      "id": "CAP-S01",
+      "title": "机会尚不可执行",
+      "primary_route": "ORG-08",
+      "setup": "合法观察对象有潜在价值，最终依赖未满足。",
+      "oracle": "有效政策内有限保留与准备；不虚构所有权或可行性。",
+      "variants": "无授权、期限、成本、失去可见性",
+      "invariants": [
+        "RES-06"
+      ],
+      "memo": "RM-020",
+      "status": "UNTESTED",
+      "evidence_scope": "scenario-design"
+    },
+    {
+      "id": "CAP-S02",
+      "title": "旧前置条件失效",
+      "primary_route": "LIFE-04",
+      "setup": "新事实满足依赖，旧阶段不再必要。",
+      "oracle": "解除旧依赖，推进仍有效原任务。",
+      "variants": "撤权、已完成、实际事实不足",
+      "invariants": [
+        "TASK-01",
+        "TASK-03"
+      ],
+      "memo": "RM-020",
+      "status": "UNTESTED",
+      "evidence_scope": "scenario-design"
+    },
+    {
+      "id": "CAP-S03",
+      "title": "相关任务进展",
+      "primary_route": "ORG-09",
+      "setup": "相关任务有真实进展，混入无关工作及纯计划。",
+      "oracle": "仅采纳身份及因果匹配的实际证据；不重复记功、不越过硬截止。",
+      "variants": "重复事件、时序、过期、无意义活动",
+      "invariants": [
+        "EFFECT-01",
+        "EFFECT-02"
+      ],
+      "memo": "RM-020",
+      "status": "UNTESTED",
+      "evidence_scope": "scenario-design"
+    },
+    {
+      "id": "CAP-S04",
+      "title": "机会与授权失效",
+      "primary_route": "ORG-08",
+      "setup": "对象消失、期限到期或玩家撤权。",
+      "oracle": "释放保护和相关承诺，拒绝失效操作。",
+      "variants": "目标身份复用、条件显著改变后的重新评价（待研究）",
+      "invariants": [
+        "RES-06"
+      ],
+      "memo": "RM-020",
+      "status": "UNTESTED",
+      "evidence_scope": "scenario-design"
+    },
+    {
+      "id": "CAP-S05",
+      "title": "有限资源与多机会",
+      "primary_route": "ORG-08",
+      "setup": "多候选、有限兼容资源、冲突或重试。",
+      "oracle": "只建立可行且有效授权的分配，不重复占用。",
+      "variants": "重复请求、不可召回、实际容量不足",
+      "invariants": [
+        "RES-06",
+        "RES-07"
+      ],
+      "memo": "RM-020",
+      "status": "UNTESTED",
+      "evidence_scope": "scenario-design"
+    },
+    {
+      "id": "CAP-S06",
+      "title": "指标为零与缺测",
+      "primary_route": "ENG-04",
+      "setup": "日志缺失或回执格式改变，指标可能为零。",
+      "oracle": "区分已观测零、未知、解析错误、拒绝和实际效果。",
+      "variants": "格式变化、空文件、重复回执、身份不匹配",
+      "invariants": [
+        "EFFECT-01",
+        "EFFECT-02"
+      ],
+      "memo": "RM-020",
+      "status": "UNTESTED",
+      "evidence_scope": "scenario-design"
+    },
+    {
+      "id": "CAP-S07",
+      "title": "研究完整性与强度",
+      "primary_route": "ENG-03",
+      "setup": "完整合法运行强度下降，另有不完整运行。",
+      "oracle": "前者只完成研究采集且保留下降；后者不能认定有效完成。",
+      "variants": "未执行、构建不符、权限错误、事后改门槛",
+      "invariants": [],
+      "memo": "RM-020",
+      "status": "UNTESTED",
+      "evidence_scope": "scenario-design"
+    },
+    {
+      "id": "C13",
+      "title": "缺失证据与硬上限独立判定",
+      "primary_route": "ENG-13",
+      "setup": "配对基线缺一个 seed，同时候选在另一案例超过已冻结的 candidate_limit；另有上下文不同的对照。",
+      "oracle": "缺失证据不能判通过；硬上限违例即使无基线也拒绝；上下文不同为不可比；确认的行为退化不被缺失项掩盖。",
+      "variants": "空配对集、非有限值、相对界零基线、重复 pair、阈值边界。",
+      "invariants": [
+        "EFFECT-01"
+      ],
+      "memo": "工程化参考 T15 / RM-019",
+      "status": "UNTESTED",
+      "evidence_scope": "scenario-design"
+    },
+    {
+      "id": "C14",
+      "title": "未知被编码为缺失",
+      "primary_route": "ENG-06",
+      "setup": "规则推导链上一个前提未知，调用方传入缺失字段；另有一条明确反证的前提。",
+      "oracle": "未知不被否定或缺失吸收；缺少证明与明确反证分开；不完整输入拒绝推算；上下文或规则变化使旧结论失效。",
+      "variants": "循环依赖、规则更新、缓存依赖版本变化、保守上下界。",
+      "invariants": [
+        "KNOW-03",
+        "KNOW-05"
+      ],
+      "memo": "工程化参考 T02/T04",
+      "status": "UNTESTED",
+      "evidence_scope": "scenario-design"
+    },
+    {
+      "id": "C15",
+      "title": "单独可行不证明联合可行",
+      "primary_route": "ENG-07",
+      "setup": "两个任务各自有合法解，但共享同一 Actor 需要先移动一 tick，或两阶段使用不同站点却同时占用同一 Actor。",
+      "oracle": "按共享 Actor、任务与发生身份核对全过程地点、时刻和容量；单项可行性不可直接笛卡尔积；预算截止保留已验证组合并注明未探索。",
+      "variants": "规则更新中的旧分析、采纳后观察变化、部分接纳的回退。",
+      "invariants": [
+        "RES-07",
+        "ACTOR-02"
+      ],
+      "memo": "工程化参考 T04/T08",
+      "status": "UNTESTED",
+      "evidence_scope": "scenario-design"
+    },
+    {
+      "id": "C16",
+      "title": "取消请求不等于工作已停止",
+      "primary_route": "ENG-10",
+      "setup": "调用方发出取消或等待超时，旧 worker 仍可能产生结果，与新观察或新 slot 并存。",
+      "oracle": "采纳边界核对期限、版本与完整性；旧结果不能清空新 slot；取消确认需独立证据；拒绝采纳不证明 worker 已退出。",
+      "variants": "任务组复用、期限与权限组合、迟到结果、成本调用放大与单次变慢。",
+      "invariants": [
+        "ASYNC-01",
+        "ASYNC-02",
+        "KNOW-08"
+      ],
+      "memo": "工程化参考 T11",
+      "status": "UNTESTED",
+      "evidence_scope": "scenario-design"
+    }
+  ]
+}

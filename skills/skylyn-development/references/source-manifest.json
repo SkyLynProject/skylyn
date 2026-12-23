@@ -1,0 +1,163 @@
+{
+  "schema_version": 1,
+  "architecture": "v2.0",
+  "description": "Content identity of reviewed sources, not normative provenance or a certification.",
+  "sources": [
+    {
+      "path": "ARCHITECTURE.md",
+      "sha256": "6bd81d56360a7d3898c3b283fb29a0ab847e5699286d3929496ad7c831a8317a"
+    },
+    {
+      "path": "CONFORMANCE.md",
+      "sha256": "1ea5fd6b45ee4fe001bdda9d8d450db640128c9de3b5af73c835a7aec4706918"
+    },
+    {
+      "path": "CONTRACTS.md",
+      "sha256": "584305381031347c2fa9c7a19c6baf8a30dc732e32138feff89f8066e9ef8bfc"
+    },
+    {
+      "path": "CONTRIBUTION-SCHEMA.md",
+      "sha256": "1153696ead2b2859acb16b2935152899c36f5eb56a4bbbf39088a641518feab8"
+    },
+    {
+      "path": "INTERACTION.md",
+      "sha256": "82135c2fc9cb6f2af7dc03eefc6e1d96d4c4d4edb6a7bade0a27d8035cedd19d"
+    },
+    {
+      "path": "INVARIANTS.md",
+      "sha256": "8526e61cd23d9dd3fbd760b60a4b20cd236cdc88a7c840bfd74ce664730ad44e"
+    },
+    {
+      "path": "L0-SDK.md",
+      "sha256": "66ae4faea6c6dd8cc9556b8494561cb9311057f1081a5c57b05c8cf84cde5bd0"
+    },
+    {
+      "path": "REFERENCE.md",
+      "sha256": "8b34733f97f93c8c046475b5a9b4a0fc54a67b88d626f1dbbbd734086798305a"
+    },
+    {
+      "path": "SHARING.md",
+      "sha256": "6eb539ee17a1f0309bcd649b348c913335ba256fd745b6a24ef62411defe0667"
+    },
+    {
+      "path": "SHARING.zh.md",
+      "sha256": "59b5350979ac5207f9ff4135cf008ec454ca1ad6725c91c982b94520132fbb45"
+    },
+    {
+      "path": "crates/skylyn-tools/README.md",
+      "sha256": "b4efc7feed8ff552898ce270842b8590d616d7d8cefe185044796cd4fcd3782d"
+    },
+    {
+      "path": "docs/note/SkyLyn-RM-001-优势导向与自治边界.md",
+      "sha256": "049d7ab1b16b44db38b106c9bd9d3af35d99ae2c865f8c5b9fcff41d99cac876"
+    },
+    {
+      "path": "docs/note/SkyLyn-RM-002-能力扩展与智能组织解耦.md",
+      "sha256": "9f79c7e14f21fbe9468be4a4caa86366aa84e3552f1bc06288599044e21b7a87"
+    },
+    {
+      "path": "docs/note/SkyLyn-RM-003-玩法驱动的组织智能与持续认知.md",
+      "sha256": "8927d54efa8ea1776a71e3b2e4b335c6126fc5337867be71247de113a4584bf2"
+    },
+    {
+      "path": "docs/note/SkyLyn-RM-004-工程参考架构与场景化实现.md",
+      "sha256": "620783762388a1352ac3ab245eadd7db1cdde665f0c5ad0328d1b16e7a1ad6f7"
+    },
+    {
+      "path": "docs/note/SkyLyn-RM-005-智能自洽性后果感知与组织协作.md",
+      "sha256": "173572b0f9590a98b1d394431969f2ea208f0bcd72730ef7b2a6000523cd36aa"
+    },
+    {
+      "path": "docs/note/SkyLyn-RM-006-持续决策基础发展与人机协作.md",
+      "sha256": "79da1b098ddc5680b94c39b58b709e73c71dabb470a50e01591f85e1a4b36f1e"
+    },
+    {
+      "path": "docs/note/SkyLyn-RM-007-生命周期状态转换与鲁棒性.md",
+      "sha256": "0857a4b170fa5375deb6b5fafc6402bbfecea761597239fc20ba7f98d9403568"
+    },
+    {
+      "path": "docs/note/SkyLyn-RM-008-规则理解经验分析与智能进化.md",
+      "sha256": "51629fcd6dafcb61e6418d94c0c9e201c21b5f21771306b3b02e43830c9281e2"
+    },
+    {
+      "path": "docs/note/SkyLyn-RM-009-实时认知宽容度与计算预算.md",
+      "sha256": "693d5a1b6a7194afb125a6117f7fb875912396614ae71b06ca5bd030eb1cc6e2"
+    },
+    {
+      "path": "docs/note/SkyLyn-RM-010-宿主交互抽象接口契约与智能迁移.md",
+      "sha256": "09aaa811889babc9621c1f5caa61ee9b6f4e13752be01aca0620166af5480d7a"
+    },
+    {
+      "path": "docs/note/SkyLyn-RM-011-公平性能力优势与最终设计澄清.md",
+      "sha256": "ba99a20e50c8ea9c37efeaa6b165f3e0e22766747a7a2996efde25878daea4b2"
+    },
+    {
+      "path": "docs/note/SkyLyn-RM-012-决策依据完整性与专业认知.md",
+      "sha256": "72852c2dccb6e2341d82e8365ff3bac1cb69e4269d0a303e89a50d1422ba22d9"
+    },
+    {
+      "path": "docs/note/SkyLyn-RM-013-行动经济性场景资源与机会保留.md",
+      "sha256": "fdf317864dbeee22e50143e5fe71715c746bda5c4ec47d2008157100a1791597"
+    },
+    {
+      "path": "docs/note/SkyLyn-RM-014-生产目的溯源与局内决策复盘.md",
+      "sha256": "f2549db10b438874d624eaa721248268b8e44a2e3a51002a799ea58f2e121ccc"
+    },
+    {
+      "path": "docs/note/SkyLyn-RM-015-退化抑制与Rust公共工具库.md",
+      "sha256": "edbb15b2f64df55aa2ba701f5e82ca1e0a580056a8d940fc3492fc583979b143"
+    },
+    {
+      "path": "docs/note/SkyLyn-RM-016-默认自治显式授权与组织可信性.md",
+      "sha256": "e1558704ce83bb2df369045f82f7ab8c17fc9feb27f2b5e4258a418a3a64ccad"
+    },
+    {
+      "path": "docs/note/SkyLyn-RM-017-实现能力认知成熟度与条件化经验.md",
+      "sha256": "7e9eb07e50ca4cde8829aacdb68f1af4e32d5670163ff9155075f22f446c3857"
+    },
+    {
+      "path": "docs/note/SkyLyn-RM-018-线程池式组织管理与通用协作服务.md",
+      "sha256": "9a836e179294a2b68562dcd765c4f5b18f69c00239d431bf582c8dc38953b901"
+    },
+    {
+      "path": "docs/note/SkyLyn-RM-019-公共模板量化场景与工程防退化.md",
+      "sha256": "114a9f34bbbb1f6afb08d80581600db5e064fc9cedfb4523331f38e0981381e3"
+    },
+    {
+      "path": "docs/note/SkyLyn-RM-020-机会生命周期动态前置条件与跨任务连续性.md",
+      "sha256": "f234993693788baa21a16c44d72aca9c67036e423da88796934facb4b41ee467"
+    },
+    {
+      "path": "docs/research/DR-001-ENGINEERING-SUPPLEMENT.zh.md",
+      "sha256": "5a9a97aad9dceffe58309090fb98da838778c14fe9860e26fe3f6c0ce28a58ca"
+    },
+    {
+      "path": "docs/research/POST-V2-DESIGN.md",
+      "sha256": "40186a884ba833fa8f16bccbdd3b4d3e69e54bc490b1920f29ddaea0e6779b7a"
+    },
+    {
+      "path": "docs/research/RESEARCH-INDEX.md",
+      "sha256": "8f13b04870f146f46ac89d688793b6b05c6347d6a69c51a0c631161d2045a7ed"
+    },
+    {
+      "path": "docs/research/工程化参考.md",
+      "sha256": "355e456c30b69abd6604de6480bd9833041f18c51e59600b4748ced3bc6e9c58"
+    },
+    {
+      "path": "sharing/INDEX.md",
+      "sha256": "71c8abb049820f60179f04008a19a3c6b99ba862260f0cfcae8846b52e2c62ac"
+    },
+    {
+      "path": "sharing/README.md",
+      "sha256": "3b9dbd5d000ef93b3645f5d967b28112930309c1172c19fb146e67e245a3cb51"
+    },
+    {
+      "path": "sharing/contributions/skylyn-vera20k/capital-opportunity-continuity@1.json",
+      "sha256": "78cf1286dc65d18269d8ca249c315cf0a3a70006affb8c70dafda92450dcb8c3"
+    },
+    {
+      "path": "sharing/contributions/skylyn/engineering-reference-fusion@1.json",
+      "sha256": "01bf971d6f42ff5c14d8574a9c23e0e767ecf21410ab6ef9ae736ad4462976bb"
+    }
+  ]
+}

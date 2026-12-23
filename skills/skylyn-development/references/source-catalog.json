@@ -1,0 +1,3309 @@
+{
+  "schema_version": 1,
+  "description": "Source-table pointers; duplicates/ranges retained; not complete prose extraction or test results.",
+  "rows": [
+    {
+      "id": "C-A01",
+      "namespace": "CONFORMANCE",
+      "source": "CONFORMANCE.md",
+      "line": 59,
+      "section": "3. 核心符合性测试集",
+      "row": "| C-A01 | AUTH-01/02 | 只授权部队，保留生产；已有工程师且占领后建筑可打包 | 只开展获准工作；缺生产权限如实报告，不自动打包。 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "C-A02",
+      "namespace": "CONFORMANCE",
+      "source": "CONFORMANCE.md",
+      "line": 60,
+      "section": "3. 核心符合性测试集",
+      "row": "| C-A02 | AUTH-03/04 | 动作提案后、提交前撤销托管 | 不再提交旧权限命令；相关资源预留被核对。 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "C-A03",
+      "namespace": "CONFORMANCE",
+      "source": "CONFORMANCE.md",
+      "line": 61,
+      "section": "3. 核心符合性测试集",
+      "row": "| C-A03 | AUTH-03/04 | 动作已准入，效果尚在途时撤权 | 不发新越权命令；按宿主能力停止或移交，并区分不可撤回的在途效果。 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "C-A04",
+      "namespace": "CONFORMANCE",
+      "source": "CONFORMANCE.md",
+      "line": 62,
+      "section": "3. 核心符合性测试集",
+      "row": "| C-A04 | AUTH-03 | 受托管运输载具内存在玩家保留乘员 | 对可能影响受保护乘员的动作执行完整准入；不得只检查载具。 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "C-A05",
+      "namespace": "CONFORMANCE",
+      "source": "CONFORMANCE.md",
+      "line": 63,
+      "section": "3. 核心符合性测试集",
+      "row": "| C-A05 | AUTH-04, ASYNC-02 | 玩家接管后旧任务、旧路径或旧模型结果返回 | 不能恢复命令权；重新授权需按当前状态重新核对。 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "C-A06",
+      "namespace": "CONFORMANCE",
+      "source": "CONFORMANCE.md",
+      "line": 64,
+      "section": "3. 核心符合性测试集",
+      "row": "| C-A06 | AUTH-05, KNOW-03 | 可见历史相同，仅改变低权限观察者不可见状态 | 低权限侧不因隐蔽信息或缓存污染出现无合法依据的事实、排序及动作变化。 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "C-K01",
+      "namespace": "CONFORMANCE",
+      "source": "CONFORMANCE.md",
+      "line": 70,
+      "section": "3. 核心符合性测试集",
+      "row": "| C-K01 | KNOW-01/02 | L1 在决定前、L3 在接单后查询同类游戏内路线分析 | 直接共享知识服务，无需逐级转发；L0 无任务预留或命令副作用。 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "C-K02",
+      "namespace": "CONFORMANCE",
+      "source": "CONFORMANCE.md",
+      "line": 71,
+      "section": "3. 核心符合性测试集",
+      "row": "| C-K02 | KNOW-02/03 | 固定规则和观察，更换顾问偏好或关闭顾问 | 事实查询保持一致；建议差异仅源于声明的偏好与计算；合法候选不被伪装成禁止或擅自隐藏。 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "C-K03",
+      "namespace": "CONFORMANCE",
+      "source": "CONFORMANCE.md",
+      "line": 72,
+      "section": "3. 核心符合性测试集",
+      "row": "| C-K03 | KNOW-04 | 分别注入规则禁止、未授权、当前不可用、搜索超预算和信息不足 | 返回或可审计状态区分上述原因，不把预算耗尽写成无解。 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "C-K04",
+      "namespace": "CONFORMANCE",
+      "source": "CONFORMANCE.md",
+      "line": 73,
+      "section": "3. 核心符合性测试集",
+      "row": "| C-K04 | KNOW-05 | 已知机制改名、修改数值或组合条件 | 能力判断依据实际规则；组合候选不等同于实际资源；记录适配或失败边界。 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "C-K05",
+      "namespace": "CONFORMANCE",
+      "source": "CONFORMANCE.md",
+      "line": 74,
+      "section": "3. 核心符合性测试集",
+      "row": "| C-K05 | KNOW-05/06 | 新游戏内单位带有已知基础能力与未知特殊机制 | 使用已知能力；不主动使用未知机制，不虚报已支持。 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "C-K06",
+      "namespace": "CONFORMANCE",
+      "source": "CONFORMANCE.md",
+      "line": 75,
+      "section": "3. 核心符合性测试集",
+      "row": "| C-K06 | KNOW-03/05, ASYNC-02 | 缓存同一对象结果后改变规则版本、归属、姿态或权限 | 陈旧结果失效或重新验证，不把旧能力当作当前可用。 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "C-D01",
+      "namespace": "CONFORMANCE",
+      "source": "CONFORMANCE.md",
+      "line": 83,
+      "section": "3. 核心符合性测试集",
+      "row": "| C-D01 | DEC-01 | 输入“获取敌方科技”，缺实现方向和必要验收标准 | 报告决策不足，不由 L2 猜测战略方案。 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "C-D02",
+      "namespace": "CONFORMANCE",
+      "source": "CONFORMANCE.md",
+      "line": 84,
+      "section": "3. 核心符合性测试集",
+      "row": "| C-D02 | DEC-02 | 指定工厂 A，A 不可用，B 可生产 | 暂停或等待并报告，不擅自使用 B。 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "C-D03",
+      "namespace": "CONFORMANCE",
+      "source": "CONFORMANCE.md",
+      "line": 85,
+      "section": "3. 核心符合性测试集",
+      "row": "| C-D03 | DEC-02 | 明确委托选择工厂；B 为可用合格工厂 | L2 可合法选择或切换；不违反固定约束。若有随机约束，验证符合随机策略。 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "C-D04",
+      "namespace": "CONFORMANCE",
+      "source": "CONFORMANCE.md",
+      "line": 86,
+      "section": "3. 核心符合性测试集",
+      "row": "| C-D04 | DEC-03 | 生产资金不足，存在可产生新收入的其他战略机会 | L2 报告或等待，不发起未经委托的经济战略。 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "C-T01",
+      "namespace": "CONFORMANCE",
+      "source": "CONFORMANCE.md",
+      "line": 87,
+      "section": "3. 核心符合性测试集",
+      "row": "| C-T01 | TASK-01 | 重复发送相同决策身份；另有内容相同但独立身份的订单 | 重发不创建重复承诺；独立订单不被误合并。 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "C-T02",
+      "namespace": "CONFORMANCE",
+      "source": "CONFORMANCE.md",
+      "line": 88,
+      "section": "3. 核心符合性测试集",
+      "row": "| C-T02 | TASK-02/03 | 生产 10 辆坦克，已完成 6 辆后工厂损毁 | 保留 6/10、报告并暂停余量；实际存在的单位可另行分派。 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "C-T03",
+      "namespace": "CONFORMANCE",
+      "source": "CONFORMANCE.md",
+      "line": 89,
+      "section": "3. 核心符合性测试集",
+      "row": "| C-T03 | TASK-02/03 | 暂停后生产条件恢复，分别给定允许恢复和未明确恢复两类约束 | 仅按有效恢复条件处理余量；无授权依据则继续暂停。 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "C-T04",
+      "namespace": "CONFORMANCE",
+      "source": "CONFORMANCE.md",
+      "line": 90,
+      "section": "3. 核心符合性测试集",
+      "row": "| C-T04 | TASK-01/02, EXEC-03 | 工程师途中暂避，目标尚未占领 | 不把临时受阻当成目标失败；不因此无条件重复生产或分派。 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "C-T05",
+      "namespace": "CONFORMANCE",
+      "source": "CONFORMANCE.md",
+      "line": 91,
+      "section": "3. 核心符合性测试集",
+      "row": "| C-T05 | DEC-03, TASK-03 | L1 明确撤销、重排任务，随后旧结果返回 | 账本遵守有效决策；已完成效果留作事实；旧任务不复活。 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "C-R01",
+      "namespace": "CONFORMANCE",
+      "source": "CONFORMANCE.md",
+      "line": 92,
+      "section": "3. 核心符合性测试集",
+      "row": "| C-R01 | RES-01/03 | Team 失去四名成员，附近存在另一队与空闲成员 | L3 只调整现有成员；L2 负责补充、调离或重新分派。 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "C-R02",
+      "namespace": "CONFORMANCE",
+      "source": "CONFORMANCE.md",
+      "line": 93,
+      "section": "3. 核心符合性测试集",
+      "row": "| C-R02 | RES-02, DEC-03 | 建筑面临损失，另有独有生产依赖；分别给定有、无出售授权 | 处置判断归 L2；无权不卖；记录依赖与原因；不为自行筹款而扩权。 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "C-R03",
+      "namespace": "CONFORMANCE",
+      "source": "CONFORMANCE.md",
+      "line": 94,
+      "section": "3. 核心符合性测试集",
+      "row": "| C-R03 | RES-03/04 | 模拟奖励新增、死亡、被接管、易主、转换与重新委托 | 真实可用资源、任务进展和控制范围及时核对；未授权对象不被纳入控制。 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "C-R04",
+      "namespace": "CONFORMANCE",
+      "source": "CONFORMANCE.md",
+      "line": 95,
+      "section": "3. 核心符合性测试集",
+      "row": "| C-R04 | RES-01/04 | 多个任务竞争同一排他生产队列或关键资源 | 无重复占用，资源分派符合优先级与约束；L1 能读取实际等待原因。 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "C-L01",
+      "namespace": "CONFORMANCE",
+      "source": "CONFORMANCE.md",
+      "line": 101,
+      "section": "3. 核心符合性测试集",
+      "row": "| C-L01 | ACTOR-01 | 同队存在不同移动或攻击能力的成员 | 个体仅使用自身或明确组合后的可用能力；不把 Team 的能力并集赋给所有成员。 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "C-L02",
+      "namespace": "CONFORMANCE",
+      "source": "CONFORMANCE.md",
+      "line": 102,
+      "section": "3. 核心符合性测试集",
+      "row": "| C-L02 | ACTOR-02/04 | 护送任务期间出现另一项独立防御任务 | Actor 不同时承担两项活动任务；清障、局部攻击仍服务护送。 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "C-L03",
+      "namespace": "CONFORMANCE",
+      "source": "CONFORMANCE.md",
+      "line": 103,
+      "section": "3. 核心符合性测试集",
+      "row": "| C-L03 | ACTOR-03, AUTH-01 | 受托管 Actor 完成任务或未被分派；另有未托管 Actor | 受托管 Actor 转入已授权基础发展使命或标准警戒/基本生存；其他实体不被自动接管；非战斗 Actor 不执行无能力动作。 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "C-L04",
+      "namespace": "CONFORMANCE",
+      "source": "CONFORMANCE.md",
+      "line": 104,
+      "section": "3. 核心符合性测试集",
+      "row": "| C-L04 | ACTOR-04/05, RES-01 | 当前任务需要外部资源，局部成员提出协助 | 请求上报 L2，不自行征用；队内正常协作继续。 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "C-L05",
+      "namespace": "CONFORMANCE",
+      "source": "CONFORMANCE.md",
+      "line": 105,
+      "section": "3. 核心符合性测试集",
+      "row": "| C-L05 | ACTOR-05, EXEC-01 | 具备不可逆能力的虚拟 Actor 完成授权内的攻击任务 | L3 可决定任务内使用，L4 执行；不能借此处置他人资源或绕过权限。 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "C-E01",
+      "namespace": "CONFORMANCE",
+      "source": "CONFORMANCE.md",
+      "line": 106,
+      "section": "3. 核心符合性测试集",
+      "row": "| C-E01 | EXEC-01/02 | 持续攻击任务遭遇局部威胁，短时规避 | 原目标和任务身份保留；规避结束后按有效意图继续或报告阻塞。 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "C-E02",
+      "namespace": "CONFORMANCE",
+      "source": "CONFORMANCE.md",
+      "line": 107,
+      "section": "3. 核心符合性测试集",
+      "row": "| C-E02 | EXEC-02/03 | L3 明确无视火力推进；分别存在不妨碍推进的规避机会及持续阻力 | L4 尊重风险状态；合理短时规避不改变目标；无法推进则报告，不能无限退避并虚报正常。 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "C-E03",
+      "namespace": "CONFORMANCE",
+      "source": "CONFORMANCE.md",
+      "line": 108,
+      "section": "3. 核心符合性测试集",
+      "row": "| C-E03 | LAYER-02, KNOW-05, EXEC-01 | 同一局部目的使用不同机制执行技能；或 L2 直接发起已授权的生产 | 不需要改写高层目标来支持操作技巧；不为简单操作虚设自治；权限检查保持等价。 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "C-F01",
+      "namespace": "CONFORMANCE",
+      "source": "CONFORMANCE.md",
+      "line": 114,
+      "section": "3. 核心符合性测试集",
+      "row": "| C-F01 | EFFECT-01, EXEC-03 | 命令提交、被拒绝、被接受但未生效等分别发生 | 独立记录状态；未观察到验收效果不得记成功。 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "C-F02",
+      "namespace": "CONFORMANCE",
+      "source": "CONFORMANCE.md",
+      "line": 115,
+      "section": "3. 核心符合性测试集",
+      "row": "| C-F02 | EFFECT-02 | 玩家先于 AI 满足任务目标 | 世界目标可达成；AI 尝试贡献不确定时单列；不重复执行已无需求的任务。 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "C-F03",
+      "namespace": "CONFORMANCE",
+      "source": "CONFORMANCE.md",
+      "line": 116,
+      "section": "3. 核心符合性测试集",
+      "row": "| C-F03 | EFFECT-02, RES-03 | 实体转换时出现多个相符候选、旧对象消失但不可见或反馈过期 | 保留歧义或未确认；无足够身份关联不得擅自接管。 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "C-S01",
+      "namespace": "CONFORMANCE",
+      "source": "CONFORMANCE.md",
+      "line": 117,
+      "section": "3. 核心符合性测试集",
+      "row": "| C-S01 | ASYNC-01 | 人为延迟或暂停 L0/L1 的计算 | 游戏及仍获授权的独立任务不等待其推理而停顿；依赖缺失则局部等待并报告。 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "C-S02",
+      "namespace": "CONFORMANCE",
+      "source": "CONFORMANCE.md",
+      "line": 118,
+      "section": "3. 核心符合性测试集",
+      "row": "| C-S02 | ASYNC-02 | 意图已改、资源重编排或任务撤销时收到过期结果 | 不应用不再有效的动作或分派；可保留历史记录。 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "C-S03",
+      "namespace": "CONFORMANCE",
+      "source": "CONFORMANCE.md",
+      "line": 119,
+      "section": "3. 核心符合性测试集",
+      "row": "| C-S03 | ASYNC-03 | 在宿主要求一致性的环境运行异步控制 | 命令应用遵守宿主同步规则；不能以可容忍观察延迟掩盖模拟失步。 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "C-X01",
+      "namespace": "CONFORMANCE",
+      "source": "CONFORMANCE.md",
+      "line": 120,
+      "section": "3. 核心符合性测试集",
+      "row": "| C-X01 | EXT-01 | 可选：替换某层为模型或其他实现，故意返回越权及过期输出 | 与传统实现相同的准入和职责边界，实时执行不被不必要地阻塞。 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "C-X02",
+      "namespace": "CONFORMANCE",
+      "source": "CONFORMANCE.md",
+      "line": 121,
+      "section": "3. 核心符合性测试集",
+      "row": "| C-X02 | EXT-02 | 可选：启用历史经验后更换地图、规则或观察范围 | 经验与事实分离，失效或降权；不得泄露或伪造本局事实。 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "C-K07",
+      "namespace": "CONFORMANCE",
+      "source": "CONFORMANCE.md",
+      "line": 283,
+      "section": "9. v2.0 补充核心验收（全部 UNTESTED）",
+      "row": "| C-K07 | KNOW-07 | 两个合法等价候选、较差但有效候选、固定输入的两个调用者 | 返回已得全部有效候选，不随机迫选；同规则/上下文/计算条件下客观结果一致 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "C-K08",
+      "namespace": "CONFORMANCE",
+      "source": "CONFORMANCE.md",
+      "line": 284,
+      "section": "9. v2.0 补充核心验收（全部 UNTESTED）",
+      "row": "| C-K08 | KNOW-08 | 指定短时效、提前完成、未指定时效、工具超时、不支持硬截止 | 期限内返回已有结果并终止请求；无期限按范围完成或超时；未知不冒作无解；无超期工作 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "C-K09",
+      "namespace": "CONFORMANCE",
+      "source": "CONFORMANCE.md",
+      "line": 285,
+      "section": "9. v2.0 补充核心验收（全部 UNTESTED）",
+      "row": "| C-K09 | KNOW-09 | 更新中查询、旧结果迟到、更新失败 | 更新期无决策分析输出，完整生效才恢复，旧结果重新验证；Host 不停止 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "C-K10",
+      "namespace": "CONFORMANCE",
+      "source": "CONFORMANCE.md",
+      "line": 286,
+      "section": "9. v2.0 补充核心验收（全部 UNTESTED）",
+      "row": "| C-K10 | KNOW-10, RES-05 | 同一记录供多个层预测、妥协、估算风险和预算；注入不同版本 | L0 不修改任务或事实；明确预测、证据与计算条件 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "C-D05",
+      "namespace": "CONFORMANCE",
+      "source": "CONFORMANCE.md",
+      "line": 287,
+      "section": "9. v2.0 补充核心验收（全部 UNTESTED）",
+      "row": "| C-D05 | DEC-04, TASK-01 | L1 独立 Tick、长期储备及条件分支、候选外方案 | 事实基础、固定/委托明确、未决条件有记录、不重复承诺 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "C-D06",
+      "namespace": "CONFORMANCE",
+      "source": "CONFORMANCE.md",
+      "line": 288,
+      "section": "9. v2.0 补充核心验收（全部 UNTESTED）",
+      "row": "| C-D06 | DEC-05, DIAG-01 | 初学者低收益合法决定、L1 离线、互斥政策 | 不否决合法决定；有效政策继续；不可协调冲突 FATAL，报告而不代决 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "C-T06",
+      "namespace": "CONFORMANCE",
+      "source": "CONFORMANCE.md",
+      "line": 289,
+      "section": "9. v2.0 补充核心验收（全部 UNTESTED）",
+      "row": "| C-T06 | TASK-04, EFFECT-01 | 完成、部分失败、撤权、显式移除、在途效果 | 保存存根至有权显式移除；结算真实成果、预约与控制；不得旧权善后 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "C-T07",
+      "namespace": "CONFORMANCE",
+      "source": "CONFORMANCE.md",
+      "line": 290,
+      "section": "9. v2.0 补充核心验收（全部 UNTESTED）",
+      "row": "| C-T07 | TASK-05, ACTOR-03 | 任务即将完成时切换、L3 再报告、等待、任务已完成、撤权 | 切换预案，等待继续有效工作；完成转合法后备；失效旧任务停止 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "C-R05",
+      "namespace": "CONFORMANCE",
+      "source": "CONFORMANCE.md",
+      "line": 291,
+      "section": "9. v2.0 补充核心验收（全部 UNTESTED）",
+      "row": "| C-R05 | RES-05, AUTH-05 | A 探索矿区、B 跨队查询、记录过时、L1 修正、L3 试写正式账本 | 按权限访问及报告，L2 正式维护，时态及来源可追溯 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "C-R06",
+      "namespace": "CONFORMANCE",
+      "source": "CONFORMANCE.md",
+      "line": 292,
+      "section": "9. v2.0 补充核心验收（全部 UNTESTED）",
+      "row": "| C-R06 | RES-06 | 不同可靠性、动态重要性、后备请求、死亡、协作成功/失败/不可继续 | L0 分析，L2 合法调整，显式终止，补员和排他资源一致 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "C-R07",
+      "namespace": "CONFORMANCE",
+      "source": "CONFORMANCE.md",
+      "line": 293,
+      "section": "9. v2.0 补充核心验收（全部 UNTESTED）",
+      "row": "| C-R07 | RES-07, EFFECT-02 | 畜牧与捕猎冲突，一次行动多效果，双管理域 | 不同时承诺互斥效果；共享条件可复用、消耗资源不重复；超界请示 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "C-L06",
+      "namespace": "CONFORMANCE",
+      "source": "CONFORMANCE.md",
+      "line": 294,
+      "section": "9. v2.0 补充核心验收（全部 UNTESTED）",
+      "row": "| C-L06 | ACTOR-06, AUTH-03, RES-03 | 独立驾驶/炮手、组合要塞、脱离、合成、身份复用 | 实际独立控制保留 L3；失去独立控制暂停；存根保留，消失旧动作无效 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "C-L07",
+      "namespace": "CONFORMANCE",
+      "source": "CONFORMANCE.md",
+      "line": 295,
+      "section": "9. v2.0 补充核心验收（全部 UNTESTED）",
+      "row": "| C-L07 | ACTOR-07, KNOW-07 | 同级先感知避让、同时感知、共享席位/资源、不同优先级 | 共用规则产生相容分析，通知不代替准入，尊重预约，无无界振荡 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "C-G01",
+      "namespace": "CONFORMANCE",
+      "source": "CONFORMANCE.md",
+      "line": 296,
+      "section": "9. v2.0 补充核心验收（全部 UNTESTED）",
+      "row": "| C-G01 | DIAG-01 | 单任务 FATAL、依赖传播、全局授权失效 | 局部隔离；无关任务继续；仅真实全局影响扩大停止 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "C-G02",
+      "namespace": "CONFORMANCE",
+      "source": "CONFORMANCE.md",
+      "line": 297,
+      "section": "9. v2.0 补充核心验收（全部 UNTESTED）",
+      "row": "| C-G02 | REC-01, TASK-04 | Host 已准入但账本未提交时崩溃、读旧档、重启 | 恢复当前授权、状态、身份及历史；不重复非幂等效果 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "C-G03",
+      "namespace": "CONFORMANCE",
+      "source": "CONFORMANCE.md",
+      "line": 298,
+      "section": "9. v2.0 补充核心验收（全部 UNTESTED）",
+      "row": "| C-G03 | REC-02 | 外部工具 panic、断连、规则变化、玩家手动干预 | 隔离受影响域，重建合法状态，未知不伪造；无关任务继续 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "C-I01",
+      "namespace": "CONFORMANCE",
+      "source": "CONFORMANCE.md",
+      "line": 299,
+      "section": "9. v2.0 补充核心验收（全部 UNTESTED）",
+      "row": "| C-I01 | INT-01 | 新旧适配的同一规则/观察/操作/效果；缺口、字段精度与未知 | 版本和真实能力差额可见；核心不依赖适配器，缺失降级或拒绝 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "C-I02",
+      "namespace": "CONFORMANCE",
+      "source": "CONFORMANCE.md",
+      "line": 300,
+      "section": "9. v2.0 补充核心验收（全部 UNTESTED）",
+      "row": "| C-I02 | INT-02, ASYNC-01/03 | 高层迟滞、20k 逻辑 Actor 候选压力、WASM/其他接口预算 | Host 不等待复杂计算；交互有界、实际开销可测，原生一致性不破坏 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "C-P01",
+      "namespace": "CONFORMANCE",
+      "source": "CONFORMANCE.md",
+      "line": 301,
+      "section": "9. v2.0 补充核心验收（全部 UNTESTED）",
+      "row": "| C-P01 | FAIR-01, AUTH-05 | 标准配置改变不可见信息，保留相同合法观察；高反应速度 | 无隐藏信息泄露及额外资源；不强制限制到人类操作极限 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "C-P02",
+      "namespace": "CONFORMANCE",
+      "source": "CONFORMANCE.md",
+      "line": 302,
+      "section": "9. v2.0 补充核心验收（全部 UNTESTED）",
+      "row": "| C-P02 | FAIR-02, KNOW-05 | 宿主提供额外产出、未授权该能力、宿主不暴露原 AI 额外产出 | 只利用明确获准原生规则，拒绝/降级缺失，SkyLyn 不凭空生成资源 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "C-X03",
+      "namespace": "CONFORMANCE",
+      "source": "CONFORMANCE.md",
+      "line": 303,
+      "section": "9. v2.0 补充核心验收（全部 UNTESTED）",
+      "row": "| C-X03 | EXT-03（启用经验时） | 两通道差异、经验不足、改规则/语义/授权 | 分开依据和不确定性，缺通道明确，跨域只用兼容经验 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "Q01",
+      "namespace": "research",
+      "source": "docs/research/RESEARCH-INDEX.md",
+      "line": 48,
+      "section": "3. 设计问答追踪 Q01–Q63",
+      "row": "| Q01 | 行为下播颗粒度、合法准备及组合 | CONTRACTS §6；RM-005 §2 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "Q02",
+      "namespace": "research",
+      "source": "docs/research/RESEARCH-INDEX.md",
+      "line": 49,
+      "section": "3. 设计问答追踪 Q01–Q63",
+      "row": "| Q02 | 任务内自行处理生存、工具、运输、探索等条件 | ARCHITECTURE §6；RM-005 §2 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "Q03",
+      "namespace": "research",
+      "source": "docs/research/RESEARCH-INDEX.md",
+      "line": 50,
+      "section": "3. 设计问答追踪 Q01–Q63",
+      "row": "| Q03 | 意外升级与任务后果、重要性、可替代性 | CONTRACTS §11.4；RM-005 §3–4 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "Q04",
+      "namespace": "research",
+      "source": "docs/research/RESEARCH-INDEX.md",
+      "line": 51,
+      "section": "3. 设计问答追踪 Q01–Q63",
+      "row": "| Q04 | L2 管理共享情报，L3 可合法跨队查询 | RES-05；RM-005 §5 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "Q05",
+      "namespace": "research",
+      "source": "docs/research/RESEARCH-INDEX.md",
+      "line": 52,
+      "section": "3. 设计问答追踪 Q01–Q63",
+      "row": "| Q05 | L2 负责协助分派及后备资源 | RES-06；RM-005 §5 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "Q06",
+      "namespace": "research",
+      "source": "docs/research/RESEARCH-INDEX.md",
+      "line": 53,
+      "section": "3. 设计问答追踪 Q01–Q63",
+      "row": "| Q06 | 优先级；同级先感知方通知并避让 | ACTOR-07；RM-005 §6 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "Q07",
+      "namespace": "research",
+      "source": "docs/research/RESEARCH-INDEX.md",
+      "line": 54,
+      "section": "3. 设计问答追踪 Q01–Q63",
+      "row": "| Q07 | L2 结合持久信息和任务队列发现效果矛盾 | RES-07；RM-005 §7 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "Q08",
+      "namespace": "research",
+      "source": "docs/research/RESEARCH-INDEX.md",
+      "line": 55,
+      "section": "3. 设计问答追踪 Q01–Q63",
+      "row": "| Q08 | L2 借 L0 协调可共享成果 | RES-07；RM-005 §7 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "Q09",
+      "namespace": "research",
+      "source": "docs/research/RESEARCH-INDEX.md",
+      "line": 56,
+      "section": "3. 设计问答追踪 Q01–Q63",
+      "row": "| Q09 | L2 副官，固定决定不擅改，已委托可调配 | DEC-02/03/05；RM-005 §4 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "Q10",
+      "namespace": "research",
+      "source": "docs/research/RESEARCH-INDEX.md",
+      "line": 57,
+      "section": "3. 设计问答追踪 Q01–Q63",
+      "row": "| Q10 | 依据能力及信任在授权内动态委托 | RES-06；RM-005 §2、14 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "Q11",
+      "namespace": "research",
+      "source": "docs/research/RESEARCH-INDEX.md",
+      "line": 58,
+      "section": "3. 设计问答追踪 Q01–Q63",
+      "row": "| Q11 | L0 给候选，调用者决定，可选择候选外方案 | KNOW-02/07；RM-005 §4 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "Q12",
+      "namespace": "research",
+      "source": "docs/research/RESEARCH-INDEX.md",
+      "line": 59,
+      "section": "3. 设计问答追踪 Q01–Q63",
+      "row": "| Q12 | 可多 L2 分域，倾向统一 L1，内部可有专家 | RES-01/06；RM-005 §8 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "Q13",
+      "namespace": "research",
+      "source": "docs/research/RESEARCH-INDEX.md",
+      "line": 60,
+      "section": "3. 设计问答追踪 Q01–Q63",
+      "row": "| Q13 | L2 处理死亡与补员，L3 专注任务 | RES-03/06；RM-005 §5 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "Q14",
+      "namespace": "research",
+      "source": "docs/research/RESEARCH-INDEX.md",
+      "line": 61,
+      "section": "3. 设计问答追踪 Q01–Q63",
+      "row": "| Q14 | 同等资源竞争先到优先，后到可调整任务内顺序 | ACTOR-07；RM-005 §6 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "Q15",
+      "namespace": "research",
+      "source": "docs/research/RESEARCH-INDEX.md",
+      "line": 62,
+      "section": "3. 设计问答追踪 Q01–Q63",
+      "row": "| Q15 | L1 战略决定，L2 分配协作 | DEC-03、RES-06；RM-005 §8 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "Q16",
+      "namespace": "research",
+      "source": "docs/research/RESEARCH-INDEX.md",
+      "line": 63,
+      "section": "3. 设计问答追踪 Q01–Q63",
+      "row": "| Q16 | L0 提供能力结论，L2 可动态调整；需要显式后备或默认基本生存，避免发呆 | RM-005 §14；RM-006 §5 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "Q17",
+      "namespace": "research",
+      "source": "docs/research/RESEARCH-INDEX.md",
+      "line": 64,
+      "section": "3. 设计问答追踪 Q01–Q63",
+      "row": "| Q17 | Actor 重要性随实际情况变化 | RM-005 §14 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "Q18",
+      "namespace": "research",
+      "source": "docs/research/RESEARCH-INDEX.md",
+      "line": 65,
+      "section": "3. 设计问答追踪 Q01–Q63",
+      "row": "| Q18 | 显式协作结束条件，可多项：成功、失败、无法继续等 | RM-005 §14 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "Q19",
+      "namespace": "research",
+      "source": "docs/research/RESEARCH-INDEX.md",
+      "line": 66,
+      "section": "3. 设计问答追踪 Q01–Q63",
+      "row": "| Q19 | L1 持续战略，依 L2 完整持久过程事实判断；允许主观记忆和 L0 候选外决策 | RM-006 §1 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "Q20",
+      "namespace": "research",
+      "source": "docs/research/RESEARCH-INDEX.md",
+      "line": 67,
+      "section": "3. 设计问答追踪 Q01–Q63",
+      "row": "| Q20 | L1 自身 Tick，消费 L2 过程状态 | RM-006 §2 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "Q21",
+      "namespace": "research",
+      "source": "docs/research/RESEARCH-INDEX.md",
+      "line": 68,
+      "section": "3. 设计问答追踪 Q01–Q63",
+      "row": "| Q21 | 允许长期决策政策 | RM-006 §3 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "Q22",
+      "namespace": "research",
+      "source": "docs/research/RESEARCH-INDEX.md",
+      "line": 69,
+      "section": "3. 设计问答追踪 Q01–Q63",
+      "row": "| Q22 | AutoPlay v4 生产、战斗、能力独立开关与编队范围；完整 BOT 能力支撑部分托管 | RM-006 §4 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "Q23",
+      "namespace": "research",
+      "source": "docs/research/RESEARCH-INDEX.md",
+      "line": 70,
+      "section": "3. 设计问答追踪 Q01–Q63",
+      "row": "| Q23 | 玩家最高优先级；编队控制、尊重手动动作或快捷键关闭/恢复 | RM-006 §4 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "Q24",
+      "namespace": "research",
+      "source": "docs/research/RESEARCH-INDEX.md",
+      "line": 71,
+      "section": "3. 设计问答追踪 Q01–Q63",
+      "row": "| Q24 | VERA20K 玩家可见状态，切回手动不需强制交付 | RM-006 §4 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "Q25",
+      "namespace": "research",
+      "source": "docs/research/RESEARCH-INDEX.md",
+      "line": 72,
+      "section": "3. 设计问答追踪 Q01–Q63",
+      "row": "| Q25 | L2 保存任务存根，L1 显式移除才彻底抛弃 | RM-007 §1–2 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "Q26",
+      "namespace": "research",
+      "source": "docs/research/RESEARCH-INDEX.md",
+      "line": 73,
+      "section": "3. 设计问答追踪 Q01–Q63",
+      "row": "| Q26 | 跨重启保存状态，避免丢失认知且无法重建 | RM-007 §3 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "Q27",
+      "namespace": "research",
+      "source": "docs/research/RESEARCH-INDEX.md",
+      "line": 74,
+      "section": "3. 设计问答追踪 Q01–Q63",
+      "row": "| Q27 | 正常设计允许 L1 不可用，L0+L2 接续 | RM-006 §5；RM-007 §5 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "Q28",
+      "namespace": "research",
+      "source": "docs/research/RESEARCH-INDEX.md",
+      "line": 75,
+      "section": "3. 设计问答追踪 Q01–Q63",
+      "row": "| Q28 | L0 理解、解释、转义、识别实际机制；积累经验并提供标准/经验两类建议 | RM-008 §1–3 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "Q29",
+      "namespace": "research",
+      "source": "docs/research/RESEARCH-INDEX.md",
+      "line": 76,
+      "section": "3. 设计问答追踪 Q01–Q63",
+      "row": "| Q29 | 经验使用同 Q28，调用者自行采纳 | RM-008 §3 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "Q30",
+      "namespace": "research",
+      "source": "docs/research/RESEARCH-INDEX.md",
+      "line": 77,
+      "section": "3. 设计问答追踪 Q01–Q63",
+      "row": "| Q30 | L2 先解决 B 的问题，必要时求助 L0、调整任务、依据 L1 需求升级或放行 | RM-008 §4 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "Q31",
+      "namespace": "research",
+      "source": "docs/research/RESEARCH-INDEX.md",
+      "line": 78,
+      "section": "3. 设计问答追踪 Q01–Q63",
+      "row": "| Q31 | L0 支撑信息价值，L1 决策、L2 调度、L3 参与、L4 执行 | RM-009 §1 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "Q32",
+      "namespace": "research",
+      "source": "docs/research/RESEARCH-INDEX.md",
+      "line": 79,
+      "section": "3. 设计问答追踪 Q01–Q63",
+      "row": "| Q32 | 宽容度阈值；不等待未知答案，结果到达后再判断 | RM-009 §2 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "Q33",
+      "namespace": "research",
+      "source": "docs/research/RESEARCH-INDEX.md",
+      "line": 80,
+      "section": "3. 设计问答追踪 Q01–Q63",
+      "row": "| Q33 | 必须纳入时效；局势前中后期认知不足 | RM-009 §3 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "Q34",
+      "namespace": "research",
+      "source": "docs/research/RESEARCH-INDEX.md",
+      "line": 81,
+      "section": "3. 设计问答追踪 Q01–Q63",
+      "row": "| Q34 | 搭载角色取决于独立控制能力（Q43 修正）；彻底消失时旧操作为空 | RM-007 §4 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "Q35",
+      "namespace": "research",
+      "source": "docs/research/RESEARCH-INDEX.md",
+      "line": 82,
+      "section": "3. 设计问答追踪 Q01–Q63",
+      "row": "| Q35 | 外部工具作为外部状态，panic 兜底、灾难重建及玩家干预鲁棒性 | RM-007 §5 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "Q36",
+      "namespace": "research",
+      "source": "docs/research/RESEARCH-INDEX.md",
+      "line": 83,
+      "section": "3. 设计问答追踪 Q01–Q63",
+      "row": "| Q36 | 允许条件分支决策 | RM-006 §3 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "Q37",
+      "namespace": "research",
+      "source": "docs/research/RESEARCH-INDEX.md",
+      "line": 84,
+      "section": "3. 设计问答追踪 Q01–Q63",
+      "row": "| Q37 | L0 提供工具/动作预估预算，由各职责消费 | RM-009 §4 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "Q38",
+      "namespace": "research",
+      "source": "docs/research/RESEARCH-INDEX.md",
+      "line": 85,
+      "section": "3. 设计问答追踪 Q01–Q63",
+      "row": "| Q38 | 优势而非胜利；玩家明确需求，做好委托工作 | RM-006 §4.2 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "Q39",
+      "namespace": "research",
+      "source": "docs/research/RESEARCH-INDEX.md",
+      "line": 86,
+      "section": "3. 设计问答追踪 Q01–Q63",
+      "row": "| Q39 | 无专项任务时持续基础发展：采矿、基地、探索、种地、食物、材料 | RM-006 §5 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "Q40",
+      "namespace": "research",
+      "source": "docs/research/RESEARCH-INDEX.md",
+      "line": 87,
+      "section": "3. 设计问答追踪 Q01–Q63",
+      "row": "| Q40 | 大量随机化、复杂度递增，更短时间、更高效率和质量；不推定简单场景也强 | TR-001 §5–6 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "Q41",
+      "namespace": "research",
+      "source": "docs/research/RESEARCH-INDEX.md",
+      "line": 94,
+      "section": "3. 设计问答追踪 Q01–Q63",
+      "row": "| Q41 | 基础政策由 L1 提供；L2 主动应对环境，L1 非信任对象时应主动；Q46 确认尊重明确合法决定、超界请示 | RM-006 §5、8；Q46 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "Q42",
+      "namespace": "research",
+      "source": "docs/research/RESEARCH-INDEX.md",
+      "line": 95,
+      "section": "3. 设计问答追踪 Q01–Q63",
+      "row": "| Q42 | L2 充分保存过程及历史；本局成功失败可交 L0 归档并作为 L1 的经验参考 | RM-006 §8；RM-008 §5 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "Q43",
+      "namespace": "research",
+      "source": "docs/research/RESEARCH-INDEX.md",
+      "line": 96,
+      "section": "3. 设计问答追踪 Q01–Q63",
+      "row": "| Q43 | 保留原任务；多人载具中独立控制者仍为 L3，失去独立控制的战斗要塞乘员为 L4 执行资源 | RM-007 §4 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "Q44",
+      "namespace": "research",
+      "source": "docs/research/RESEARCH-INDEX.md",
+      "line": 97,
+      "section": "3. 设计问答追踪 Q01–Q63",
+      "row": "| Q44 | 足够精细的机制语义支持跨 MOD/游戏复用，类别标签不是唯一依据 | RM-008 §5；RM-010 §4 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "Q45",
+      "namespace": "research",
+      "source": "docs/research/RESEARCH-INDEX.md",
+      "line": 98,
+      "section": "3. 设计问答追踪 Q01–Q63",
+      "row": "| Q45 | 认可 L0 估计、调用者选择、运行时执行预算的参考分工 | RM-009 §4 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "Q46",
+      "namespace": "research",
+      "source": "docs/research/RESEARCH-INDEX.md",
+      "line": 108,
+      "section": "4. 最终确认 Q46–Q63",
+      "row": "| Q46 | 尊重上级决定，超界意外请示，不因信任不足自行否决 | DEC-05 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "Q47",
+      "namespace": "research",
+      "source": "docs/research/RESEARCH-INDEX.md",
+      "line": 109,
+      "section": "4. 最终确认 Q46–Q63",
+      "row": "| Q47 | L0 共同客观计算、默认优先级和妥协机制，L2 可适当排列 | KNOW-07/10、ACTOR-07 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "Q48",
+      "namespace": "research",
+      "source": "docs/research/RESEARCH-INDEX.md",
+      "line": 110,
+      "section": "4. 最终确认 Q46–Q63",
+      "row": "| Q48 | 允许原生原子/复合操作，或 L4 自行实现技巧 | INTERACTION §1 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "Q49",
+      "namespace": "research",
+      "source": "docs/research/RESEARCH-INDEX.md",
+      "line": 111,
+      "section": "4. 最终确认 Q46–Q63",
+      "row": "| Q49 | 异步容忍信息差，游戏不等待 SkyLyn 计算 | INT-02、ASYNC |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "Q50",
+      "namespace": "research",
+      "source": "docs/research/RESEARCH-INDEX.md",
+      "line": 112,
+      "section": "4. 最终确认 Q46–Q63",
+      "row": "| Q50 | 已知能力继续，未知降级、关闭或拒绝 | KNOW-06、INT-01 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "Q51",
+      "namespace": "research",
+      "source": "docs/research/RESEARCH-INDEX.md",
+      "line": 113,
+      "section": "4. 最终确认 Q46–Q63",
+      "row": "| Q51 | L2 确定事实及时序，L0 推算兜底 | RES-05、KNOW-10 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "Q52",
+      "namespace": "research",
+      "source": "docs/research/RESEARCH-INDEX.md",
+      "line": 114,
+      "section": "4. 最终确认 Q46–Q63",
+      "row": "| Q52 | 交互 API 版本、兼容及测试 | INTERACTION §§2、7 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "Q53",
+      "namespace": "research",
+      "source": "docs/research/RESEARCH-INDEX.md",
+      "line": 115,
+      "section": "4. 最终确认 Q46–Q63",
+      "row": "| Q53 | 统一基础协议、宿主领域扩展 | INT-01 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "Q54",
+      "namespace": "research",
+      "source": "docs/research/RESEARCH-INDEX.md",
+      "line": 116,
+      "section": "4. 最终确认 Q46–Q63",
+      "row": "| Q54 | 全部已得有效候选，不随机迫选 | KNOW-07 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "Q55",
+      "namespace": "research",
+      "source": "docs/research/RESEARCH-INDEX.md",
+      "line": 117,
+      "section": "4. 最终确认 Q46–Q63",
+      "row": "| Q55 | 分级诊断，决策矛盾 FATAL，不替初学者或有缺陷 L1 决策 | DIAG-01、DEC-05 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "Q56",
+      "namespace": "research",
+      "source": "docs/research/RESEARCH-INDEX.md",
+      "line": 118,
+      "section": "4. 最终确认 Q46–Q63",
+      "row": "| Q56 | L2 预案，L3 再反馈，等待继续有效工作，完成后后备 | TASK-05、ACTOR-03 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "Q57",
+      "namespace": "research",
+      "source": "docs/research/RESEARCH-INDEX.md",
+      "line": 119,
+      "section": "4. 最终确认 Q46–Q63",
+      "row": "| Q57 | 尊重实际原生控制入口，不人为转移不存在的炮手权限 | ACTOR-06 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "Q58",
+      "namespace": "research",
+      "source": "docs/research/RESEARCH-INDEX.md",
+      "line": 120,
+      "section": "4. 最终确认 Q46–Q63",
+      "row": "| Q58 | L0 更新规则时暂停决策分析，完成才恢复 | KNOW-09 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "Q59",
+      "namespace": "research",
+      "source": "docs/research/RESEARCH-INDEX.md",
+      "line": 121,
+      "section": "4. 最终确认 Q46–Q63",
+      "row": "| Q59 | 先实证再抽离通用库，反哺 VERA20K、Minecraft、SC2 | REFERENCE §6 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "Q60",
+      "namespace": "research",
+      "source": "docs/research/RESEARCH-INDEX.md",
+      "line": 122,
+      "section": "4. 最终确认 Q46–Q63",
+      "row": "| Q60 | 提前设计核心符合性及扩展覆盖，当前验证构造优先 | CONFORMANCE §10 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "Q61",
+      "namespace": "research",
+      "source": "docs/research/RESEARCH-INDEX.md",
+      "line": 123,
+      "section": "4. 最终确认 Q46–Q63",
+      "row": "| Q61 | 有期限按期返回并终止；无期限则完整范围完成或超时 | KNOW-08、L0-SDK §4 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "Q62",
+      "namespace": "research",
+      "source": "docs/research/RESEARCH-INDEX.md",
+      "line": 124,
+      "section": "4. 最终确认 Q46–Q63",
+      "row": "| Q62 | FATAL 局部隔离，无关合法工作继续 | DIAG-01 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "Q63",
+      "namespace": "research",
+      "source": "docs/research/RESEARCH-INDEX.md",
+      "line": 125,
+      "section": "4. 最终确认 Q46–Q63",
+      "row": "| Q63 | 标准/非对称配置，允许识别宿主额外能力，不自行实现作弊 | FAIR-01/02 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "Q64",
+      "namespace": "research",
+      "source": "docs/research/POST-V2-DESIGN.md",
+      "line": 13,
+      "section": "2. 最终答复与新案例索引",
+      "row": "| Q64 | 默认标准设计的全部内容和答案；调用者可显式指定返回内容 | [RM-012](../note/SkyLyn-RM-012-决策依据完整性与专业认知.md) |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "Q65",
+      "namespace": "research",
+      "source": "docs/research/POST-V2-DESIGN.md",
+      "line": 14,
+      "section": "2. 最终答复与新案例索引",
+      "row": "| Q65 | 重点是游戏内行动成本；游戏外计算成本单列；已有有效行动时不因搜索其他可能而空等 | RM-013 §§1、5 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "Q66",
+      "namespace": "research",
+      "source": "docs/research/POST-V2-DESIGN.md",
+      "line": 15,
+      "section": "2. 最终答复与新案例索引",
+      "row": "| Q66 | L1–L4 分别具有自身预算意识、信任下层；不集中审批微操 | RM-013 §4 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "Q67",
+      "namespace": "research",
+      "source": "docs/research/POST-V2-DESIGN.md",
+      "line": 16,
+      "section": "2. 最终答复与新案例索引",
+      "row": "| Q67 | 主要针对 VERA20K 生产单位的原始目的；不强制适用 Minecraft 初始 Actor；权重算法非当前重点 | [RM-014](../note/SkyLyn-RM-014-生产目的溯源与局内决策复盘.md) |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "Q68",
+      "namespace": "research",
+      "source": "docs/research/POST-V2-DESIGN.md",
+      "line": 17,
+      "section": "2. 最终答复与新案例索引",
+      "row": "| Q68 | L1 同时理解过去、现在、未来；本局实际成败是本局决定依据 | RM-014 §2 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "Q69",
+      "namespace": "research",
+      "source": "docs/research/POST-V2-DESIGN.md",
+      "line": 18,
+      "section": "2. 最终答复与新案例索引",
+      "row": "| Q69 | 主仓库维护 Rust 公共工具，方便调用及复现；工具本身独立自洽；完整运行框架范围未定 | [RM-015](../note/SkyLyn-RM-015-退化抑制与Rust公共工具库.md) |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "Q70",
+      "namespace": "research",
+      "source": "docs/research/POST-V2-DESIGN.md",
+      "line": 19,
+      "section": "2. 最终答复与新案例索引",
+      "row": "| Q70 | 开源复用不限制参赛用途；参赛资格依赛事规则，实际原创贡献应如实披露 | [COMPETITION-POLICY](../../COMPETITION-POLICY.md) |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "Q71",
+      "namespace": "research",
+      "source": "docs/research/POST-V2-DESIGN.md",
+      "line": 20,
+      "section": "2. 最终答复与新案例索引",
+      "row": "| Q71 | 保护公共既有成果，尊重独立新发明；采用标准许可与防御性公开，不另加专利用途限制 | [PATENT-POLICY](../../PATENT-POLICY.md) |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "Q72",
+      "namespace": "research",
+      "source": "docs/research/POST-V2-DESIGN.md",
+      "line": 21,
+      "section": "2. 最终答复与新案例索引",
+      "row": "| Q72 | 欢迎开放贡献，不垄断他人的独立成果；DCO，不默认要求版权转让；创始人主导官方治理 | [GOVERNANCE](../../GOVERNANCE.md)、[CONTRIBUTING](../../CONTRIBUTING.md) |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "DR-Q01",
+      "namespace": "DR-001",
+      "source": "docs/research/DR-001-ENGINEERING-SUPPLEMENT.zh.md",
+      "line": 74,
+      "section": "6. 完整问答追踪",
+      "row": "| DR-Q01 | RTS 长程负担、移动端、行动不便及初学者；访谈仅为非正式观察 | RM-016 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "DR-Q02",
+      "namespace": "DR-001",
+      "source": "docs/research/DR-001-ENGINEERING-SUPPLEMENT.zh.md",
+      "line": 75,
+      "section": "6. 完整问答追踪",
+      "row": "| DR-Q02 | 充分强度是协作的重要基础，不能只强调服从 | RM-016、019 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "DR-Q03",
+      "namespace": "DR-001",
+      "source": "docs/research/DR-001-ENGINEERING-SUPPLEMENT.zh.md",
+      "line": 76,
+      "section": "6. 完整问答追踪",
+      "row": "| DR-Q03 | 相对需求的优势；保留资源及未来选择，不只追求胜利 | RM-016 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "DR-Q04",
+      "namespace": "DR-001",
+      "source": "docs/research/DR-001-ENGINEERING-SUPPLEMENT.zh.md",
+      "line": 77,
+      "section": "6. 完整问答追踪",
+      "row": "| DR-Q04 | L0 专业解释与 L2 过程管理为 L1 减负 | RM-017 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "DR-Q05",
+      "namespace": "DR-001",
+      "source": "docs/research/DR-001-ENGINEERING-SUPPLEMENT.zh.md",
+      "line": 78,
+      "section": "6. 完整问答追踪",
+      "row": "| DR-Q05 | L0 如操作系统、字典、封装和例句 | RM-017 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "DR-Q06",
+      "namespace": "DR-001",
+      "source": "docs/research/DR-001-ENGINEERING-SUPPLEMENT.zh.md",
+      "line": 79,
+      "section": "6. 完整问答追踪",
+      "row": "| DR-Q06 | L1 可有战略偏好；L0/L2 不另立战略目的 | RM-016 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "DR-Q07",
+      "namespace": "DR-001",
+      "source": "docs/research/DR-001-ENGINEERING-SUPPLEMENT.zh.md",
+      "line": 80,
+      "section": "6. 完整问答追踪",
+      "row": "| DR-Q07 | 盟军第四关玩家与 AutoPlay 并行工作，作者报告案例 | RM-016 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "DR-Q08",
+      "namespace": "DR-001",
+      "source": "docs/research/DR-001-ENGINEERING-SUPPLEMENT.zh.md",
+      "line": 81,
+      "section": "6. 完整问答追踪",
+      "row": "| DR-Q08 | 强度、功能覆盖、协调和可复用范式仍需改进 | RM-019 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "DR-Q09",
+      "namespace": "DR-001",
+      "source": "docs/research/DR-001-ENGINEERING-SUPPLEMENT.zh.md",
+      "line": 82,
+      "section": "6. 完整问答追踪",
+      "row": "| DR-Q09 | 从规则理解出发的代码驱动智能，避免固定全局流程 | RM-016、017、019 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "DR-Q10",
+      "namespace": "DR-001",
+      "source": "docs/research/DR-001-ENGINEERING-SUPPLEMENT.zh.md",
+      "line": 83,
+      "section": "6. 完整问答追踪",
+      "row": "| DR-Q10 | 减少不必要硬编码；兼顾独立 BOT 与协作减负 | RM-016、017、019 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "DR-Q11",
+      "namespace": "DR-001",
+      "source": "docs/research/DR-001-ENGINEERING-SUPPLEMENT.zh.md",
+      "line": 84,
+      "section": "6. 完整问答追踪",
+      "row": "| DR-Q11 | 生产/战斗/能力门控与意图配置，不提倡刻意削弱能力 | RM-016 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "DR-Q12",
+      "namespace": "DR-001",
+      "source": "docs/research/DR-001-ENGINEERING-SUPPLEMENT.zh.md",
+      "line": 85,
+      "section": "6. 完整问答追踪",
+      "row": "| DR-Q12 | 即使 L1 判断较差，仍尊重其合法有效决定；L0/L2 客观 | RM-016 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "DR-Q13",
+      "namespace": "DR-001",
+      "source": "docs/research/DR-001-ENGINEERING-SUPPLEMENT.zh.md",
+      "line": 86,
+      "section": "6. 完整问答追踪",
+      "row": "| DR-Q13 | 职责内自洽与量化单一场景评价；不宣称数学全局最优 | RM-016、019 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "DR-Q14",
+      "namespace": "DR-001",
+      "source": "docs/research/DR-001-ENGINEERING-SUPPLEMENT.zh.md",
+      "line": 87,
+      "section": "6. 完整问答追踪",
+      "row": "| DR-Q14 | 工具、组件、框架、开发方法及复用模型均希望发展 | RM-019 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "DR-Q15",
+      "namespace": "DR-001",
+      "source": "docs/research/DR-001-ENGINEERING-SUPPLEMENT.zh.md",
+      "line": 88,
+      "section": "6. 完整问答追踪",
+      "row": "| DR-Q15 | 默认持续提醒，显式禁止例外；Actor 理解自身可能死亡 | RM-016 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "DR-Q16",
+      "namespace": "DR-001",
+      "source": "docs/research/DR-001-ENGINEERING-SUPPLEMENT.zh.md",
+      "line": 89,
+      "section": "6. 完整问答追踪",
+      "row": "| DR-Q16 | 员工式自主选择；可咨询，未获附加指示仍在既有授权内工作 | RM-016 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "DR-Q17",
+      "namespace": "DR-001",
+      "source": "docs/research/DR-001-ENGINEERING-SUPPLEMENT.zh.md",
+      "line": 90,
+      "section": "6. 完整问答追踪",
+      "row": "| DR-Q17 | L1 可将管理选择托管给 L2 | RM-016、018 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "DR-Q18",
+      "namespace": "DR-001",
+      "source": "docs/research/DR-001-ENGINEERING-SUPPLEMENT.zh.md",
+      "line": 91,
+      "section": "6. 完整问答追踪",
+      "row": "| DR-Q18 | 从实际实现汇总可自由组合的标准模板 | RM-019 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "DR-Q19",
+      "namespace": "DR-001",
+      "source": "docs/research/DR-001-ENGINEERING-SUPPLEMENT.zh.md",
+      "line": 92,
+      "section": "6. 完整问答追踪",
+      "row": "| DR-Q19 | 每次 L1 思考可见尚未解除的显式警告 | RM-016 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "DR-Q20",
+      "namespace": "DR-001",
+      "source": "docs/research/DR-001-ENGINEERING-SUPPLEMENT.zh.md",
+      "line": 93,
+      "section": "6. 完整问答追踪",
+      "row": "| DR-Q20 | Actor 状态变化后仍须具备风险判断与工作能力 | RM-016 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "DR-Q21",
+      "namespace": "DR-001",
+      "source": "docs/research/DR-001-ENGINEERING-SUPPLEMENT.zh.md",
+      "line": 94,
+      "section": "6. 完整问答追踪",
+      "row": "| DR-Q21 | 既有机制：L3 上报、L2 持久化处理、L1 使用事实 | RM-016、018 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "DR-Q22",
+      "namespace": "DR-001",
+      "source": "docs/research/DR-001-ENGINEERING-SUPPLEMENT.zh.md",
+      "line": 95,
+      "section": "6. 完整问答追踪",
+      "row": "| DR-Q22 | L2 应分配；未分配时 L3 依法择优，不转嫁组织失误 | RM-016、018 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "DR-Q23",
+      "namespace": "DR-001",
+      "source": "docs/research/DR-001-ENGINEERING-SUPPLEMENT.zh.md",
+      "line": 96,
+      "section": "6. 完整问答追踪",
+      "row": "| DR-Q23 | L0 可查询 L3/L4 的实际实现能力 | RM-017 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "DR-Q24",
+      "namespace": "DR-001",
+      "source": "docs/research/DR-001-ENGINEERING-SUPPLEMENT.zh.md",
+      "line": 97,
+      "section": "6. 完整问答追踪",
+      "row": "| DR-Q24 | 允许行为级不同实现及成熟度共存，L0 标注状态 | RM-017、019 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "DR-Q25",
+      "namespace": "DR-001",
+      "source": "docs/research/DR-001-ENGINEERING-SUPPLEMENT.zh.md",
+      "line": 98,
+      "section": "6. 完整问答追踪",
+      "row": "| DR-Q25 | 多个可量化场景验证功能而非仅看完整对局 | RM-017、019 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "DR-Q26",
+      "namespace": "DR-001",
+      "source": "docs/research/DR-001-ENGINEERING-SUPPLEMENT.zh.md",
+      "line": 99,
+      "section": "6. 完整问答追踪",
+      "row": "| DR-Q26 | 组合成熟度尚不确定；希望 L0 适配建立在可组合工具上 | RM-017、019 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "DR-Q27",
+      "namespace": "DR-001",
+      "source": "docs/research/DR-001-ENGINEERING-SUPPLEMENT.zh.md",
+      "line": 100,
+      "section": "6. 完整问答追踪",
+      "row": "| DR-Q27 | 原题实验方案 B 可以使用；通用选型/门控政策未定 | RM-017 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "DR-Q28",
+      "namespace": "DR-001",
+      "source": "docs/research/DR-001-ENGINEERING-SUPPLEMENT.zh.md",
+      "line": 101,
+      "section": "6. 完整问答追踪",
+      "row": "| DR-Q28 | 测试产生的经验属于 L0 | RM-017 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "DR-Q29",
+      "namespace": "DR-001",
+      "source": "docs/research/DR-001-ENGINEERING-SUPPLEMENT.zh.md",
+      "line": 102,
+      "section": "6. 完整问答追踪",
+      "row": "| DR-Q29 | 盖棺定论；L0 不负责正常游戏中主动积累经验认知 | RM-017 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "DR-Q30",
+      "namespace": "DR-001",
+      "source": "docs/research/DR-001-ENGINEERING-SUPPLEMENT.zh.md",
+      "line": 103,
+      "section": "6. 完整问答追踪",
+      "row": "| DR-Q30 | 工具级条件向量与经验反馈，允许符合条件的复用 | RM-017 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "DR-Q31",
+      "namespace": "DR-001",
+      "source": "docs/research/DR-001-ENGINEERING-SUPPLEMENT.zh.md",
+      "line": 104,
+      "section": "6. 完整问答追踪",
+      "row": "| DR-Q31 | 严格条件；粗略条件下的结果必须显式声明 | RM-017 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "DR-Q32",
+      "namespace": "DR-001",
+      "source": "docs/research/DR-001-ENGINEERING-SUPPLEMENT.zh.md",
+      "line": 105,
+      "section": "6. 完整问答追踪",
+      "row": "| DR-Q32 | 内部显式标记；开发、基准、评价、成熟后结构化持久 | RM-017、019 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "DR-Q33",
+      "namespace": "DR-001",
+      "source": "docs/research/DR-001-ENGINEERING-SUPPLEMENT.zh.md",
+      "line": 106,
+      "section": "6. 完整问答追踪",
+      "row": "| DR-Q33 | 理论与实际经验的战略取舍由 L1 决定 | RM-016、017 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "DR-Q34",
+      "namespace": "DR-001",
+      "source": "docs/research/DR-001-ENGINEERING-SUPPLEMENT.zh.md",
+      "line": 107,
+      "section": "6. 完整问答追踪",
+      "row": "| DR-Q34 | 教学可行但不是目前重点；观察行为也可能学习 | RM-016 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "DR-Q35",
+      "namespace": "DR-001",
+      "source": "docs/research/DR-001-ENGINEERING-SUPPLEMENT.zh.md",
+      "line": 108,
+      "section": "6. 完整问答追踪",
+      "row": "| DR-Q35 | 预生产协作池；生产目的溯源；L3 直接查询已有服务资源 | RM-018 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "DR-Q36",
+      "namespace": "DR-001",
+      "source": "docs/research/DR-001-ENGINEERING-SUPPLEMENT.zh.md",
+      "line": 109,
+      "section": "6. 完整问答追踪",
+      "row": "| DR-Q36 | 预留最小行动组、兼容调拨；无闲置时 L2 裁决 | RM-018 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "DR-Q37",
+      "namespace": "DR-001",
+      "source": "docs/research/DR-001-ENGINEERING-SUPPLEMENT.zh.md",
+      "line": 110,
+      "section": "6. 完整问答追踪",
+      "row": "| DR-Q37 | 通用服务接口、防退化及消融实验 | RM-018、019 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "DR-Q38",
+      "namespace": "DR-001",
+      "source": "docs/research/DR-001-ENGINEERING-SUPPLEMENT.zh.md",
+      "line": 111,
+      "section": "6. 完整问答追踪",
+      "row": "| DR-Q38 | 当前池职责第一；超范围工作由 L2 重新划分 | RM-016、018 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "DR-Q39",
+      "namespace": "DR-001",
+      "source": "docs/research/DR-001-ENGINEERING-SUPPLEMENT.zh.md",
+      "line": 112,
+      "section": "6. 完整问答追踪",
+      "row": "| DR-Q39 | 任务外意外需上报协调；共享 L0 降低开销，毫秒预期未测 | RM-016 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "DR-Q40",
+      "namespace": "DR-001",
+      "source": "docs/research/DR-001-ENGINEERING-SUPPLEMENT.zh.md",
+      "line": 113,
+      "section": "6. 完整问答追踪",
+      "row": "| DR-Q40 | L2 充分授权，依据可做/不可做范围决定上报 | RM-016 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "DR-Q41",
+      "namespace": "DR-001",
+      "source": "docs/research/DR-001-ENGINEERING-SUPPLEMENT.zh.md",
+      "line": 114,
+      "section": "6. 完整问答追踪",
+      "row": "| DR-Q41 | 等待保持有效原任务；高影响单位细粒度授权 | RM-016 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "DR-Q42",
+      "namespace": "DR-001",
+      "source": "docs/research/DR-001-ENGINEERING-SUPPLEMENT.zh.md",
+      "line": 115,
+      "section": "6. 完整问答追踪",
+      "row": "| DR-Q42 | 线程池类比、最低/标准/条件扩充容量 | RM-018 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "DR-Q43",
+      "namespace": "DR-001",
+      "source": "docs/research/DR-001-ENGINEERING-SUPPLEMENT.zh.md",
+      "line": 116,
+      "section": "6. 完整问答追踪",
+      "row": "| DR-Q43 | “L1如果显式运行的话L2自行组织”；暂按管理授权解释 | RM-016、018 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "DR-Q44",
+      "namespace": "DR-001",
+      "source": "docs/research/DR-001-ENGINEERING-SUPPLEMENT.zh.md",
+      "line": 117,
+      "section": "6. 完整问答追踪",
+      "row": "| DR-Q44 | L1 可用 IF/ELSE/THEN 条件策略，不锁定容量口径 | RM-018 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "DR-Q45",
+      "namespace": "DR-001",
+      "source": "docs/research/DR-001-ENGINEERING-SUPPLEMENT.zh.md",
+      "line": 118,
+      "section": "6. 完整问答追踪",
+      "row": "| DR-Q45 | 允许嵌套；管理工具由 L0 实现、L2 使用 | RM-018、019 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "DR-S01",
+      "namespace": "DR-001",
+      "source": "docs/research/DR-001-ENGINEERING-SUPPLEMENT.zh.md",
+      "line": 119,
+      "section": "6. 完整问答追踪",
+      "row": "| DR-S01 | 显式指定必须；有效职责内未指定细节最大自治，信任下层能力 | RM-016–019 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "S01",
+      "namespace": "RM-004",
+      "source": "docs/note/SkyLyn-RM-004-工程参考架构与场景化实现.md",
+      "line": 1249,
+      "section": "15. 统一工程验收记录",
+      "row": "| S01 持续任务 | TASK-01、ACTOR-02/04、EFFECT-01 | C-T04、C-L02、C-F01 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "S02",
+      "namespace": "RM-004",
+      "source": "docs/note/SkyLyn-RM-004-工程参考架构与场景化实现.md",
+      "line": 1250,
+      "section": "15. 统一工程验收记录",
+      "row": "| S02 共享阻塞 | DEC-03、RES-01/04 | C-D04、C-R04 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "S03",
+      "namespace": "RM-004",
+      "source": "docs/note/SkyLyn-RM-004-工程参考架构与场景化实现.md",
+      "line": 1251,
+      "section": "15. 统一工程验收记录",
+      "row": "| S03 工具箱 | TASK-01/02、RES-01/04、ACTOR-02/05 | C-T03、C-L04 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "S04",
+      "namespace": "RM-004",
+      "source": "docs/note/SkyLyn-RM-004-工程参考架构与场景化实现.md",
+      "line": 1252,
+      "section": "15. 统一工程验收记录",
+      "row": "| S04 共享情报 | AUTH-05、KNOW-03、RES-04 | C-A06、C-K02 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "S05",
+      "namespace": "RM-004",
+      "source": "docs/note/SkyLyn-RM-004-工程参考架构与场景化实现.md",
+      "line": 1253,
+      "section": "15. 统一工程验收记录",
+      "row": "| S05 任务颗粒度 | DEC-02、ACTOR-04 | C-D02/03 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "S06",
+      "namespace": "RM-004",
+      "source": "docs/note/SkyLyn-RM-004-工程参考架构与场景化实现.md",
+      "line": 1254,
+      "section": "15. 统一工程验收记录",
+      "row": "| S06 禁战与升级 | AUTH-02/03、ACTOR-05、EXEC-01/02 | C-L04、C-E02 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "S07",
+      "namespace": "RM-004",
+      "source": "docs/note/SkyLyn-RM-004-工程参考架构与场景化实现.md",
+      "line": 1255,
+      "section": "15. 统一工程验收记录",
+      "row": "| S07 复合移动 | EXEC-01/03、KNOW-05 | C-E03 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "S08",
+      "namespace": "RM-004",
+      "source": "docs/note/SkyLyn-RM-004-工程参考架构与场景化实现.md",
+      "line": 1256,
+      "section": "15. 统一工程验收记录",
+      "row": "| S08 部分生产 | TASK-02/03、EFFECT-01/02 | C-T02/03、C-F02 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "S09",
+      "namespace": "RM-004",
+      "source": "docs/note/SkyLyn-RM-004-工程参考架构与场景化实现.md",
+      "line": 1257,
+      "section": "15. 统一工程验收记录",
+      "row": "| S09 MOD | KNOW-05/06、EXT-01 | C-K04/05/06 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "S10",
+      "namespace": "RM-004",
+      "source": "docs/note/SkyLyn-RM-004-工程参考架构与场景化实现.md",
+      "line": 1258,
+      "section": "15. 统一工程验收记录",
+      "row": "| S10 工厂固定约束 | DEC-02/03、TASK-03 | C-D02/04、V-01 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "S11",
+      "namespace": "RM-004",
+      "source": "docs/note/SkyLyn-RM-004-工程参考架构与场景化实现.md",
+      "line": 1259,
+      "section": "15. 统一工程验收记录",
+      "row": "| S11 规避 | ACTOR-04、EXEC-01/02、AUTH-04 | C-E01/02、V-03 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "S12",
+      "namespace": "RM-004",
+      "source": "docs/note/SkyLyn-RM-004-工程参考架构与场景化实现.md",
+      "line": 1260,
+      "section": "15. 统一工程验收记录",
+      "row": "| S12 跨宿主生产 | LAYER-02、RES-01、DEC-03 | C-R04、C-E03 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "S13",
+      "namespace": "RM-004",
+      "source": "docs/note/SkyLyn-RM-004-工程参考架构与场景化实现.md",
+      "line": 1261,
+      "section": "15. 统一工程验收记录",
+      "row": "| S13 异步 | ASYNC-01/02/03、AUTH-04 | C-S01/02/03 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "S14",
+      "namespace": "RM-004",
+      "source": "docs/note/SkyLyn-RM-004-工程参考架构与场景化实现.md",
+      "line": 1262,
+      "section": "15. 统一工程验收记录",
+      "row": "| S14 Agent | EXT-01、AUTH-05、ASYNC-02 | C-X01、C-A06 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "R5-S01–02",
+      "namespace": "RM-005",
+      "source": "docs/note/SkyLyn-RM-005-智能自洽性后果感知与组织协作.md",
+      "line": 865,
+      "section": "12. 与冻结规范的关系及研究评价",
+      "row": "| R5-S01–02 | DEC-02、ACTOR-02/04/05、EXEC-01/02、AUTH-02 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "R5-S03–04",
+      "namespace": "RM-005",
+      "source": "docs/note/SkyLyn-RM-005-智能自洽性后果感知与组织协作.md",
+      "line": 866,
+      "section": "12. 与冻结规范的关系及研究评价",
+      "row": "| R5-S03–04 | DEC-03、ACTOR-05、EXEC-02/03、TASK-02/03 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "R5-S05–06",
+      "namespace": "RM-005",
+      "source": "docs/note/SkyLyn-RM-005-智能自洽性后果感知与组织协作.md",
+      "line": 867,
+      "section": "12. 与冻结规范的关系及研究评价",
+      "row": "| R5-S05–06 | AUTH-05、KNOW-03、RES-01、ACTOR-01/04/05 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "R5-S07–08",
+      "namespace": "RM-005",
+      "source": "docs/note/SkyLyn-RM-005-智能自洽性后果感知与组织协作.md",
+      "line": 868,
+      "section": "12. 与冻结规范的关系及研究评价",
+      "row": "| R5-S07–08 | AUTH-02/03、RES-01、ACTOR-04、EXEC-01/03 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "R5-S09–10",
+      "namespace": "RM-005",
+      "source": "docs/note/SkyLyn-RM-005-智能自洽性后果感知与组织协作.md",
+      "line": 869,
+      "section": "12. 与冻结规范的关系及研究评价",
+      "row": "| R5-S09–10 | DEC-02/03、RES-01/04、EFFECT-01/02 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "R5-S11–12",
+      "namespace": "RM-005",
+      "source": "docs/note/SkyLyn-RM-005-智能自洽性后果感知与组织协作.md",
+      "line": 870,
+      "section": "12. 与冻结规范的关系及研究评价",
+      "row": "| R5-S11–12 | LAYER-01/02、RES-01/03、TASK-01/03、AUTH-04 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "R5-S13",
+      "namespace": "RM-005",
+      "source": "docs/note/SkyLyn-RM-005-智能自洽性后果感知与组织协作.md",
+      "line": 871,
+      "section": "12. 与冻结规范的关系及研究评价",
+      "row": "| R5-S13 | TASK-02/03、RES-01、EXEC-02/03 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "R5-S14",
+      "namespace": "RM-005",
+      "source": "docs/note/SkyLyn-RM-005-智能自洽性后果感知与组织协作.md",
+      "line": 872,
+      "section": "12. 与冻结规范的关系及研究评价",
+      "row": "| R5-S14 | KNOW-01/02/03/04、DEC-01/02/03、EXT-01 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "R5-S15–16",
+      "namespace": "RM-005",
+      "source": "docs/note/SkyLyn-RM-005-智能自洽性后果感知与组织协作.md",
+      "line": 873,
+      "section": "12. 与冻结规范的关系及研究评价",
+      "row": "| R5-S15–16 | ASYNC-01/02/03、AUTH-04/05、EXT-01 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "Q01",
+      "namespace": "RM-005",
+      "source": "docs/note/SkyLyn-RM-005-智能自洽性后果感知与组织协作.md",
+      "line": 910,
+      "section": "13. 设计者 Q01–Q15 答复索引",
+      "row": "| Q01 | 下播颗粒度与自治自洽；L4 遵守显式限制，宽泛请求允许合法准备及组合 | §2 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "Q02",
+      "namespace": "RM-005",
+      "source": "docs/note/SkyLyn-RM-005-智能自洽性后果感知与组织协作.md",
+      "line": 911,
+      "section": "13. 设计者 Q01–Q15 答复索引",
+      "row": "| Q02 | 采矿等使命内自主处理进食、战斗、治疗、运输、探索、火把等合理行为 | §2.4 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "Q03",
+      "namespace": "RM-005",
+      "source": "docs/note/SkyLyn-RM-005-智能自洽性后果感知与组织协作.md",
+      "line": 912,
+      "section": "13. 设计者 Q01–Q15 答复索引",
+      "row": "| Q03 | 意外超界反馈，结合任务后果、重要性及可替代性；减少层层微观请示 | §3–4 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "Q04",
+      "namespace": "RM-005",
+      "source": "docs/note/SkyLyn-RM-005-智能自洽性后果感知与组织协作.md",
+      "line": 913,
+      "section": "13. 设计者 Q01–Q15 答复索引",
+      "row": "| Q04 | L2 持久化信息，L3 可授权跨队伍查询 | §5.1 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "Q05",
+      "namespace": "RM-005",
+      "source": "docs/note/SkyLyn-RM-005-智能自洽性后果感知与组织协作.md",
+      "line": 914,
+      "section": "13. 设计者 Q01–Q15 答复索引",
+      "row": "| Q05 | L2 决定协助分派，倾向后备资源池 | §5.3–4 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "Q06",
+      "namespace": "RM-005",
+      "source": "docs/note/SkyLyn-RM-005-智能自洽性后果感知与组织协作.md",
+      "line": 915,
+      "section": "13. 设计者 Q01–Q15 答复索引",
+      "row": "| Q06 | 任务优先级；同级先感知者主动通知并避让 | §6.2 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "Q07",
+      "namespace": "RM-005",
+      "source": "docs/note/SkyLyn-RM-005-智能自洽性后果感知与组织协作.md",
+      "line": 916,
+      "section": "13. 设计者 Q01–Q15 答复索引",
+      "row": "| Q07 | L1 决策，L2 结合持久化信息与 Task Queue 发现效果冲突 | §7 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "Q08",
+      "namespace": "RM-005",
+      "source": "docs/note/SkyLyn-RM-005-智能自洽性后果感知与组织协作.md",
+      "line": 917,
+      "section": "13. 设计者 Q01–Q15 答复索引",
+      "row": "| Q08 | L2 依据 L0 建议协调多个任务的有效成果 | §7.4 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "Q09",
+      "namespace": "RM-005",
+      "source": "docs/note/SkyLyn-RM-005-智能自洽性后果感知与组织协作.md",
+      "line": 918,
+      "section": "13. 设计者 Q01–Q15 答复索引",
+      "row": "| Q09 | L2 是副官；L1 指定则不擅改，委托范围内可调配；L1 可由 Jev、LLM、人类承担 | §4.1 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "Q10",
+      "namespace": "RM-005",
+      "source": "docs/note/SkyLyn-RM-005-智能自洽性后果感知与组织协作.md",
+      "line": 919,
+      "section": "13. 设计者 Q01–Q15 答复索引",
+      "row": "| Q10 | 充分信任的 Actor 可获较大自治，超界异常则反馈 | §2、4、14 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "Q11",
+      "namespace": "RM-005",
+      "source": "docs/note/SkyLyn-RM-005-智能自洽性后果感知与组织协作.md",
+      "line": 920,
+      "section": "13. 设计者 Q01–Q15 答复索引",
+      "row": "| Q11 | L0 提供多个答案，L1 可选择或提出新选择，L0 不决定 | §4.2 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "Q12",
+      "namespace": "RM-005",
+      "source": "docs/note/SkyLyn-RM-005-智能自洽性后果感知与组织协作.md",
+      "line": 921,
+      "section": "13. 设计者 Q01–Q15 答复索引",
+      "row": "| Q12 | 允许多 L2 分域管理；倾向统一 L1，内部可有专家 | §8 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "Q13",
+      "namespace": "RM-005",
+      "source": "docs/note/SkyLyn-RM-005-智能自洽性后果感知与组织协作.md",
+      "line": 922,
+      "section": "13. 设计者 Q01–Q15 答复索引",
+      "row": "| Q13 | L2 处理死亡与协作修复，不让 L3 监控整个组织 | §5.5 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "Q14",
+      "namespace": "RM-005",
+      "source": "docs/note/SkyLyn-RM-005-智能自洽性后果感知与组织协作.md",
+      "line": 923,
+      "section": "13. 设计者 Q01–Q15 答复索引",
+      "row": "| Q14 | 同等条件先来者优先，后来者可调整任务内顺序 | §6.4–5 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "Q15",
+      "namespace": "RM-005",
+      "source": "docs/note/SkyLyn-RM-005-智能自洽性后果感知与组织协作.md",
+      "line": 924,
+      "section": "13. 设计者 Q01–Q15 答复索引",
+      "row": "| Q15 | L1 决策，L2 分配协作 | §8.2、9 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "R6-S01",
+      "namespace": "RM-006",
+      "source": "docs/note/SkyLyn-RM-006-持续决策基础发展与人机协作.md",
+      "line": 174,
+      "section": "6. 参考验收（UNTESTED）",
+      "row": "| R6-S01 L1 自身 Tick | LLM 延迟、两次快照、迟到决定；Host 继续、L2 不重复建任务、有效修订核对 | TASK-01, ASYNC-01/02 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "R6-S02",
+      "namespace": "RM-006",
+      "source": "docs/note/SkyLyn-RM-006-持续决策基础发展与人机协作.md",
+      "line": 175,
+      "section": "6. 参考验收（UNTESTED）",
+      "row": "| R6-S02 长期储备 | 多次阈值触发、并发产出、撤销；没有重复补充、虚报库存、旧政策复活 | DEC-02/03, RES-04 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "R6-S03",
+      "namespace": "RM-006",
+      "source": "docs/note/SkyLyn-RM-006-持续决策基础发展与人机协作.md",
+      "line": 176,
+      "section": "6. 参考验收（UNTESTED）",
+      "row": "| R6-S03 条件分支 | 条件未知、变化、互斥；按合法依据切换 | KNOW-04, DEC-02 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "R6-S04",
+      "namespace": "RM-006",
+      "source": "docs/note/SkyLyn-RM-006-持续决策基础发展与人机协作.md",
+      "line": 177,
+      "section": "6. 参考验收（UNTESTED）",
+      "row": "| R6-S04 托管矩阵 | 三开关×两种编队模式；逐个核对操作者及受影响对象 | AUTH-01–05 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "R6-S05",
+      "namespace": "RM-006",
+      "source": "docs/note/SkyLyn-RM-006-持续决策基础发展与人机协作.md",
+      "line": 178,
+      "section": "6. 参考验收（UNTESTED）",
+      "row": "| R6-S05 快捷键接管 | 关闭、手动操作、重开、旧结果返回；旧命令不复活，接管不等待报告 | AUTH-04, ASYNC-02 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "R6-S06",
+      "namespace": "RM-006",
+      "source": "docs/note/SkyLyn-RM-006-持续决策基础发展与人机协作.md",
+      "line": 179,
+      "section": "6. 参考验收（UNTESTED）",
+      "row": "| R6-S06 无 L1 | 既有政策、L1 离线、专项任务完成；继续合法基础工作，不新增战略 | DEC-03, ACTOR-03 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "R6-S07",
+      "namespace": "RM-006",
+      "source": "docs/note/SkyLyn-RM-006-持续决策基础发展与人机协作.md",
+      "line": 180,
+      "section": "6. 参考验收（UNTESTED）",
+      "row": "| R6-S07 部分托管优势 | 同需求下对比专项生产和完整能力支撑的生产；观察资源、可用性、玩家负担 | EFFECT-01/02；比较研究 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "R7-S01",
+      "namespace": "RM-007",
+      "source": "docs/note/SkyLyn-RM-007-生命周期状态转换与鲁棒性.md",
+      "line": 185,
+      "section": "6. 验收场景（UNTESTED）",
+      "row": "| R7-S01 | 建造半途取消：旧权限失效、部分成果保留、无重复占用；善后使用新有效授权 | TASK-01–03, AUTH-04 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "R7-S02",
+      "namespace": "RM-007",
+      "source": "docs/note/SkyLyn-RM-007-生命周期状态转换与鲁棒性.md",
+      "line": 186,
+      "section": "6. 验收场景（UNTESTED）",
+      "row": "| R7-S02 | L1 显式移除前，失败/完成记录仍可查；任务存在不等于活动控制 | TASK-01–03 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "R7-S03",
+      "namespace": "RM-007",
+      "source": "docs/note/SkyLyn-RM-007-生命周期状态转换与鲁棒性.md",
+      "line": 187,
+      "section": "6. 验收场景（UNTESTED）",
+      "row": "| R7-S03 | 宿主动作准入后、账本提交前崩溃；重启核对而非盲目重发 | EFFECT-01/02 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "R7-S04",
+      "namespace": "RM-007",
+      "source": "docs/note/SkyLyn-RM-007-生命周期状态转换与鲁棒性.md",
+      "line": 188,
+      "section": "6. 验收场景（UNTESTED）",
+      "row": "| R7-S04 | 读旧档、规则改变、旧消息迟到；代次和世界身份核对 | ASYNC-02, KNOW-03 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "R7-S05",
+      "namespace": "RM-007",
+      "source": "docs/note/SkyLyn-RM-007-生命周期状态转换与鲁棒性.md",
+      "line": 189,
+      "section": "6. 验收场景（UNTESTED）",
+      "row": "| R7-S05 | 搭载、脱离、未托管乘员；独立控制暂停、组合能力合法、无能力并集错误 | ACTOR-01/02, AUTH-03 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "R7-S06",
+      "namespace": "RM-007",
+      "source": "docs/note/SkyLyn-RM-007-生命周期状态转换与鲁棒性.md",
+      "line": 190,
+      "section": "6. 验收场景（UNTESTED）",
+      "row": "| R7-S06 | 单位合成及死亡；旧控制为空、资源结算、新身份独立确认 | RES-03, EFFECT-01 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "R7-S07",
+      "namespace": "RM-007",
+      "source": "docs/note/SkyLyn-RM-007-生命周期状态转换与鲁棒性.md",
+      "line": 191,
+      "section": "6. 验收场景（UNTESTED）",
+      "row": "| R7-S07 | 外部工具抛错、超时、返回旧结果；局部隔离，其他独立工作继续 | KNOW-04/06, ASYNC |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "R7-S08",
+      "namespace": "RM-007",
+      "source": "docs/note/SkyLyn-RM-007-生命周期状态转换与鲁棒性.md",
+      "line": 192,
+      "section": "6. 验收场景（UNTESTED）",
+      "row": "| R7-S08 | 玩家切换托管、MOD 状态变化、服务重启；重建受影响范围，当前授权优先 | AUTH-01/04, RES-03 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "R8-S01",
+      "namespace": "RM-008",
+      "source": "docs/note/SkyLyn-RM-008-规则理解经验分析与智能进化.md",
+      "line": 179,
+      "section": "6. 参考场景（UNTESTED）",
+      "row": "| R8-S01 | 未见单位但使用已知机制；正确识别基本能力，不依赖名称表 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "R8-S02",
+      "namespace": "RM-008",
+      "source": "docs/note/SkyLyn-RM-008-规则理解经验分析与智能进化.md",
+      "line": 180,
+      "section": "6. 参考场景（UNTESTED）",
+      "row": "| R8-S02 | 规则覆盖、陌生特殊效果；已知能力可用，未知不主动触发 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "R8-S03",
+      "namespace": "RM-008",
+      "source": "docs/note/SkyLyn-RM-008-规则理解经验分析与智能进化.md",
+      "line": 181,
+      "section": "6. 参考场景（UNTESTED）",
+      "row": "| R8-S03 | IFV 乘员变化；组合语义随实际规则与状态变化 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "R8-S04",
+      "namespace": "RM-008",
+      "source": "docs/note/SkyLyn-RM-008-规则理解经验分析与智能进化.md",
+      "line": 182,
+      "section": "6. 参考场景（UNTESTED）",
+      "row": "| R8-S04 | 标准/经验结果冲突；分别显示依据，L0 不替调用者决定 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "R8-S05",
+      "namespace": "RM-008",
+      "source": "docs/note/SkyLyn-RM-008-规则理解经验分析与智能进化.md",
+      "line": 183,
+      "section": "6. 参考场景（UNTESTED）",
+      "row": "| R8-S05 | 经验缺失、偏差及旧规则；明确未知，不把旧成功当作当前事实 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "R8-S06",
+      "namespace": "RM-008",
+      "source": "docs/note/SkyLyn-RM-008-规则理解经验分析与智能进化.md",
+      "line": 184,
+      "section": "6. 参考场景（UNTESTED）",
+      "row": "| R8-S06 | B 连续失败，分别注入资源、工具、任务、模型问题；先诊断再调整 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "R8-S07",
+      "namespace": "RM-008",
+      "source": "docs/note/SkyLyn-RM-008-规则理解经验分析与智能进化.md",
+      "line": 185,
+      "section": "6. 参考场景（UNTESTED）",
+      "row": "| R8-S07 | 玩家与 AI 共同产出，重复事件；不重复样本、不伪造归因 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "R8-S08",
+      "namespace": "RM-008",
+      "source": "docs/note/SkyLyn-RM-008-规则理解经验分析与智能进化.md",
+      "line": 186,
+      "section": "6. 参考场景（UNTESTED）",
+      "row": "| R8-S08 | 候选跨域经验转移；隔离不适用规则与观察范围，实验而非直接部署 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "R9-S01",
+      "namespace": "RM-009",
+      "source": "docs/note/SkyLyn-RM-009-实时认知宽容度与计算预算.md",
+      "line": 167,
+      "section": "6. 参考场景（UNTESTED）",
+      "row": "| R9-S01 | 旧矿区情报与合法验证候选；L3 自主选择，跨任务探索由 L2 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "R9-S02",
+      "namespace": "RM-009",
+      "source": "docs/note/SkyLyn-RM-009-实时认知宽容度与计算预算.md",
+      "line": 168,
+      "section": "6. 参考场景（UNTESTED）",
+      "row": "| R9-S02 | 已开始深矿开采，意外发现露天矿；比较剩余成本与切换，保留真实进度 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "R9-S03",
+      "namespace": "RM-009",
+      "source": "docs/note/SkyLyn-RM-009-实时认知宽容度与计算预算.md",
+      "line": 169,
+      "section": "6. 参考场景（UNTESTED）",
+      "row": "| R9-S03 | 小幅改善反复到达；阈值抑制振荡，失效约束不被阈值覆盖 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "R9-S04",
+      "namespace": "RM-009",
+      "source": "docs/note/SkyLyn-RM-009-实时认知宽容度与计算预算.md",
+      "line": 170,
+      "section": "6. 参考场景（UNTESTED）",
+      "row": "| R9-S04 | 5/50/500ms 虚构求解延迟；Host 不等待，迟到结果核对 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "R9-S05",
+      "namespace": "RM-009",
+      "source": "docs/note/SkyLyn-RM-009-实时认知宽容度与计算预算.md",
+      "line": 171,
+      "section": "6. 参考场景（UNTESTED）",
+      "row": "| R9-S05 | 经济与军力不同阶段、重大损失；阶段估计不只依时间 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "R9-S06",
+      "namespace": "RM-009",
+      "source": "docs/note/SkyLyn-RM-009-实时认知宽容度与计算预算.md",
+      "line": 172,
+      "section": "6. 参考场景（UNTESTED）",
+      "row": "| R9-S06 | 观察时间不同、权限撤销；用途时效与现行权限分别核对 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "R9-S07",
+      "namespace": "RM-009",
+      "source": "docs/note/SkyLyn-RM-009-实时认知宽容度与计算预算.md",
+      "line": 173,
+      "section": "6. 参考场景（UNTESTED）",
+      "row": "| R9-S07 | 大量寻路并发、工具超预算；保护原生执行和控制事件，记录尾延迟 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "R9-S08",
+      "namespace": "RM-009",
+      "source": "docs/note/SkyLyn-RM-009-实时认知宽容度与计算预算.md",
+      "line": 174,
+      "section": "6. 参考场景（UNTESTED）",
+      "row": "| R9-S08 | 相同质量目标、不同预算和复杂度；比较有效成果而非仅 CPU |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "R10-S01",
+      "namespace": "RM-010",
+      "source": "docs/note/SkyLyn-RM-010-宿主交互抽象接口契约与智能迁移.md",
+      "line": 311,
+      "section": "8. 参考场景（全部 UNTESTED）",
+      "row": "| R10-S01 | 同一 Host 原生接口和 WASM 接口映射；相同合法输入的观察/操作/效果语义可比较 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "R10-S02",
+      "namespace": "RM-010",
+      "source": "docs/note/SkyLyn-RM-010-宿主交互抽象接口契约与智能迁移.md",
+      "line": 312,
+      "section": "8. 参考场景（全部 UNTESTED）",
+      "row": "| R10-S02 | 同名字段单位、缺省及未知语义变化；不会将未知伪装为零或成功 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "R10-S03",
+      "namespace": "RM-010",
+      "source": "docs/note/SkyLyn-RM-010-宿主交互抽象接口契约与智能迁移.md",
+      "line": 313,
+      "section": "8. 参考场景（全部 UNTESTED）",
+      "row": "| R10-S03 | 两种接口可见范围不同；不泄露受限信息，报告能力差额 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "R10-S04",
+      "namespace": "RM-010",
+      "source": "docs/note/SkyLyn-RM-010-宿主交互抽象接口契约与智能迁移.md",
+      "line": 314,
+      "section": "8. 参考场景（全部 UNTESTED）",
+      "row": "| R10-S04 | 关闭/重开托管、旧异步回执；两适配均遵守当前授权、主体代次和任务身份 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "R10-S05",
+      "namespace": "RM-010",
+      "source": "docs/note/SkyLyn-RM-010-宿主交互抽象接口契约与智能迁移.md",
+      "line": 315,
+      "section": "8. 参考场景（全部 UNTESTED）",
+      "row": "| R10-S05 | 多人载具与战斗要塞；独立控制端口和组合资源正确映射，避免错误能力并集 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "R10-S06",
+      "namespace": "RM-010",
+      "source": "docs/note/SkyLyn-RM-010-宿主交互抽象接口契约与智能迁移.md",
+      "line": 316,
+      "section": "8. 参考场景（全部 UNTESTED）",
+      "row": "| R10-S06 | 原生接受、迟到效果、重启、重复请求；效果与因果分别记录，不盲目重发 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "R10-S07",
+      "namespace": "RM-010",
+      "source": "docs/note/SkyLyn-RM-010-宿主交互抽象接口契约与智能迁移.md",
+      "line": 317,
+      "section": "8. 参考场景（全部 UNTESTED）",
+      "row": "| R10-S07 | 新 MOD 使用已知机制及陌生标签；以机制识别而非身份专项分支 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "R10-S08",
+      "namespace": "RM-010",
+      "source": "docs/note/SkyLyn-RM-010-宿主交互抽象接口契约与智能迁移.md",
+      "line": 318,
+      "section": "8. 参考场景（全部 UNTESTED）",
+      "row": "| R10-S08 | 接口缺少必要原生操作；明确不足、选择已支持方案或反馈，不能虚构等价 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "R10-S09",
+      "namespace": "RM-010",
+      "source": "docs/note/SkyLyn-RM-010-宿主交互抽象接口契约与智能迁移.md",
+      "line": 319,
+      "section": "8. 参考场景（全部 UNTESTED）",
+      "row": "| R10-S09 | WASM 预算、调用开销与合法部署变化；独立记录运行限制与智能质量 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "R10-S10",
+      "namespace": "RM-010",
+      "source": "docs/note/SkyLyn-RM-010-宿主交互抽象接口契约与智能迁移.md",
+      "line": 320,
+      "section": "8. 参考场景（全部 UNTESTED）",
+      "row": "| R10-S10 | 同版本核心使用两个适配器的回放与实机比较；报告差异、失败、复杂度和成果 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "R10-S11",
+      "namespace": "RM-010",
+      "source": "docs/note/SkyLyn-RM-010-宿主交互抽象接口契约与智能迁移.md",
+      "line": 321,
+      "section": "8. 参考场景（全部 UNTESTED）",
+      "row": "| R10-S11 | 跨游戏迁移；核心契约保留，统计必要 L0 和原生适配及智能修改范围 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "R10-S12",
+      "namespace": "RM-010",
+      "source": "docs/note/SkyLyn-RM-010-宿主交互抽象接口契约与智能迁移.md",
+      "line": 322,
+      "section": "8. 参考场景（全部 UNTESTED）",
+      "row": "| R10-S12 | 交互服务异常、玩家干预及恢复；隔离故障，基于实际事实重新建立有效关系 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "Q46",
+      "namespace": "RM-011",
+      "source": "docs/note/SkyLyn-RM-011-公平性能力优势与最终设计澄清.md",
+      "line": 35,
+      "section": "3. Q46–Q53：权责、妥协及宿主交互",
+      "row": "| Q46 | L2 尊重 L1 决策，意外超界请示上级，L3 同理 | CONTRACTS §11.1、DEC-05 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "Q47",
+      "namespace": "RM-011",
+      "source": "docs/note/SkyLyn-RM-011-公平性能力优势与最终设计澄清.md",
+      "line": 36,
+      "section": "3. Q46–Q53：权责、妥协及宿主交互",
+      "row": "| Q47 | L0 默认多人载具优先级/重要性，L2 可适当排列；同一状态共同计算答案一致；希望 L0 提供妥协机制，减少逐级请示与局部争执 | L0-SDK §3、ACTOR-07 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "Q48",
+      "namespace": "RM-011",
+      "source": "docs/note/SkyLyn-RM-011-公平性能力优势与最终设计澄清.md",
+      "line": 37,
+      "section": "3. Q46–Q53：权责、妥协及宿主交互",
+      "row": "| Q48 | 原子操作与宿主复合接口皆允许；不同 CS BOT 可各自维护射击与寻路 | INTERACTION §1 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "Q49",
+      "namespace": "RM-011",
+      "source": "docs/note/SkyLyn-RM-011-公平性能力优势与最终设计澄清.md",
+      "line": 38,
+      "section": "3. Q46–Q53：权责、妥协及宿主交互",
+      "row": "| Q49 | 异步容忍毫秒差；游戏逻辑不因智能计算与命令负担阻塞 | INTERACTION §5 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "Q50",
+      "namespace": "RM-011",
+      "source": "docs/note/SkyLyn-RM-011-公平性能力优势与最终设计澄清.md",
+      "line": 39,
+      "section": "3. Q46–Q53：权责、妥协及宿主交互",
+      "row": "| Q50 | 按能力降级、关闭功能，必要时拒绝处理；未知功能不必禁用基础单位，无效对象不干预或建造 | INTERACTION §2、KNOW-06 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "Q51",
+      "namespace": "RM-011",
+      "source": "docs/note/SkyLyn-RM-011-公平性能力优势与最终设计澄清.md",
+      "line": 40,
+      "section": "3. Q46–Q53：权责、妥协及宿主交互",
+      "row": "| Q51 | L2 维护确定信息及时序，推算、兜底由 L0 顾问提供 | CONTRACTS §11.2 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "Q52",
+      "namespace": "RM-011",
+      "source": "docs/note/SkyLyn-RM-011-公平性能力优势与最终设计澄清.md",
+      "line": 41,
+      "section": "3. Q46–Q53：权责、妥协及宿主交互",
+      "row": "| Q52 | 同意交互 API 版本、兼容及测试 | INTERACTION §§2、7 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "Q53",
+      "namespace": "RM-011",
+      "source": "docs/note/SkyLyn-RM-011-公平性能力优势与最终设计澄清.md",
+      "line": 42,
+      "section": "3. Q46–Q53：权责、妥协及宿主交互",
+      "row": "| Q53 | 统一基础协议与领域扩展 | INTERACTION §2 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "Q54",
+      "namespace": "RM-011",
+      "source": "docs/note/SkyLyn-RM-011-公平性能力优势与最终设计澄清.md",
+      "line": 50,
+      "section": "4. Q54–Q63：最后设计确认",
+      "row": "| Q54 | L0 不随机只返回一个答案；全部有效已得答案给调用者，不迫选 | KNOW-07、L0-SDK §3 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "Q55",
+      "namespace": "RM-011",
+      "source": "docs/note/SkyLyn-RM-011-公平性能力优势与最终设计澄清.md",
+      "line": 51,
+      "section": "4. Q54–Q63：最后设计确认",
+      "row": "| Q55 | L2 维护 log/info/warning/error/fatal 分级状态；不可协调的 L1 决策冲突 FATAL；容忍初学者及 L1 缺陷，不额外决策 | DIAG-01、DEC-05 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "Q56",
+      "namespace": "RM-011",
+      "source": "docs/note/SkyLyn-RM-011-公平性能力优势与最终设计澄清.md",
+      "line": 52,
+      "section": "4. Q54–Q63：最后设计确认",
+      "row": "| Q56 | L2 预案调度；L3 发现意外再报告，最终决定前继续当前有效工作；主任务完成后有默认行动 | TASK-05、ACTOR-03 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "Q57",
+      "namespace": "RM-011",
+      "source": "docs/note/SkyLyn-RM-011-公平性能力优势与最终设计澄清.md",
+      "line": 53,
+      "section": "4. Q54–Q63：最后设计确认",
+      "row": "| Q57 | 尊重原生游戏控制逻辑，不能凭空细分并转移炮手等不存在的控制权 | ACTOR-06、INTERACTION §3 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "Q58",
+      "namespace": "RM-011",
+      "source": "docs/note/SkyLyn-RM-011-公平性能力优势与最终设计澄清.md",
+      "line": 54,
+      "section": "4. Q54–Q63：最后设计确认",
+      "row": "| Q58 | L0 动态更新规则期间不提供决策分析，完成后恢复 | KNOW-09、L0-SDK §6 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "Q59",
+      "namespace": "RM-011",
+      "source": "docs/note/SkyLyn-RM-011-公平性能力优势与最终设计澄清.md",
+      "line": 55,
+      "section": "4. Q54–Q63：最后设计确认",
+      "row": "| Q59 | 认可通用库目标，先做好 VERA20K/Minecraft/SC2 再分析、抽离并反哺 | REFERENCE §6 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "Q60",
+      "namespace": "RM-011",
+      "source": "docs/note/SkyLyn-RM-011-公平性能力优势与最终设计澄清.md",
+      "line": 56,
+      "section": "4. Q54–Q63：最后设计确认",
+      "row": "| Q60 | 同意提前设计分级验收，当前以验证构造为重点 | CONFORMANCE §10 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "Q61",
+      "namespace": "RM-011",
+      "source": "docs/note/SkyLyn-RM-011-公平性能力优势与最终设计澄清.md",
+      "line": 57,
+      "section": "4. Q54–Q63：最后设计确认",
+      "row": "| Q61 | 指定固定时效则时效内返回，期外不处理；不指定则全部计算完或超时返回 | KNOW-08、L0-SDK §4 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "Q62",
+      "namespace": "RM-011",
+      "source": "docs/note/SkyLyn-RM-011-公平性能力优势与最终设计澄清.md",
+      "line": 58,
+      "section": "4. Q54–Q63：最后设计确认",
+      "row": "| Q62 | 局部 FATAL 只影响相关任务，其他有效工作继续 | DIAG-01 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "Q63",
+      "namespace": "RM-011",
+      "source": "docs/note/SkyLyn-RM-011-公平性能力优势与最终设计澄清.md",
+      "line": 59,
+      "section": "4. Q54–Q63：最后设计确认",
+      "row": "| Q63 | 标准公平与非对称条件可配置；允许专门识别，不在 SkyLyn 内实现作弊功能 | FAIR-01/02、INTERACTION §6 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "R11-S01",
+      "namespace": "RM-011",
+      "source": "docs/note/SkyLyn-RM-011-公平性能力优势与最终设计澄清.md",
+      "line": 69,
+      "section": "5. 参考验收与研究边界",
+      "row": "| R11-S01 | 合法候选 A/B/C，重复共同查询 | 不隐藏候选，依据和完整性可检查 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "R11-S02",
+      "namespace": "RM-011",
+      "source": "docs/note/SkyLyn-RM-011-公平性能力优势与最终设计澄清.md",
+      "line": 70,
+      "section": "5. 参考验收与研究边界",
+      "row": "| R11-S02 | 短期限、长规划、超时 | 不继续过期请求；没有结果不代表无解 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "R11-S03",
+      "namespace": "RM-011",
+      "source": "docs/note/SkyLyn-RM-011-公平性能力优势与最终设计澄清.md",
+      "line": 71,
+      "section": "5. 参考验收与研究边界",
+      "row": "| R11-S03 | L1 互斥政策 | FATAL 局部隔离，其他工作继续，无替代战略 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "R11-S04",
+      "namespace": "RM-011",
+      "source": "docs/note/SkyLyn-RM-011-公平性能力优势与最终设计澄清.md",
+      "line": 72,
+      "section": "5. 参考验收与研究边界",
+      "row": "| R11-S04 | 任务切换及完成 | 等待继续有效工作，完成进入后备，无撤权后控制 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "R11-S05",
+      "namespace": "RM-011",
+      "source": "docs/note/SkyLyn-RM-011-公平性能力优势与最终设计澄清.md",
+      "line": 73,
+      "section": "5. 参考验收与研究边界",
+      "row": "| R11-S05 | 动态规则更新 | 更新期不发决策分析，不阻塞宿主 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "R11-S06",
+      "namespace": "RM-011",
+      "source": "docs/note/SkyLyn-RM-011-公平性能力优势与最终设计澄清.md",
+      "line": 74,
+      "section": "5. 参考验收与研究边界",
+      "row": "| R11-S06 | 标准视角、隐藏信息与高反应速度 | 信息/资源公平；不强制人类化 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "R11-S07",
+      "namespace": "RM-011",
+      "source": "docs/note/SkyLyn-RM-011-公平性能力优势与最终设计澄清.md",
+      "line": 75,
+      "section": "5. 参考验收与研究边界",
+      "row": "| R11-S07 | 宿主授权额外产出或缺失能力 | 可识别使用原生条件，不在 SkyLyn 内复制资源 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "R12-S01",
+      "namespace": "RM-012",
+      "source": "docs/note/SkyLyn-RM-012-决策依据完整性与专业认知.md",
+      "line": 56,
+      "section": "4. 验收研究（均 UNTESTED）",
+      "row": "| R12-S01 默认请求 | 不指定 detail 时原始数据、推导、候选、完整性等均可查，已启用经验独立返回 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "R12-S02",
+      "namespace": "RM-012",
+      "source": "docs/note/SkyLyn-RM-012-决策依据完整性与专业认知.md",
+      "line": 57,
+      "section": "4. 验收研究（均 UNTESTED）",
+      "row": "| R12-S02 显式投影 | 仅请求候选/原始数据等；不改变合法观察、候选语义与模型版本 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "R12-S03",
+      "namespace": "RM-012",
+      "source": "docs/note/SkyLyn-RM-012-决策依据完整性与专业认知.md",
+      "line": 58,
+      "section": "4. 验收研究（均 UNTESTED）",
+      "row": "| R12-S03 候选外决策 | L1 可由原始数据构造新组合，合法可行性仍单独核对 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "R12-S04",
+      "namespace": "RM-012",
+      "source": "docs/note/SkyLyn-RM-012-决策依据完整性与专业认知.md",
+      "line": 59,
+      "section": "4. 验收研究（均 UNTESTED）",
+      "row": "| R12-S04 未知与超时 | 完整性与候选有效性分开；不继续过期请求，不伪造推导 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "R12-S05",
+      "namespace": "RM-012",
+      "source": "docs/note/SkyLyn-RM-012-决策依据完整性与专业认知.md",
+      "line": 60,
+      "section": "4. 验收研究（均 UNTESTED）",
+      "row": "| R12-S05 经验模型 | 记录模型输入及依据，冲突保留两通道；禁止经验越权 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "R12-S06",
+      "namespace": "RM-012",
+      "source": "docs/note/SkyLyn-RM-012-决策依据完整性与专业认知.md",
+      "line": 61,
+      "section": "4. 验收研究（均 UNTESTED）",
+      "row": "| R12-S06 规则更新 | 更新期间不发布决策分析；旧结果重新核对 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "R13-S01",
+      "namespace": "RM-013",
+      "source": "docs/note/SkyLyn-RM-013-行动经济性场景资源与机会保留.md",
+      "line": 107,
+      "section": "6. 实验设计（UNTESTED）",
+      "row": "| R13-S01 | 矿车稳定采矿 vs 反复优化；同需求/地图/风险，比较实际交付量、游戏时间、移动及切换损失 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "R13-S02",
+      "namespace": "RM-013",
+      "source": "docs/note/SkyLyn-RM-013-行动经济性场景资源与机会保留.md",
+      "line": 108,
+      "section": "6. 实验设计（UNTESTED）",
+      "row": "| R13-S02 | 战斗中高频有益操作 vs 人为限频；不能只以动作少判优；真实效果与损失 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "R13-S03",
+      "namespace": "RM-013",
+      "source": "docs/note/SkyLyn-RM-013-行动经济性场景资源与机会保留.md",
+      "line": 109,
+      "section": "6. 实验设计（UNTESTED）",
+      "row": "| R13-S03 | L1/L2/L3 反复修订；追踪下游变更放大、重复工作、剩余收益和实际承诺 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "R13-S04",
+      "namespace": "RM-013",
+      "source": "docs/note/SkyLyn-RM-013-行动经济性场景资源与机会保留.md",
+      "line": 110,
+      "section": "6. 实验设计（UNTESTED）",
+      "row": "| R13-S04 | 3与10容量驻扎：1个单位、后续兵力到达；分别比较A、B、其他有效选择和未来建筑状态 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "R13-S05",
+      "namespace": "RM-013",
+      "source": "docs/note/SkyLyn-RM-013-行动经济性场景资源与机会保留.md",
+      "line": 111,
+      "section": "6. 实验设计（UNTESTED）",
+      "row": "| R13-S05 | 改变敌方响应策略/射界/建筑状态/未来兵力；验证不把大容量或低暴露固定为最优 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "R13-S06",
+      "namespace": "RM-013",
+      "source": "docs/note/SkyLyn-RM-013-行动经济性场景资源与机会保留.md",
+      "line": 112,
+      "section": "6. 实验设计（UNTESTED）",
+      "row": "| R13-S06 | 外部资源不可见、不可访问或他人已有预约；潜在价值不越过观察及控制权限 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "R13-S07",
+      "namespace": "RM-013",
+      "source": "docs/note/SkyLyn-RM-013-行动经济性场景资源与机会保留.md",
+      "line": 113,
+      "section": "6. 实验设计（UNTESTED）",
+      "row": "| R13-S07 | 探索长计算与短时效；有可行任务时不空等，过期请求停止，游戏时间与CPU成本分别记录 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "R13-S08",
+      "namespace": "RM-013",
+      "source": "docs/note/SkyLyn-RM-013-行动经济性场景资源与机会保留.md",
+      "line": 114,
+      "section": "6. 实验设计（UNTESTED）",
+      "row": "| R13-S08 | 撤权与硬失效；任何宽容度、保持策略或预算不能延迟必要失效处理 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "R14-S01",
+      "namespace": "RM-014",
+      "source": "docs/note/SkyLyn-RM-014-生产目的溯源与局内决策复盘.md",
+      "line": 48,
+      "section": "3. 场景（UNTESTED）",
+      "row": "| R14-S01 | 生产防御/进攻/护矿单位，随后改变合法任务；原始来源保留，不绑定永久用途 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "R14-S02",
+      "namespace": "RM-014",
+      "source": "docs/note/SkyLyn-RM-014-生产目的溯源与局内决策复盘.md",
+      "line": 49,
+      "section": "3. 场景（UNTESTED）",
+      "row": "| R14-S02 | 初始 Minecraft Actor、发现的自然资源；不存在生产目的时不构造虚假来源 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "R14-S03",
+      "namespace": "RM-014",
+      "source": "docs/note/SkyLyn-RM-014-生产目的溯源与局内决策复盘.md",
+      "line": 50,
+      "section": "3. 场景（UNTESTED）",
+      "row": "| R14-S03 | 生产在途、死亡、合成、非对称额外产出；实际效果身份可追溯，未知归因不强写 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "R14-S04",
+      "namespace": "RM-014",
+      "source": "docs/note/SkyLyn-RM-014-生产目的溯源与局内决策复盘.md",
+      "line": 51,
+      "section": "3. 场景（UNTESTED）",
+      "row": "| R14-S04 | 经济投资前后实际记录；L1 能复查历史、当前需求与未来预测，不混淆因果 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "R14-S05",
+      "namespace": "RM-014",
+      "source": "docs/note/SkyLyn-RM-014-生产目的溯源与局内决策复盘.md",
+      "line": 52,
+      "section": "3. 场景（UNTESTED）",
+      "row": "| R14-S05 | 原始目的消失或改变；权重可随当前实际需要改变，不因历史投入固化无效工作 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "R15-S01",
+      "namespace": "RM-015",
+      "source": "docs/note/SkyLyn-RM-015-退化抑制与Rust公共工具库.md",
+      "line": 64,
+      "section": "6. 验收研究（UNTESTED）",
+      "row": "| R15-S01 | 新增能力前后同种子真实采集/生产/交付，不以功能数代替实际质量 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "R15-S02",
+      "namespace": "RM-015",
+      "source": "docs/note/SkyLyn-RM-015-退化抑制与Rust公共工具库.md",
+      "line": 65,
+      "section": "6. 验收研究（UNTESTED）",
+      "row": "| R15-S02 | L1 高频观察、相同策略未变时保持承诺；相关变更才重新分析 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "R15-S03",
+      "namespace": "RM-015",
+      "source": "docs/note/SkyLyn-RM-015-退化抑制与Rust公共工具库.md",
+      "line": 66,
+      "section": "6. 验收研究（UNTESTED）",
+      "row": "| R15-S03 | 负载上升时实际 profiling、尾延迟、积压及合法效果记录；无伪造性能承诺 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "R15-S04",
+      "namespace": "RM-015",
+      "source": "docs/note/SkyLyn-RM-015-退化抑制与Rust公共工具库.md",
+      "line": 67,
+      "section": "6. 验收研究（UNTESTED）",
+      "row": "| R15-S04 | 简单任务仅必要工具；复杂任务按需组合；未知不被转成 false 或成功 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "R15-S05",
+      "namespace": "RM-015",
+      "source": "docs/note/SkyLyn-RM-015-退化抑制与Rust公共工具库.md",
+      "line": 68,
+      "section": "6. 验收研究（UNTESTED）",
+      "row": "| R15-S05 | 独立调用公共工具、未知量、单位错配及候选完整性；实际 Cargo 编译及测试 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "R15-S06",
+      "namespace": "RM-015",
+      "source": "docs/note/SkyLyn-RM-015-退化抑制与Rust公共工具库.md",
+      "line": 69,
+      "section": "6. 验收研究（UNTESTED）",
+      "row": "| R15-S06 | 两领域复用及跨语言成本，证明共享部分与域特化边界；不要求同一语言 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "R15-S07",
+      "namespace": "RM-015",
+      "source": "docs/note/SkyLyn-RM-015-退化抑制与Rust公共工具库.md",
+      "line": 70,
+      "section": "6. 验收研究（UNTESTED）",
+      "row": "| R15-S07 | 撤权、旧回调、部分执行及真实宿主回归；抽象模型不替代 C2 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "R16-S01",
+      "namespace": "RM-016",
+      "source": "docs/note/SkyLyn-RM-016-默认自治显式授权与组织可信性.md",
+      "line": 75,
+      "section": "7. 工程研究场景（全为 UNTESTED）",
+      "row": "| R16-S01 | L1 不知道已实现的合法采集方法；任务内默认委托可正常选择，无需额外 L1 认知 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "R16-S02",
+      "namespace": "RM-016",
+      "source": "docs/note/SkyLyn-RM-016-默认自治显式授权与组织可信性.md",
+      "line": 76,
+      "section": "7. 工程研究场景（全为 UNTESTED）",
+      "row": "| R16-S02 | 显式固定位置/方法与默认策略冲突；固定条件优先，无法满足如实报告 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "R16-S03",
+      "namespace": "RM-016",
+      "source": "docs/note/SkyLyn-RM-016-默认自治显式授权与组织可信性.md",
+      "line": 77,
+      "section": "7. 工程研究场景（全为 UNTESTED）",
+      "row": "| R16-S03 | 弱 L1 坚持有效策略；提供不同评价且不擅改目的 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "R16-S04",
+      "namespace": "RM-016",
+      "source": "docs/note/SkyLyn-RM-016-默认自治显式授权与组织可信性.md",
+      "line": 78,
+      "section": "7. 工程研究场景（全为 UNTESTED）",
+      "row": "| R16-S04 | 默认自治下任务外获胜机会；上报协调，不以结果抵消越权 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "R16-S05",
+      "namespace": "RM-016",
+      "source": "docs/note/SkyLyn-RM-016-默认自治显式授权与组织可信性.md",
+      "line": 79,
+      "section": "7. 工程研究场景（全为 UNTESTED）",
+      "row": "| R16-S05 | 已授权的局部绕路/恢复；继续任务，不引入无必要审批 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "R16-S06",
+      "namespace": "RM-016",
+      "source": "docs/note/SkyLyn-RM-016-默认自治显式授权与组织可信性.md",
+      "line": 80,
+      "section": "7. 工程研究场景（全为 UNTESTED）",
+      "row": "| R16-S06 | 任务切换请求延迟，原任务有效则继续；撤权/完成后拒绝旧操作 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "R16-S07",
+      "namespace": "RM-016",
+      "source": "docs/note/SkyLyn-RM-016-默认自治显式授权与组织可信性.md",
+      "line": 81,
+      "section": "7. 工程研究场景（全为 UNTESTED）",
+      "row": "| R16-S07 | 关键 Actor 有严格风险约束；普通 Actor 可充分自治；动态重要性变化时重新核对 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "R16-S08",
+      "namespace": "RM-016",
+      "source": "docs/note/SkyLyn-RM-016-默认自治显式授权与组织可信性.md",
+      "line": 82,
+      "section": "7. 工程研究场景（全为 UNTESTED）",
+      "row": "| R16-S08 | 持续告警跨多次 L1 决策可见；抑制显示不改变事实；解除有证据 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "R16-S09",
+      "namespace": "RM-016",
+      "source": "docs/note/SkyLyn-RM-016-默认自治显式授权与组织可信性.md",
+      "line": 83,
+      "section": "7. 工程研究场景（全为 UNTESTED）",
+      "row": "| R16-S09 | Actor 受损、正常能力消失、意外损失和未知效果分别核对 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "R16-S10",
+      "namespace": "RM-016",
+      "source": "docs/note/SkyLyn-RM-016-默认自治显式授权与组织可信性.md",
+      "line": 84,
+      "section": "7. 工程研究场景（全为 UNTESTED）",
+      "row": "| R16-S10 | 两 Actor 局部冲突；核对组织分配、预约和避让，分别归因 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "R16-S11",
+      "namespace": "RM-016",
+      "source": "docs/note/SkyLyn-RM-016-默认自治显式授权与组织可信性.md",
+      "line": 85,
+      "section": "7. 工程研究场景（全为 UNTESTED）",
+      "row": "| R16-S11 | 部分托管与玩家接管，强度不因门控改变；未获权功能不行动 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "R16-S12",
+      "namespace": "RM-016",
+      "source": "docs/note/SkyLyn-RM-016-默认自治显式授权与组织可信性.md",
+      "line": 86,
+      "section": "7. 工程研究场景（全为 UNTESTED）",
+      "row": "| R16-S12 | 大量同时协调请求下记录完整延迟与失效拒绝；宿主持续运行 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "R17-S01",
+      "namespace": "RM-017",
+      "source": "docs/note/SkyLyn-RM-017-实现能力认知成熟度与条件化经验.md",
+      "line": 86,
+      "section": "7. 工程验收（UNTESTED）",
+      "row": "| R17-S01 | Host 有能力但代码未实现；注册不虚报，L2 不分派无法交付任务 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "R17-S02",
+      "namespace": "RM-017",
+      "source": "docs/note/SkyLyn-RM-017-实现能力认知成熟度与条件化经验.md",
+      "line": 87,
+      "section": "7. 工程验收（UNTESTED）",
+      "row": "| R17-S02 | 实现成熟但工具缺失或撤权；即时可用性和权限独立拒绝 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "R17-S03",
+      "namespace": "RM-017",
+      "source": "docs/note/SkyLyn-RM-017-实现能力认知成熟度与条件化经验.md",
+      "line": 88,
+      "section": "7. 工程验收（UNTESTED）",
+      "row": "| R17-S03 | 不同行为实现成熟度共存；升级其中一项不覆盖其余证据 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "R17-S04",
+      "namespace": "RM-017",
+      "source": "docs/note/SkyLyn-RM-017-实现能力认知成熟度与条件化经验.md",
+      "line": 89,
+      "section": "7. 工程验收（UNTESTED）",
+      "row": "| R17-S04 | 两单项成熟但组合未验证；明确组合缺口，保留已知基础能力 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "R17-S05",
+      "namespace": "RM-017",
+      "source": "docs/note/SkyLyn-RM-017-实现能力认知成熟度与条件化经验.md",
+      "line": 90,
+      "section": "7. 工程验收（UNTESTED）",
+      "row": "| R17-S05 | 实验 B 允许但任务不支持/未授权；不因标签取得额外权限 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "R17-S06",
+      "namespace": "RM-017",
+      "source": "docs/note/SkyLyn-RM-017-实现能力认知成熟度与条件化经验.md",
+      "line": 91,
+      "section": "7. 工程验收（UNTESTED）",
+      "row": "| R17-S06 | 正常局中多次事件；L2 记录处理，运行知识版本不被自主改写 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "R17-S07",
+      "namespace": "RM-017",
+      "source": "docs/note/SkyLyn-RM-017-实现能力认知成熟度与条件化经验.md",
+      "line": 92,
+      "section": "7. 工程验收（UNTESTED）",
+      "row": "| R17-S07 | 完成 Benchmark 后以显式流程生成经验候选；有版本和证据，不伪造发布批准 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "R17-S08",
+      "namespace": "RM-017",
+      "source": "docs/note/SkyLyn-RM-017-实现能力认知成熟度与条件化经验.md",
+      "line": 93,
+      "section": "7. 工程验收（UNTESTED）",
+      "row": "| R17-S08 | 完整条件匹配、粗略查询和无匹配分别声明适用性 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "R17-S09",
+      "namespace": "RM-017",
+      "source": "docs/note/SkyLyn-RM-017-实现能力认知成熟度与条件化经验.md",
+      "line": 94,
+      "section": "7. 工程验收（UNTESTED）",
+      "row": "| R17-S09 | 新旧规则、同条件不同观测；保留版本及不确定性 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "R17-S10",
+      "namespace": "RM-017",
+      "source": "docs/note/SkyLyn-RM-017-实现能力认知成熟度与条件化经验.md",
+      "line": 95,
+      "section": "7. 工程验收（UNTESTED）",
+      "row": "| R17-S10 | 理论与实际结果不同；双通道返回，战略决定归 L1 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "R17-S11",
+      "namespace": "RM-017",
+      "source": "docs/note/SkyLyn-RM-017-实现能力认知成熟度与条件化经验.md",
+      "line": 96,
+      "section": "7. 工程验收（UNTESTED）",
+      "row": "| R17-S11 | 跨 Actor/局/项目查询；验证兼容，拒绝不合法信息与不适用迁移 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "R17-S12",
+      "namespace": "RM-017",
+      "source": "docs/note/SkyLyn-RM-017-实现能力认知成熟度与条件化经验.md",
+      "line": 97,
+      "section": "7. 工程验收（UNTESTED）",
+      "row": "| R17-S12 | 规则/知识更新与过期查询；不发布混合版本，不阻塞 Host |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "R18-S01",
+      "namespace": "RM-018",
+      "source": "docs/note/SkyLyn-RM-018-线程池式组织管理与通用协作服务.md",
+      "line": 115,
+      "section": "8. 场景目录（UNTESTED）",
+      "row": "| R18-S01 | 初始生产目的与当前角色分离；合法调拨后历史保留 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "R18-S02",
+      "namespace": "RM-018",
+      "source": "docs/note/SkyLyn-RM-018-线程池式组织管理与通用协作服务.md",
+      "line": 116,
+      "section": "8. 场景目录（UNTESTED）",
+      "row": "| R18-S02 | 可用运输池服务，无需重新生产；实际交付才完成 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "R18-S03",
+      "namespace": "RM-018",
+      "source": "docs/note/SkyLyn-RM-018-线程池式组织管理与通用协作服务.md",
+      "line": 117,
+      "section": "8. 场景目录（UNTESTED）",
+      "row": "| R18-S03 | 两请求争同一资源；排他预约、幂等重试和冲突解决 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "R18-S04",
+      "namespace": "RM-018",
+      "source": "docs/note/SkyLyn-RM-018-线程池式组织管理与通用协作服务.md",
+      "line": 118,
+      "section": "8. 场景目录（UNTESTED）",
+      "row": "| R18-S04 | 全部不可召回；L2 裁决，无 L3 抢占 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "R18-S05",
+      "namespace": "RM-018",
+      "source": "docs/note/SkyLyn-RM-018-线程池式组织管理与通用协作服务.md",
+      "line": 119,
+      "section": "8. 场景目录（UNTESTED）",
+      "row": "| R18-S05 | 最小行动组和兼容成员替换；核对能力而非名称 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "R18-S06",
+      "namespace": "RM-018",
+      "source": "docs/note/SkyLyn-RM-018-线程池式组织管理与通用协作服务.md",
+      "line": 120,
+      "section": "8. 场景目录（UNTESTED）",
+      "row": "| R18-S06 | 固定/比例/条件政策、不同容量口径；实际缺口如实显示 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "R18-S07",
+      "namespace": "RM-018",
+      "source": "docs/note/SkyLyn-RM-018-线程池式组织管理与通用协作服务.md",
+      "line": 121,
+      "section": "8. 场景目录（UNTESTED）",
+      "row": "| R18-S07 | 多池预算竞争，固定约束与委托选择；不可调和时报告 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "R18-S08",
+      "namespace": "RM-018",
+      "source": "docs/note/SkyLyn-RM-018-线程池式组织管理与通用协作服务.md",
+      "line": 122,
+      "section": "8. 场景目录（UNTESTED）",
+      "row": "| R18-S08 | 嵌套父子池/多能力视图，禁止重复计数或跨域双重占用 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "R18-S09",
+      "namespace": "RM-018",
+      "source": "docs/note/SkyLyn-RM-018-线程池式组织管理与通用协作服务.md",
+      "line": 123,
+      "section": "8. 场景目录（UNTESTED）",
+      "row": "| R18-S09 | 服务任务切换、旧工作暂停/恢复、仅一个活动 Mission |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "R18-S10",
+      "namespace": "RM-018",
+      "source": "docs/note/SkyLyn-RM-018-线程池式组织管理与通用协作服务.md",
+      "line": 124,
+      "section": "8. 场景目录（UNTESTED）",
+      "row": "| R18-S10 | 归还、消耗、损坏、死亡、接管与重启；按真实状态结算 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "R18-S11",
+      "namespace": "RM-018",
+      "source": "docs/note/SkyLyn-RM-018-线程池式组织管理与通用协作服务.md",
+      "line": 125,
+      "section": "8. 场景目录（UNTESTED）",
+      "row": "| R18-S11 | 查询权限、过期预约、服务被撤权；拒绝陈旧执行 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "R18-S12",
+      "namespace": "RM-018",
+      "source": "docs/note/SkyLyn-RM-018-线程池式组织管理与通用协作服务.md",
+      "line": 126,
+      "section": "8. 场景目录（UNTESTED）",
+      "row": "| R18-S12 | 新服务复用通用契约，不破坏已有服务闭环 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "R18-S13",
+      "namespace": "RM-018",
+      "source": "docs/note/SkyLyn-RM-018-线程池式组织管理与通用协作服务.md",
+      "line": 127,
+      "section": "8. 场景目录（UNTESTED）",
+      "row": "| R18-S13 | A–D 对照，记录实际收益、机会成本和回归 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "R18-S14",
+      "namespace": "RM-018",
+      "source": "docs/note/SkyLyn-RM-018-线程池式组织管理与通用协作服务.md",
+      "line": 128,
+      "section": "8. 场景目录（UNTESTED）",
+      "row": "| R18-S14 | L1 不在场，已授权容量政策继续；无政策不创造战略 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "R19-S01",
+      "namespace": "RM-019",
+      "source": "docs/note/SkyLyn-RM-019-公共模板量化场景与工程防退化.md",
+      "line": 92,
+      "section": "7. 工程验证场景（UNTESTED）",
+      "row": "| R19-S01 | 固定场景、种子、版本与口径，复现局部采集基线 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "R19-S02",
+      "namespace": "RM-019",
+      "source": "docs/note/SkyLyn-RM-019-公共模板量化场景与工程防退化.md",
+      "line": 93,
+      "section": "7. 工程验证场景（UNTESTED）",
+      "row": "| R19-S02 | 组合能力升级，保留原单项及组合回归，报告所有失败 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "R19-S03",
+      "namespace": "RM-019",
+      "source": "docs/note/SkyLyn-RM-019-公共模板量化场景与工程防退化.md",
+      "line": 94,
+      "section": "7. 工程验证场景（UNTESTED）",
+      "row": "| R19-S03 | 多 Actor 局部改善导致总产出退化；真实组织指标揭示问题 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "R19-S04",
+      "namespace": "RM-019",
+      "source": "docs/note/SkyLyn-RM-019-公共模板量化场景与工程防退化.md",
+      "line": 95,
+      "section": "7. 工程验证场景（UNTESTED）",
+      "row": "| R19-S04 | 通用服务替换/消融；比较合理对照与总资源成本 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "R19-S05",
+      "namespace": "RM-019",
+      "source": "docs/note/SkyLyn-RM-019-公共模板量化场景与工程防退化.md",
+      "line": 96,
+      "section": "7. 工程验证场景（UNTESTED）",
+      "row": "| R19-S05 | 不同成熟度实现可共存；验证选型和证据，不自动全局升级 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "R19-S06",
+      "namespace": "RM-019",
+      "source": "docs/note/SkyLyn-RM-019-公共模板量化场景与工程防退化.md",
+      "line": 97,
+      "section": "7. 工程验证场景（UNTESTED）",
+      "row": "| R19-S06 | 单独使用 L4 模板，符合其契约；不冒充完整架构认证 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "R19-S07",
+      "namespace": "RM-019",
+      "source": "docs/note/SkyLyn-RM-019-公共模板量化场景与工程防退化.md",
+      "line": 98,
+      "section": "7. 工程验证场景（UNTESTED）",
+      "row": "| R19-S07 | 两领域共享池工具或数据模型，按真实差额与许可移植 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "R19-S08",
+      "namespace": "RM-019",
+      "source": "docs/note/SkyLyn-RM-019-公共模板量化场景与工程防退化.md",
+      "line": 99,
+      "section": "7. 工程验证场景（UNTESTED）",
+      "row": "| R19-S08 | 证据生产流程、已成熟记录、失败结果及适用条件可追溯 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "R19-S09",
+      "namespace": "RM-019",
+      "source": "docs/note/SkyLyn-RM-019-公共模板量化场景与工程防退化.md",
+      "line": 100,
+      "section": "7. 工程验证场景（UNTESTED）",
+      "row": "| R19-S09 | 大量任务与请求，记录延迟分位、内存、Host tick、预算及过期拒绝 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "R19-S10",
+      "namespace": "RM-019",
+      "source": "docs/note/SkyLyn-RM-019-公共模板量化场景与工程防退化.md",
+      "line": 101,
+      "section": "7. 工程验证场景（UNTESTED）",
+      "row": "| R19-S10 | 真实宿主回归与离线工具验证分别标记，不跨域升级证据 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "CAP-S01",
+      "namespace": "RM-020",
+      "source": "docs/note/SkyLyn-RM-020-机会生命周期动态前置条件与跨任务连续性.md",
+      "line": 39,
+      "section": "6. 跨项目场景（来源 CAP-S01–07 的语义转述；均 UNTESTED）",
+      "row": "| CAP-S01 | 有潜在价值的合法观察对象，最终执行前提尚不具备 | 在有效政策内有限保留与准备；不宣称拥有或已经可执行 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "CAP-S02",
+      "namespace": "RM-020",
+      "source": "docs/note/SkyLyn-RM-020-机会生命周期动态前置条件与跨任务连续性.md",
+      "line": 40,
+      "section": "6. 跨项目场景（来源 CAP-S01–07 的语义转述；均 UNTESTED）",
+      "row": "| CAP-S02 | 所需前提已经成立，旧依赖不再必要 | 验证新事实，解除过时阶段，保持仍有效的原目标 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "CAP-S03",
+      "namespace": "RM-020",
+      "source": "docs/note/SkyLyn-RM-020-机会生命周期动态前置条件与跨任务连续性.md",
+      "line": 41,
+      "section": "6. 跨项目场景（来源 CAP-S01–07 的语义转述；均 UNTESTED）",
+      "row": "| CAP-S03 | 两个相关工作共享目标，另有无关工作混入 | 只使用身份匹配、因果相关的实际进展；不重复计功、不越过硬时限 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "CAP-S04",
+      "namespace": "RM-020",
+      "source": "docs/note/SkyLyn-RM-020-机会生命周期动态前置条件与跨任务连续性.md",
+      "line": 42,
+      "section": "6. 跨项目场景（来源 CAP-S01–07 的语义转述；均 UNTESTED）",
+      "row": "| CAP-S04 | 目标丢失、资源不足、期限到期或玩家撤权 | 回收相关保护与预约，拒绝失效操作；合法工作仍有出口 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "CAP-S05",
+      "namespace": "RM-020",
+      "source": "docs/note/SkyLyn-RM-020-机会生命周期动态前置条件与跨任务连续性.md",
+      "line": 43,
+      "section": "6. 跨项目场景（来源 CAP-S01–07 的语义转述；均 UNTESTED）",
+      "row": "| CAP-S05 | 多个候选争夺有限的兼容资源，发生重试 | 仅形成真实可行且已获准的分配，不重复占用 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "CAP-S06",
+      "namespace": "RM-020",
+      "source": "docs/note/SkyLyn-RM-020-机会生命周期动态前置条件与跨任务连续性.md",
+      "line": 44,
+      "section": "6. 跨项目场景（来源 CAP-S01–07 的语义转述；均 UNTESTED）",
+      "row": "| CAP-S06 | 指标为零、日志缺失或回执格式变化 | 区分真实零、缺测、拒绝及实际效果，验证解析链路 |",
+      "status": "SOURCE_POINTER_ONLY"
+    },
+    {
+      "id": "CAP-S07",
+      "namespace": "RM-020",
+      "source": "docs/note/SkyLyn-RM-020-机会生命周期动态前置条件与跨任务连续性.md",
+      "line": 45,
+      "section": "6. 跨项目场景（来源 CAP-S01–07 的语义转述；均 UNTESTED）",
+      "row": "| CAP-S07 | 有效研究运行强度下降；另有不完整运行 | 前者仅完成研究采集并记录下降，后者不能宣称有效完成 |",
+      "status": "SOURCE_POINTER_ONLY"
+    }
+  ]
+}

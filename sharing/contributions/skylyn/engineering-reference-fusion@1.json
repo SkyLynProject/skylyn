@@ -1,0 +1,148 @@
+{
+  "id": "skylyn:engineering-reference-fusion",
+  "revision": 1,
+  "supersedes": null,
+  "title": "Engineering reference fusion and regression comparison helper",
+  "kind": "COMPONENT",
+  "also_kinds": [
+    "METHOD",
+    "VALIDATION"
+  ],
+  "origin": "skylyn",
+  "maintainer_role": "SkyLyn umbrella maintainer (assignment pending)",
+  "spec_version": "2.0",
+  "publication_status": "PROPOSED",
+  "scope": [
+    "thematic synthesis of reviewed reference research (T01–T16)",
+    "local offline reproduction record of reference teaching-model tests",
+    "independently written host-independent regression gate and cost decomposition helper",
+    "independently authored teaching examples for six research topics (seven tests)"
+  ],
+  "exclusions": [
+    "third-party source code, pseudocode, diagrams or raw test data",
+    "restricted handoff material and AP historical game statistics",
+    "RG originals with unconfirmed license",
+    "real host validation, calibrated thresholds or cross-project adoption",
+    "normative changes to the frozen v2.0 specification"
+  ],
+  "dependencies": [],
+  "license": {
+    "status": "Apache-2.0 for software; CC BY 4.0 for new eligible research documents",
+    "redistribution_permission": "PENDING_MAINTAINER_CONFIRMATION_FOR_ORIGIN_AND_REVIEW; newly authored eligible files per repository licenses",
+    "reference": "LICENSE; LICENSE-DOCS"
+  },
+  "access": "public",
+  "record_kind": "canonical-summary-index",
+  "source_identity": {
+    "repository": "skylyn",
+    "base_commit": "4c0a2e5b4802c2bbb917bd05316a84d3ae84d15b",
+    "state": "uncommitted proposed candidate; audited and corrected, maintainer review pending",
+    "reference_library": {
+      "repository": "skylyn-reference",
+      "head": "7864077 (source-reported; supplied archive has no Git metadata)",
+      "delivery_commit": "99f039f",
+      "usage": "research summaries, source pointers and re-run existing tests; no reference original code bundled",
+      "upload_sha256": "4c05485befe746ee450d4f4c5ef3c548960d6d2fd0da5cc62557f812b7aa4f03"
+    },
+    "files_sha256": {
+      "docs/research/工程化参考.md": "355e456c30b69abd6604de6480bd9833041f18c51e59600b4748ced3bc6e9c58",
+      "crates/skylyn-tools/src/regression.rs": "8ffab6eac6fcb7ee4ee0c37fcdec953f62d6b8538a7cb35211253afbab5d90ba",
+      "skills/skylyn-development/references/QUICK-REFERENCE.md": "319ec48eadf335adce24a86f30feb9a8910c6fc9f840b7592958aa55a39c3025",
+      "docs/research/verification/engineering-reference-repro.txt": "3d9bf6c051b20fd02847323180cb5f684af4aa750b5e8bdc506aefd0e989e7ab",
+      "docs/research/verification/engineering_reference_examples.py": "da30eaedb20b828416a502e7852fc6d2bd3071078553167116a2e5c393e175b4"
+    },
+    "original_candidate_files_sha256": {
+      "docs/research/工程化参考.md": "13d0dbad114082551eff096ffe959f7ae0039d0a4e1a026312e2153ee46914f2",
+      "crates/skylyn-tools/src/regression.rs": "27596e3f8d6c59e075f27e6d5fa0aaf27155023c44f2addef6526b4b58ff97e7",
+      "skills/skylyn-development/references/QUICK-REFERENCE.md": "355cb6e54ad1e48536afc5cef825c762fea946de3d943e142b823def6d5b24ae",
+      "docs/research/verification/engineering-reference-repro.txt": "e46e19a75e6ebf423ee4d6ede15c2b83fa357099c60f56dddd658a72c39924e5"
+    }
+  },
+  "summary_path": "docs/research/工程化参考.md",
+  "scenario_ids": [
+    "C13",
+    "C14",
+    "C15",
+    "C16"
+  ],
+  "reported_validation": [
+    {
+      "event_id": "eng-ref-teaching-models-rerun-2026-12-23",
+      "kind": "REFERENCE",
+      "status": "PASS",
+      "scope": "reference teaching models: 609 inherited I-stage tests + 215 J-N/X tests = 824; 5 H counterexamples reproduced; offline only",
+      "source_identity": "skylyn-reference@7864077",
+      "review_status": "SOURCE_REPORTED_PRIOR_RERUN",
+      "evidence": "docs/research/verification/engineering-reference-repro.txt"
+    },
+    {
+      "event_id": "eng-ref-rg-offline-rerun-2026-12-23",
+      "kind": "REFERENCE",
+      "status": "PASS",
+      "scope": "36 RG offline comparator tests; synthetic probe rerun as local synthetic only; license pending, no originals copied",
+      "source_identity": "skylyn-reference@7864077",
+      "review_status": "SOURCE_REPORTED_PRIOR_RERUN",
+      "evidence": "docs/research/verification/engineering-reference-repro.txt"
+    },
+    {
+      "event_id": "eng-ref-rust-unit-2026-12-23",
+      "kind": "REFERENCE",
+      "status": "PASS",
+      "scope": "original unmodified 0.2.0 candidate reported 24 offline unit tests; does not cover corrected source",
+      "source_identity": "skylyn@4c0a2e5 + uncommitted working tree",
+      "review_status": "SOURCE_REPORTED_PRIOR_CANDIDATE_ONLY",
+      "evidence": "docs/research/verification/engineering-reference-repro.txt"
+    },
+    {
+      "event_id": "eng-ref-host-untested",
+      "kind": "LOCAL",
+      "status": "UNTESTED",
+      "scope": "real Vera20k, SC2 and Minecraft adoption; threshold calibration; AP historical baseline; C0/C1/C2/E1/E2",
+      "source_identity": "none",
+      "review_status": "NOT_EXECUTED"
+    },
+    {
+      "event_id": "eng-ref-transfer-untested",
+      "kind": "TRANSFER",
+      "status": "UNTESTED",
+      "scope": "independent implementation adoption or semantic-equivalent validation in another host",
+      "source_identity": "none",
+      "review_status": "NOT_EXECUTED"
+    },
+    {
+      "event_id": "eng-ref-review-rerun",
+      "kind": "REFERENCE",
+      "status": "PASS",
+      "scope": "824 existing teaching model tests + 36 RG offline tests rerun from supplied reference key-files archive; not independently rewritten models or actual host",
+      "source_identity": "uploaded skylyn-reference-key-files.zip",
+      "review_status": "ACTUAL_RERUN",
+      "evidence": "docs/research/verification/engineering-reference-repro.txt"
+    },
+    {
+      "event_id": "eng-ref-review-workshop",
+      "kind": "REFERENCE",
+      "status": "PASS",
+      "scope": "7 independently authored workshop example unit tests, fictional bounded model",
+      "source_identity": "current uncommitted reviewed worktree",
+      "evidence": "docs/research/verification/engineering-reference-repro.txt"
+    },
+    {
+      "event_id": "eng-ref-review-rust",
+      "kind": "REFERENCE",
+      "status": "BLOCKED",
+      "scope": "corrected Rust source compile/format/test/clippy (no toolchain); cannot reuse previous PASS",
+      "source_identity": "current uncommitted reviewed worktree",
+      "evidence": "docs/research/verification/engineering-reference-repro.txt"
+    }
+  ],
+  "known_issues": [
+    "no real host or game evidence; all host scenarios are UNTESTED",
+    "regression thresholds and sampling designs are not calibrated",
+    "RG originals have pending license review and were not copied",
+    "reference library contains historical and restricted sources not migrated",
+    "English translation of the engineering reference is pending",
+    "corrected Rust checks BLOCKED; original candidate PASS not inherited; origin/permission not fully verified",
+    "Reference upload has no Git history; upstream source/licensing not independently audited"
+  ],
+  "consumer_records": []
+}

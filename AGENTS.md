@@ -60,5 +60,21 @@
 ## Cross-project sharing / 跨项目成果共享
 
 - [SHARING.zh.md](SHARING.zh.md) / [SHARING.md](SHARING.md) is the approved v1.0 cross-project collaboration agreement (2026-12-23). It governs contribution, validation, adoption and feedback workflows only; it adds no runtime authority or core conformance condition, and does not modify the frozen v2.0 specification. / 已批准的 v1.0 跨项目协作约定，仅约束研发协作，不新增运行权限或核心符合性条件。
-- The authoritative contribution catalog is `skylyn-reference/sharing/` (`../skylyn-reference/sharing/`, local-only reference repository, no public remote). RG (`skylyn-reference:regression-governance@1`) is the first registered cross-project result; its offline validation is PASS and real validation in Vera20k, SC2 and Minecraft is UNTESTED. / 共享成果目录；RG 为首个登记成果，三个宿主真实验证尚未执行。
+The sole active contribution catalog is `sharing/` in the SkyLyn umbrella repository, per SHARING v1.1. Do not require a separate Reference repository for new records. Historical RG is retained as a pointer; CAP-001 is PROPOSED. / 新贡献及验证、采用记录统一在主仓库登记；领域原件留在来源项目。
 - Implementation repositories maintain their own contribution/adoption entry points in their local development guides; umbrella instructions do not load automatically across repositories. Restricted handoff material and source with unconfirmed licensing must not be published or redistributed. / 各实现仓库自行维护本地入口；受限材料与许可未核验源码不得发布传播。
+
+## DR-001 engineering research / 本轮工程研究入口
+
+Before implementing default autonomy, capability maturity/experience, resource pools or service coordination, read `docs/research/DR-001-ENGINEERING-SUPPLEMENT.zh.md` (English navigation: `docs/research/DR-001-ENGINEERING-SUPPLEMENT.md`) and RM-016–019. These are research guidance, not v2.1 MUST. Use existing grants/default policies, keep L2 allocation ownership, preserve actual effects and validate against the real host. All 48 proposed scenarios are UNTESTED. Do not treat these memos as implemented SDKs or silently alter frozen semantics. / 优先按真实运行瓶颈增量改进，记录证据和回归；不得强制全面池化或将下层自治扩张为新战略权限。
+
+## SkyLyn development skill / AI 开发速查（0.3.1）
+
+For every task affecting SkyLyn behavior, architecture, host adaptation, reusable tools or validation, first read `skills/skylyn-development/SKILL.md` and `skills/skylyn-development/references/QUICK-REFERENCE.md`; identify relevant route IDs and inspect their actual sources and local call paths. First-time integration still requires the complete baseline reading set above. Report the relevant route IDs, actual sources read, ownership, tested paths, test results/limits, and reusable findings. Do not require this receipt for unrelated trivial edits.
+
+涉及智能行为、架构、宿主适配、公共工具或验收的任务，开发前必须查阅上述 Skill 与速查表，再读取关联规范/RM 和真实运行路径。Skill 是研发工作指引，不修改 v2.0 MUST。研究候选不视为批准规范；查表不替代证据。新案例、模板、测试和公共库更新遵循 Skill 的 maintenance/testing/tools 指引及 SHARING；未经批准不改变其他项目或规范。各独立项目须在自己的 AGENTS.md 中显式接入 Skill，不能假设主仓库指引会自动加载。
+
+## CAP-001 / failure-driven reuse
+Consult [sharing/](sharing/README.md), RM-020, and Skill routes ORG-08/09, LIFE-04, ENG-03/04 when opportunities, dependencies, related progress or measurement fail. Record negative evidence in the main repository, not a new repository. Restricted originals stay with authorized owners. Research collection success is not functional or performance acceptance.
+
+## Engineering reference / 工程化参考
+For cross-domain engineering design and validation (dynamic rule knowledge, bounded query completeness, planning/joint feasibility, reliability counterexamples, regression gates, cost decomposition), read `docs/research/工程化参考.md` and Skill routes ENG-05–ENG-14. Its source reviews and offline models are not host conformance. The original regression candidate reported unit checks; the corrected source has Rust checks BLOCKED until rerun. Thresholds, adoption and unverified licensing remain open. Learn the method, reconstruct the problem and write new examples from the actual SkyLyn contract; do not copy or line-by-line translate third-party code, pseudocode, fixtures, text, or restricted material. Cite the project, version/locator, purpose, findings and independently created implementation, and distinguish reruns from new reproductions. / 跨领域工程设计与回归验证先查工程化参考及对应路由；学习原理后按自身契约独立编写示例，不复制或逐行转写第三方代码、伪代码、测试夹具、文稿或受限材料；标记来源、版本或定位、研究目的、结论、实际自编实例及证据范围。复跑旧测试不等于独立重现。

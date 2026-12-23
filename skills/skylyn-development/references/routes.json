@@ -1,0 +1,1860 @@
+{
+  "schema_version": 1,
+  "baseline": "v2.0",
+  "revision": "0.3.1",
+  "routes": [
+    {
+      "id": "AUTH-01",
+      "title": "玩家接管与部分托管",
+      "keywords": [
+        "玩家",
+        "接管",
+        "门控",
+        "autoplay",
+        "takeover",
+        "delegation"
+      ],
+      "owner": "Player / L1 / L2",
+      "answer": "按有效授权启停生产、战斗、能力及对象；撤权拒绝旧操作，不把玩家动作当异常。",
+      "authority": "baseline",
+      "invariants": [
+        "ACTOR-03",
+        "ASYNC-02",
+        "DEC-05"
+      ],
+      "sources": [
+        {
+          "path": "INVARIANTS.md",
+          "locator": "ACTOR-03, ASYNC-02, DEC-05",
+          "authority": "normative"
+        },
+        {
+          "path": "docs/note/SkyLyn-RM-001-优势导向与自治边界.md",
+          "locator": "对应主题（按标题检索）",
+          "authority": "research"
+        },
+        {
+          "path": "docs/note/SkyLyn-RM-006-持续决策基础发展与人机协作.md",
+          "locator": "对应主题（按标题检索）",
+          "authority": "research"
+        },
+        {
+          "path": "docs/note/SkyLyn-RM-007-生命周期状态转换与鲁棒性.md",
+          "locator": "对应主题（按标题检索）",
+          "authority": "research"
+        },
+        {
+          "path": "docs/note/SkyLyn-RM-016-默认自治显式授权与组织可信性.md",
+          "locator": "对应主题（按标题检索）",
+          "authority": "research"
+        }
+      ],
+      "cases": [
+        "C01"
+      ]
+    },
+    {
+      "id": "AUTH-02",
+      "title": "显式指定和默认自治",
+      "keywords": [
+        "默认",
+        "自治",
+        "授权",
+        "fixed",
+        "delegated",
+        "default",
+        "请示"
+      ],
+      "owner": "L1–L4",
+      "answer": "固定选择必须遵守；在已批准任务和默认政策内由下层选方法；沉默不授予额外战略或资源控制权。",
+      "authority": "clarification",
+      "invariants": [
+        "DEC-01",
+        "DEC-02",
+        "ACTOR-05"
+      ],
+      "sources": [
+        {
+          "path": "INVARIANTS.md",
+          "locator": "DEC-01, DEC-02, ACTOR-05",
+          "authority": "normative"
+        },
+        {
+          "path": "docs/note/SkyLyn-RM-004-工程参考架构与场景化实现.md",
+          "locator": "§5",
+          "authority": "research"
+        },
+        {
+          "path": "docs/note/SkyLyn-RM-005-智能自洽性后果感知与组织协作.md",
+          "locator": "§2",
+          "authority": "research"
+        },
+        {
+          "path": "docs/note/SkyLyn-RM-016-默认自治显式授权与组织可信性.md",
+          "locator": "§2–3",
+          "authority": "research"
+        },
+        {
+          "path": "CONTRACTS.md",
+          "locator": "§3、§11",
+          "authority": "normative"
+        }
+      ],
+      "cases": [
+        "C02"
+      ]
+    },
+    {
+      "id": "AUTH-03",
+      "title": "上层不可靠或暂时缺席",
+      "keywords": [
+        "LLM",
+        "不可靠",
+        "缺席",
+        "弱L1",
+        "基础发展",
+        "standing policy"
+      ],
+      "owner": "L1 / L2",
+      "answer": "尊重合法决定；已批准长期政策继续，无新战略权；缺失授权报告。",
+      "authority": "baseline",
+      "invariants": [
+        "DEC-03",
+        "DEC-04",
+        "DEC-05",
+        "ACTOR-03"
+      ],
+      "sources": [
+        {
+          "path": "INVARIANTS.md",
+          "locator": "DEC-03, DEC-04, DEC-05, ACTOR-03",
+          "authority": "normative"
+        },
+        {
+          "path": "docs/note/SkyLyn-RM-006-持续决策基础发展与人机协作.md",
+          "locator": "对应主题（按标题检索）",
+          "authority": "research"
+        },
+        {
+          "path": "docs/note/SkyLyn-RM-011-公平性能力优势与最终设计澄清.md",
+          "locator": "对应主题（按标题检索）",
+          "authority": "research"
+        },
+        {
+          "path": "docs/note/SkyLyn-RM-016-默认自治显式授权与组织可信性.md",
+          "locator": "对应主题（按标题检索）",
+          "authority": "research"
+        }
+      ],
+      "cases": [
+        "C02"
+      ]
+    },
+    {
+      "id": "AUTH-04",
+      "title": "意外机会与关键单位",
+      "keywords": [
+        "意外",
+        "机会",
+        "高影响",
+        "风险",
+        "exception",
+        "escalation"
+      ],
+      "owner": "L2 / L3",
+      "answer": "职责内应变；超界请求协调；关键行为按授权细化；等待保持有效原任务。",
+      "authority": "baseline",
+      "invariants": [
+        "ACTOR-05",
+        "TASK-05",
+        "RES-06"
+      ],
+      "sources": [
+        {
+          "path": "INVARIANTS.md",
+          "locator": "ACTOR-05, TASK-05, RES-06",
+          "authority": "normative"
+        },
+        {
+          "path": "docs/note/SkyLyn-RM-001-优势导向与自治边界.md",
+          "locator": "对应主题（按标题检索）",
+          "authority": "research"
+        },
+        {
+          "path": "docs/note/SkyLyn-RM-005-智能自洽性后果感知与组织协作.md",
+          "locator": "对应主题（按标题检索）",
+          "authority": "research"
+        },
+        {
+          "path": "docs/note/SkyLyn-RM-016-默认自治显式授权与组织可信性.md",
+          "locator": "对应主题（按标题检索）",
+          "authority": "research"
+        }
+      ],
+      "cases": [
+        "C03"
+      ]
+    },
+    {
+      "id": "ORG-01",
+      "title": "任务、使命和意图区别",
+      "keywords": [
+        "task",
+        "mission",
+        "intent",
+        "任务",
+        "队列",
+        "重复发令"
+      ],
+      "owner": "L2 / L3 / L4",
+      "answer": "任务持久，Actor 仅一个活动 Mission；意图不是第二任务；消息不是状态所有权。",
+      "authority": "baseline",
+      "invariants": [
+        "TASK-01",
+        "ACTOR-02",
+        "ACTOR-04",
+        "EXEC-01"
+      ],
+      "sources": [
+        {
+          "path": "INVARIANTS.md",
+          "locator": "TASK-01, ACTOR-02, ACTOR-04, EXEC-01",
+          "authority": "normative"
+        },
+        {
+          "path": "docs/note/SkyLyn-RM-003-玩法驱动的组织智能与持续认知.md",
+          "locator": "对应主题（按标题检索）",
+          "authority": "research"
+        },
+        {
+          "path": "docs/note/SkyLyn-RM-004-工程参考架构与场景化实现.md",
+          "locator": "对应主题（按标题检索）",
+          "authority": "research"
+        },
+        {
+          "path": "docs/note/SkyLyn-RM-005-智能自洽性后果感知与组织协作.md",
+          "locator": "对应主题（按标题检索）",
+          "authority": "research"
+        }
+      ],
+      "cases": [
+        "C03"
+      ]
+    },
+    {
+      "id": "ORG-02",
+      "title": "共享地图情报与资源权限",
+      "keywords": [
+        "oa",
+        "探索",
+        "地图",
+        "矿区",
+        "共享情报",
+        "observation",
+        "intel"
+      ],
+      "owner": "L2 / L0 / L3",
+      "answer": "L2 正式管理动态情报；各层按授权直接查询，知道资源位置不代表预约；保留来源、时效和未知。",
+      "authority": "baseline",
+      "invariants": [
+        "RES-05",
+        "RES-01",
+        "KNOW-10"
+      ],
+      "sources": [
+        {
+          "path": "INVARIANTS.md",
+          "locator": "RES-05, RES-01, KNOW-10",
+          "authority": "normative"
+        },
+        {
+          "path": "docs/note/SkyLyn-RM-003-玩法驱动的组织智能与持续认知.md",
+          "locator": "§3、§5",
+          "authority": "research"
+        },
+        {
+          "path": "docs/note/SkyLyn-RM-004-工程参考架构与场景化实现.md",
+          "locator": "§7",
+          "authority": "research"
+        },
+        {
+          "path": "docs/note/SkyLyn-RM-005-智能自洽性后果感知与组织协作.md",
+          "locator": "§5",
+          "authority": "research"
+        },
+        {
+          "path": "docs/note/SkyLyn-RM-016-默认自治显式授权与组织可信性.md",
+          "locator": "§3–5",
+          "authority": "research"
+        },
+        {
+          "path": "docs/note/SkyLyn-RM-018-线程池式组织管理与通用协作服务.md",
+          "locator": "§5–6",
+          "authority": "research"
+        }
+      ],
+      "cases": [
+        "C04"
+      ]
+    },
+    {
+      "id": "ORG-03",
+      "title": "重复任务、资源冲突与避让",
+      "keywords": [
+        "冲突",
+        "拥堵",
+        "重复",
+        "reservation",
+        "deadlock",
+        "避让"
+      ],
+      "owner": "L2 / L3 / L4",
+      "answer": "L2 协调排他资源、效果冲突；任务内共同妥协规则仍有效；不将组织错误转嫁 Actor。",
+      "authority": "baseline",
+      "invariants": [
+        "RES-01",
+        "RES-07",
+        "ACTOR-07"
+      ],
+      "sources": [
+        {
+          "path": "INVARIANTS.md",
+          "locator": "RES-01, RES-07, ACTOR-07",
+          "authority": "normative"
+        },
+        {
+          "path": "docs/note/SkyLyn-RM-005-智能自洽性后果感知与组织协作.md",
+          "locator": "对应主题（按标题检索）",
+          "authority": "research"
+        },
+        {
+          "path": "docs/note/SkyLyn-RM-016-默认自治显式授权与组织可信性.md",
+          "locator": "对应主题（按标题检索）",
+          "authority": "research"
+        },
+        {
+          "path": "docs/note/SkyLyn-RM-018-线程池式组织管理与通用协作服务.md",
+          "locator": "对应主题（按标题检索）",
+          "authority": "research"
+        }
+      ],
+      "cases": [
+        "C04",
+        "C05"
+      ]
+    },
+    {
+      "id": "ORG-04",
+      "title": "协作资源池与最低行动组",
+      "keywords": [
+        "资源池",
+        "线程池",
+        "IFV",
+        "运输",
+        "最小行动组",
+        "pool",
+        "capacity"
+      ],
+      "owner": "L1 / L2 / L0",
+      "answer": "L1 条件政策，L2 建池/调拨/维护；L0 复用工具。容量口径按政策，最低目标不保证物理达标。",
+      "authority": "research",
+      "invariants": [
+        "RES-01",
+        "RES-06",
+        "DEC-04"
+      ],
+      "sources": [
+        {
+          "path": "INVARIANTS.md",
+          "locator": "RES-01, RES-06, DEC-04",
+          "authority": "normative"
+        },
+        {
+          "path": "docs/note/SkyLyn-RM-005-智能自洽性后果感知与组织协作.md",
+          "locator": "§5、§14",
+          "authority": "research"
+        },
+        {
+          "path": "docs/note/SkyLyn-RM-013-行动经济性场景资源与机会保留.md",
+          "locator": "§2–4",
+          "authority": "research"
+        },
+        {
+          "path": "docs/note/SkyLyn-RM-014-生产目的溯源与局内决策复盘.md",
+          "locator": "§1–2",
+          "authority": "research"
+        },
+        {
+          "path": "docs/note/SkyLyn-RM-018-线程池式组织管理与通用协作服务.md",
+          "locator": "§1–4",
+          "authority": "research"
+        }
+      ],
+      "cases": [
+        "C05"
+      ]
+    },
+    {
+      "id": "ORG-05",
+      "title": "服务请求及自助预约",
+      "keywords": [
+        "服务",
+        "预约",
+        "维修",
+        "借用",
+        "service",
+        "reserve",
+        "transport"
+      ],
+      "owner": "L2 / L3",
+      "answer": "查询不等于授权；预授权事务可避免逐次 L2 推理，但有效分派仍属于 L2；无资源或冲突由 L2 裁决。",
+      "authority": "research",
+      "invariants": [
+        "RES-01",
+        "RES-06",
+        "ACTOR-05",
+        "ACTOR-02"
+      ],
+      "sources": [
+        {
+          "path": "INVARIANTS.md",
+          "locator": "RES-01, RES-06, ACTOR-05, ACTOR-02",
+          "authority": "normative"
+        },
+        {
+          "path": "docs/note/SkyLyn-RM-004-工程参考架构与场景化实现.md",
+          "locator": "§7",
+          "authority": "research"
+        },
+        {
+          "path": "docs/note/SkyLyn-RM-005-智能自洽性后果感知与组织协作.md",
+          "locator": "§5、§14",
+          "authority": "research"
+        },
+        {
+          "path": "docs/note/SkyLyn-RM-018-线程池式组织管理与通用协作服务.md",
+          "locator": "§5–6",
+          "authority": "research"
+        },
+        {
+          "path": "CONTRACTS.md",
+          "locator": "§3、§11",
+          "authority": "normative"
+        }
+      ],
+      "cases": [
+        "C05"
+      ]
+    },
+    {
+      "id": "ORG-06",
+      "title": "生产目的、长期角色与当前任务",
+      "keywords": [
+        "生产目的",
+        "角色",
+        "调拨",
+        "role",
+        "provenance"
+      ],
+      "owner": "L2 / L3",
+      "answer": "历史目的保留，不永久锁死；当前池角色约束工作，合法调拨结算承诺；未生产 Actor 不伪造来源。",
+      "authority": "research",
+      "invariants": [
+        "RES-03",
+        "RES-06",
+        "ACTOR-02"
+      ],
+      "sources": [
+        {
+          "path": "INVARIANTS.md",
+          "locator": "RES-03, RES-06, ACTOR-02",
+          "authority": "normative"
+        },
+        {
+          "path": "docs/note/SkyLyn-RM-014-生产目的溯源与局内决策复盘.md",
+          "locator": "§1–2",
+          "authority": "research"
+        },
+        {
+          "path": "docs/note/SkyLyn-RM-018-线程池式组织管理与通用协作服务.md",
+          "locator": "§4",
+          "authority": "research"
+        }
+      ],
+      "cases": [
+        "C05"
+      ]
+    },
+    {
+      "id": "ORG-07",
+      "title": "多池条件策略、嵌套与预算竞争",
+      "keywords": [
+        "if else",
+        "条件策略",
+        "嵌套",
+        "多池",
+        "policy",
+        "budget"
+      ],
+      "owner": "L1 / L2",
+      "answer": "尊重显式政策；已委托管理自行组织；同一实际资源不重复计数，不可调和决策报告。",
+      "authority": "research",
+      "invariants": [
+        "DEC-02",
+        "DEC-03",
+        "RES-07",
+        "DIAG-01"
+      ],
+      "sources": [
+        {
+          "path": "INVARIANTS.md",
+          "locator": "DEC-02, DEC-03, RES-07, DIAG-01",
+          "authority": "normative"
+        },
+        {
+          "path": "docs/note/SkyLyn-RM-006-持续决策基础发展与人机协作.md",
+          "locator": "§3",
+          "authority": "research"
+        },
+        {
+          "path": "docs/note/SkyLyn-RM-013-行动经济性场景资源与机会保留.md",
+          "locator": "§2–4",
+          "authority": "research"
+        },
+        {
+          "path": "docs/note/SkyLyn-RM-018-线程池式组织管理与通用协作服务.md",
+          "locator": "§3–4",
+          "authority": "research"
+        }
+      ],
+      "cases": [
+        "C05"
+      ]
+    },
+    {
+      "id": "LIFE-01",
+      "title": "完成、失败、暂停与任务存根",
+      "keywords": [
+        "失败",
+        "暂停",
+        "存根",
+        "取消",
+        "stub",
+        "completion"
+      ],
+      "owner": "L2",
+      "answer": "任务存根保留至有权主体显式移除；结束执行、释放预约、实际成果和历史分开。",
+      "authority": "baseline",
+      "invariants": [
+        "TASK-02",
+        "TASK-03",
+        "TASK-04"
+      ],
+      "sources": [
+        {
+          "path": "INVARIANTS.md",
+          "locator": "TASK-02, TASK-03, TASK-04",
+          "authority": "normative"
+        },
+        {
+          "path": "docs/note/SkyLyn-RM-004-工程参考架构与场景化实现.md",
+          "locator": "对应主题（按标题检索）",
+          "authority": "research"
+        },
+        {
+          "path": "docs/note/SkyLyn-RM-007-生命周期状态转换与鲁棒性.md",
+          "locator": "对应主题（按标题检索）",
+          "authority": "research"
+        }
+      ],
+      "cases": [
+        "C06"
+      ]
+    },
+    {
+      "id": "LIFE-02",
+      "title": "重启、死亡、易主与外部故障",
+      "keywords": [
+        "重启",
+        "死亡",
+        "易主",
+        "panic",
+        "restart",
+        "recovery",
+        "断线"
+      ],
+      "owner": "L2 / Host",
+      "answer": "按当前身份、权限、规则、真实效果重建；不盲目重放旧命令；未知如实报告。",
+      "authority": "baseline",
+      "invariants": [
+        "RES-03",
+        "REC-01",
+        "REC-02",
+        "ASYNC-02"
+      ],
+      "sources": [
+        {
+          "path": "INVARIANTS.md",
+          "locator": "RES-03, REC-01, REC-02, ASYNC-02",
+          "authority": "normative"
+        },
+        {
+          "path": "docs/note/SkyLyn-RM-007-生命周期状态转换与鲁棒性.md",
+          "locator": "对应主题（按标题检索）",
+          "authority": "research"
+        },
+        {
+          "path": "docs/note/SkyLyn-RM-010-宿主交互抽象接口契约与智能迁移.md",
+          "locator": "对应主题（按标题检索）",
+          "authority": "research"
+        }
+      ],
+      "cases": [
+        "C06"
+      ]
+    },
+    {
+      "id": "LIFE-03",
+      "title": "载具搭载与独立控制入口",
+      "keywords": [
+        "搭载",
+        "乘员",
+        "合体",
+        "actor identity",
+        "passenger"
+      ],
+      "owner": "L2 / L3 / L4",
+      "answer": "独立控制入口决定自治身份；失去入口保留任务存根；消失不自动代表完成。",
+      "authority": "baseline",
+      "invariants": [
+        "ACTOR-06",
+        "RES-03",
+        "EFFECT-01"
+      ],
+      "sources": [
+        {
+          "path": "INVARIANTS.md",
+          "locator": "ACTOR-06, RES-03, EFFECT-01",
+          "authority": "normative"
+        },
+        {
+          "path": "docs/note/SkyLyn-RM-007-生命周期状态转换与鲁棒性.md",
+          "locator": "对应主题（按标题检索）",
+          "authority": "research"
+        },
+        {
+          "path": "docs/note/SkyLyn-RM-010-宿主交互抽象接口契约与智能迁移.md",
+          "locator": "对应主题（按标题检索）",
+          "authority": "research"
+        }
+      ],
+      "cases": [
+        "C06"
+      ]
+    },
+    {
+      "id": "CAP-01",
+      "title": "新机制、MOD 和基础兼容",
+      "keywords": [
+        "mod",
+        "新增",
+        "能力",
+        "机制",
+        "unknown",
+        "compatibility"
+      ],
+      "owner": "L0 / L4",
+      "answer": "从真实规则与控制入口识别；已知能力可用，未知及影响基础安全的交互受限；不按名称推断。",
+      "authority": "baseline",
+      "invariants": [
+        "KNOW-06",
+        "INT-01"
+      ],
+      "sources": [
+        {
+          "path": "INVARIANTS.md",
+          "locator": "KNOW-06, INT-01",
+          "authority": "normative"
+        },
+        {
+          "path": "docs/note/SkyLyn-RM-002-能力扩展与智能组织解耦.md",
+          "locator": "对应主题（按标题检索）",
+          "authority": "research"
+        },
+        {
+          "path": "docs/note/SkyLyn-RM-008-规则理解经验分析与智能进化.md",
+          "locator": "对应主题（按标题检索）",
+          "authority": "research"
+        },
+        {
+          "path": "docs/note/SkyLyn-RM-010-宿主交互抽象接口契约与智能迁移.md",
+          "locator": "对应主题（按标题检索）",
+          "authority": "research"
+        },
+        {
+          "path": "docs/note/SkyLyn-RM-011-公平性能力优势与最终设计澄清.md",
+          "locator": "对应主题（按标题检索）",
+          "authority": "research"
+        },
+        {
+          "path": "docs/note/SkyLyn-RM-017-实现能力认知成熟度与条件化经验.md",
+          "locator": "对应主题（按标题检索）",
+          "authority": "research"
+        },
+        {
+          "path": "L0-SDK.md",
+          "locator": "§§1–6",
+          "authority": "normative"
+        }
+      ],
+      "cases": [
+        "C07"
+      ]
+    },
+    {
+      "id": "CAP-02",
+      "title": "实现能力与成熟度",
+      "keywords": [
+        "成熟度",
+        "实验级",
+        "精通",
+        "benchmark",
+        "maturity",
+        "实现能力"
+      ],
+      "owner": "L0",
+      "answer": "分别声明机制、实现支持、成熟度、当前可用性、权限与实际效果；行为级标签不等于权限。",
+      "authority": "research",
+      "invariants": [
+        "KNOW-06",
+        "EXT-03"
+      ],
+      "sources": [
+        {
+          "path": "INVARIANTS.md",
+          "locator": "KNOW-06, EXT-03",
+          "authority": "normative"
+        },
+        {
+          "path": "docs/note/SkyLyn-RM-002-能力扩展与智能组织解耦.md",
+          "locator": "§3、§7",
+          "authority": "research"
+        },
+        {
+          "path": "docs/note/SkyLyn-RM-017-实现能力认知成熟度与条件化经验.md",
+          "locator": "§1–2",
+          "authority": "research"
+        },
+        {
+          "path": "docs/note/SkyLyn-RM-019-公共模板量化场景与工程防退化.md",
+          "locator": "§3–4",
+          "authority": "research"
+        },
+        {
+          "path": "L0-SDK.md",
+          "locator": "§§1–6",
+          "authority": "normative"
+        }
+      ],
+      "cases": [
+        "C07"
+      ]
+    },
+    {
+      "id": "CAP-03",
+      "title": "组合能力和执行干扰",
+      "keywords": [
+        "组合",
+        "移动攻击",
+        "复合技能",
+        "composition",
+        "技能"
+      ],
+      "owner": "L0 / L3 / L4",
+      "answer": "基础工具可组合，特殊交互适配；单项成熟不证明组合成熟；保持有效意图。",
+      "authority": "clarification",
+      "invariants": [
+        "EXEC-01",
+        "EXEC-02",
+        "ACTOR-04"
+      ],
+      "sources": [
+        {
+          "path": "INVARIANTS.md",
+          "locator": "EXEC-01, EXEC-02, ACTOR-04",
+          "authority": "normative"
+        },
+        {
+          "path": "docs/note/SkyLyn-RM-002-能力扩展与智能组织解耦.md",
+          "locator": "对应主题（按标题检索）",
+          "authority": "research"
+        },
+        {
+          "path": "docs/note/SkyLyn-RM-003-玩法驱动的组织智能与持续认知.md",
+          "locator": "对应主题（按标题检索）",
+          "authority": "research"
+        },
+        {
+          "path": "docs/note/SkyLyn-RM-004-工程参考架构与场景化实现.md",
+          "locator": "对应主题（按标题检索）",
+          "authority": "research"
+        },
+        {
+          "path": "docs/note/SkyLyn-RM-017-实现能力认知成熟度与条件化经验.md",
+          "locator": "对应主题（按标题检索）",
+          "authority": "research"
+        },
+        {
+          "path": "L0-SDK.md",
+          "locator": "§§1–6",
+          "authority": "normative"
+        }
+      ],
+      "cases": [
+        "C07"
+      ]
+    },
+    {
+      "id": "KNOW-01",
+      "title": "标准计算、经验和完整候选",
+      "keywords": [
+        "顾问",
+        "候选",
+        "经验",
+        "advisor",
+        "candidate",
+        "完整性"
+      ],
+      "owner": "L0 / caller",
+      "answer": "返回范围预算内全部已得有效候选，声明搜索完整性；标准与经验分离，调用者选择。",
+      "authority": "baseline",
+      "invariants": [
+        "KNOW-07",
+        "EXT-03"
+      ],
+      "sources": [
+        {
+          "path": "INVARIANTS.md",
+          "locator": "KNOW-07, EXT-03",
+          "authority": "normative"
+        },
+        {
+          "path": "docs/note/SkyLyn-RM-008-规则理解经验分析与智能进化.md",
+          "locator": "对应主题（按标题检索）",
+          "authority": "research"
+        },
+        {
+          "path": "docs/note/SkyLyn-RM-011-公平性能力优势与最终设计澄清.md",
+          "locator": "对应主题（按标题检索）",
+          "authority": "research"
+        },
+        {
+          "path": "docs/note/SkyLyn-RM-012-决策依据完整性与专业认知.md",
+          "locator": "对应主题（按标题检索）",
+          "authority": "research"
+        },
+        {
+          "path": "docs/note/SkyLyn-RM-017-实现能力认知成熟度与条件化经验.md",
+          "locator": "对应主题（按标题检索）",
+          "authority": "research"
+        },
+        {
+          "path": "L0-SDK.md",
+          "locator": "§§1–6",
+          "authority": "normative"
+        }
+      ],
+      "cases": [
+        "C08"
+      ]
+    },
+    {
+      "id": "KNOW-02",
+      "title": "条件向量与经验生产",
+      "keywords": [
+        "经验",
+        "向量",
+        "盖棺定论",
+        "条件",
+        "offline",
+        "experience"
+      ],
+      "owner": "L0 / development",
+      "answer": "本轮研究偏好开发→基准→评价→成熟发布；动态过程由 L2 管理。粗略条件声明；旧版可选经验规定未废止。",
+      "authority": "research",
+      "invariants": [
+        "EXT-02",
+        "EXT-03",
+        "KNOW-09"
+      ],
+      "sources": [
+        {
+          "path": "INVARIANTS.md",
+          "locator": "EXT-02, EXT-03, KNOW-09",
+          "authority": "normative"
+        },
+        {
+          "path": "docs/note/SkyLyn-RM-008-规则理解经验分析与智能进化.md",
+          "locator": "§2–3、§5",
+          "authority": "research"
+        },
+        {
+          "path": "docs/note/SkyLyn-RM-012-决策依据完整性与专业认知.md",
+          "locator": "§2",
+          "authority": "research"
+        },
+        {
+          "path": "docs/note/SkyLyn-RM-017-实现能力认知成熟度与条件化经验.md",
+          "locator": "§3–6",
+          "authority": "research"
+        },
+        {
+          "path": "L0-SDK.md",
+          "locator": "§§1–6",
+          "authority": "normative"
+        }
+      ],
+      "cases": [
+        "C08"
+      ]
+    },
+    {
+      "id": "KNOW-03",
+      "title": "查询截止、规则更新及异步结果",
+      "keywords": [
+        "deadline",
+        "超时",
+        "时效",
+        "更新",
+        "异步",
+        "async",
+        "budget"
+      ],
+      "owner": "L0 / caller / Host",
+      "answer": "有截止则按期返回并终止该请求；无截止则完成范围或超时；规则更新不发布混合分析，宿主不等待，应用时复核。",
+      "authority": "baseline",
+      "invariants": [
+        "KNOW-08",
+        "KNOW-09",
+        "ASYNC-01",
+        "ASYNC-02",
+        "INT-02"
+      ],
+      "sources": [
+        {
+          "path": "INVARIANTS.md",
+          "locator": "KNOW-08, KNOW-09, ASYNC-01, ASYNC-02, INT-02",
+          "authority": "normative"
+        },
+        {
+          "path": "docs/note/SkyLyn-RM-009-实时认知宽容度与计算预算.md",
+          "locator": "§2–4、§8",
+          "authority": "research"
+        },
+        {
+          "path": "docs/note/SkyLyn-RM-011-公平性能力优势与最终设计澄清.md",
+          "locator": "§4",
+          "authority": "research"
+        },
+        {
+          "path": "docs/note/SkyLyn-RM-012-决策依据完整性与专业认知.md",
+          "locator": "§2",
+          "authority": "research"
+        },
+        {
+          "path": "L0-SDK.md",
+          "locator": "§§1–6",
+          "authority": "normative"
+        }
+      ],
+      "cases": [
+        "C09"
+      ]
+    },
+    {
+      "id": "VALUE-01",
+      "title": "相对需求的优势与行动经济性",
+      "keywords": [
+        "优势",
+        "胜利",
+        "行动成本",
+        "驻扎",
+        "机会",
+        "advantage",
+        "cost"
+      ],
+      "owner": "L1–L4 / L0",
+      "answer": "按用户目的评价实际游戏收益、时间、资源和机会；游戏外计算成本单列，不用胜率抵消权限。",
+      "authority": "clarification",
+      "invariants": [
+        "DEC-03",
+        "KNOW-10"
+      ],
+      "sources": [
+        {
+          "path": "INVARIANTS.md",
+          "locator": "DEC-03, KNOW-10",
+          "authority": "normative"
+        },
+        {
+          "path": "docs/note/SkyLyn-RM-001-优势导向与自治边界.md",
+          "locator": "对应主题（按标题检索）",
+          "authority": "research"
+        },
+        {
+          "path": "docs/note/SkyLyn-RM-013-行动经济性场景资源与机会保留.md",
+          "locator": "对应主题（按标题检索）",
+          "authority": "research"
+        },
+        {
+          "path": "docs/note/SkyLyn-RM-014-生产目的溯源与局内决策复盘.md",
+          "locator": "对应主题（按标题检索）",
+          "authority": "research"
+        },
+        {
+          "path": "docs/note/SkyLyn-RM-016-默认自治显式授权与组织可信性.md",
+          "locator": "对应主题（按标题检索）",
+          "authority": "research"
+        },
+        {
+          "path": "docs/note/SkyLyn-RM-019-公共模板量化场景与工程防退化.md",
+          "locator": "对应主题（按标题检索）",
+          "authority": "research"
+        }
+      ],
+      "cases": []
+    },
+    {
+      "id": "DIAG-01",
+      "title": "持续警告与不可调和决策",
+      "keywords": [
+        "警告",
+        "告警",
+        "fatal",
+        "diagnostic",
+        "提醒"
+      ],
+      "owner": "L2 / L1",
+      "answer": "持续警告按研究方向在 L1 决策可见；显式抑制展示不改变事实；不可协调有效决策冲突 FATAL 并局部隔离。",
+      "authority": "clarification",
+      "invariants": [
+        "DIAG-01",
+        "RES-04",
+        "DEC-05"
+      ],
+      "sources": [
+        {
+          "path": "INVARIANTS.md",
+          "locator": "DIAG-01, RES-04, DEC-05",
+          "authority": "normative"
+        },
+        {
+          "path": "docs/note/SkyLyn-RM-005-智能自洽性后果感知与组织协作.md",
+          "locator": "§4、§7",
+          "authority": "research"
+        },
+        {
+          "path": "docs/note/SkyLyn-RM-011-公平性能力优势与最终设计澄清.md",
+          "locator": "§4",
+          "authority": "research"
+        },
+        {
+          "path": "docs/note/SkyLyn-RM-016-默认自治显式授权与组织可信性.md",
+          "locator": "§4–5",
+          "authority": "research"
+        }
+      ],
+      "cases": [
+        "C10"
+      ]
+    },
+    {
+      "id": "EXEC-01",
+      "title": "真实效果、反馈和原生准入",
+      "keywords": [
+        "效果",
+        "成功",
+        "反馈",
+        "host",
+        "admission",
+        "effect"
+      ],
+      "owner": "L4 / Host / L2",
+      "answer": "提案、提交、准入、实际效果与验收分别核对；区分玩家完成和 AI 贡献；不从命令提交推断成功。",
+      "authority": "baseline",
+      "invariants": [
+        "EXEC-03",
+        "EFFECT-01",
+        "EFFECT-02",
+        "ASYNC-02"
+      ],
+      "sources": [
+        {
+          "path": "INVARIANTS.md",
+          "locator": "EXEC-03, EFFECT-01, EFFECT-02, ASYNC-02",
+          "authority": "normative"
+        },
+        {
+          "path": "docs/note/SkyLyn-RM-004-工程参考架构与场景化实现.md",
+          "locator": "对应主题（按标题检索）",
+          "authority": "research"
+        },
+        {
+          "path": "docs/note/SkyLyn-RM-007-生命周期状态转换与鲁棒性.md",
+          "locator": "对应主题（按标题检索）",
+          "authority": "research"
+        },
+        {
+          "path": "docs/note/SkyLyn-RM-010-宿主交互抽象接口契约与智能迁移.md",
+          "locator": "对应主题（按标题检索）",
+          "authority": "research"
+        }
+      ],
+      "cases": [
+        "C06",
+        "C09"
+      ]
+    },
+    {
+      "id": "HOST-01",
+      "title": "接口迁移与公平性",
+      "keywords": [
+        "host",
+        "wasm",
+        "native",
+        "adapter",
+        "接口",
+        "公平",
+        "作弊"
+      ],
+      "owner": "Host / adapter / L0",
+      "answer": "先核对语义能力差额、合法观察与实际效果；适配不接管策略，标准和获准非对称模式分开。",
+      "authority": "baseline",
+      "invariants": [
+        "INT-01",
+        "INT-02",
+        "FAIR-01",
+        "FAIR-02"
+      ],
+      "sources": [
+        {
+          "path": "INVARIANTS.md",
+          "locator": "INT-01, INT-02, FAIR-01, FAIR-02",
+          "authority": "normative"
+        },
+        {
+          "path": "docs/note/SkyLyn-RM-010-宿主交互抽象接口契约与智能迁移.md",
+          "locator": "对应主题（按标题检索）",
+          "authority": "research"
+        },
+        {
+          "path": "docs/note/SkyLyn-RM-011-公平性能力优势与最终设计澄清.md",
+          "locator": "对应主题（按标题检索）",
+          "authority": "research"
+        }
+      ],
+      "cases": [
+        "C11"
+      ]
+    },
+    {
+      "id": "ENG-01",
+      "title": "模板、公用工具和回归",
+      "keywords": [
+        "template",
+        "模板",
+        "rust",
+        "skylyn-tools",
+        "库",
+        "回归",
+        "regression"
+      ],
+      "owner": "Development",
+      "answer": "先真实证据后抽离；按需使用独立工具及模板；固定基线、实际效果与成本；不以模块名代替行为。",
+      "authority": "research",
+      "invariants": [],
+      "sources": [
+        {
+          "path": "docs/note/SkyLyn-RM-004-工程参考架构与场景化实现.md",
+          "locator": "§13–16",
+          "authority": "research"
+        },
+        {
+          "path": "docs/note/SkyLyn-RM-015-退化抑制与Rust公共工具库.md",
+          "locator": "§3–6",
+          "authority": "research"
+        },
+        {
+          "path": "docs/note/SkyLyn-RM-019-公共模板量化场景与工程防退化.md",
+          "locator": "§2、§6–7",
+          "authority": "research"
+        },
+        {
+          "path": "CONFORMANCE.md",
+          "locator": "验收等级与实验",
+          "authority": "normative"
+        },
+        {
+          "path": "SHARING.zh.md",
+          "locator": "§§2–7",
+          "authority": "governance"
+        },
+        {
+          "path": "crates/skylyn-tools/README.md",
+          "locator": "当前工具与状态",
+          "authority": "implementation-doc"
+        }
+      ],
+      "cases": [
+        "C12"
+      ]
+    },
+    {
+      "id": "ENG-02",
+      "title": "量化场景、消融与共享成果",
+      "keywords": [
+        "benchmark",
+        "minigame",
+        "量化",
+        "消融",
+        "测试",
+        "共享",
+        "contribution"
+      ],
+      "owner": "Development",
+      "answer": "合理对照，保留失败，单项/组合/完整闭环验证；按 SHARING 登记实际来源和消费者，不把教学模型当宿主。",
+      "authority": "research",
+      "invariants": [],
+      "sources": [
+        {
+          "path": "docs/note/SkyLyn-RM-015-退化抑制与Rust公共工具库.md",
+          "locator": "§3、§6",
+          "authority": "research"
+        },
+        {
+          "path": "docs/note/SkyLyn-RM-018-线程池式组织管理与通用协作服务.md",
+          "locator": "§7–8",
+          "authority": "research"
+        },
+        {
+          "path": "docs/note/SkyLyn-RM-019-公共模板量化场景与工程防退化.md",
+          "locator": "§3–7",
+          "authority": "research"
+        },
+        {
+          "path": "CONFORMANCE.md",
+          "locator": "验收等级与实验",
+          "authority": "normative"
+        },
+        {
+          "path": "SHARING.zh.md",
+          "locator": "§§2–7",
+          "authority": "governance"
+        },
+        {
+          "path": "crates/skylyn-tools/README.md",
+          "locator": "当前工具与状态",
+          "authority": "implementation-doc"
+        }
+      ],
+      "cases": [
+        "C12"
+      ]
+    },
+    {
+      "id": "ORG-08",
+      "title": "机会暂不可执行与提前准备",
+      "keywords": [
+        "机会保留",
+        "机会池",
+        "前置准备",
+        "opportunity",
+        "CAP-001",
+        "AP120"
+      ],
+      "owner": "L1 / L2 / L0",
+      "answer": "潜在价值、可行性、所有权和承诺分别表达；有效政策内有限保留与准备，失效回收，不虚构资产。",
+      "authority": "research",
+      "invariants": [
+        "KNOW-04",
+        "KNOW-05",
+        "RES-06"
+      ],
+      "sources": [
+        {
+          "path": "INVARIANTS.md",
+          "locator": "KNOW-04, KNOW-05, RES-06",
+          "authority": "normative"
+        },
+        {
+          "path": "docs/note/SkyLyn-RM-020-机会生命周期动态前置条件与跨任务连续性.md",
+          "locator": "§2–8",
+          "authority": "research"
+        },
+        {
+          "path": "sharing/README.md",
+          "locator": "CAP-001",
+          "authority": "governance"
+        }
+      ],
+      "cases": [
+        "CAP-S01",
+        "CAP-S04",
+        "CAP-S05"
+      ]
+    },
+    {
+      "id": "ORG-09",
+      "title": "相关任务的实际进展",
+      "keywords": [
+        "跨任务",
+        "进度",
+        "软超时",
+        "共享进展",
+        "progress evidence",
+        "CAP-001"
+      ],
+      "owner": "L2 / L3",
+      "answer": "按共同目的、身份、因果和真实效果关联进度；不重复记功、不将提议当成果、不越过硬时限。",
+      "authority": "research",
+      "invariants": [
+        "TASK-01",
+        "TASK-03",
+        "EFFECT-01",
+        "EFFECT-02"
+      ],
+      "sources": [
+        {
+          "path": "INVARIANTS.md",
+          "locator": "TASK-01, TASK-03, EFFECT-01, EFFECT-02",
+          "authority": "normative"
+        },
+        {
+          "path": "docs/note/SkyLyn-RM-020-机会生命周期动态前置条件与跨任务连续性.md",
+          "locator": "§2–8",
+          "authority": "research"
+        },
+        {
+          "path": "sharing/README.md",
+          "locator": "CAP-001",
+          "authority": "governance"
+        }
+      ],
+      "cases": [
+        "CAP-S03"
+      ]
+    },
+    {
+      "id": "LIFE-04",
+      "title": "过时依赖与动态前置条件",
+      "keywords": [
+        "前置条件",
+        "阶段失效",
+        "依赖",
+        "prerequisite",
+        "stale dependency",
+        "CAP-001"
+      ],
+      "owner": "L2 / L3 / L4",
+      "answer": "核对最新合法事实，解除过时依赖，保持仍有效原任务；撤权或失效不能继续。",
+      "authority": "research",
+      "invariants": [
+        "TASK-01",
+        "TASK-02",
+        "TASK-03"
+      ],
+      "sources": [
+        {
+          "path": "INVARIANTS.md",
+          "locator": "TASK-01, TASK-02, TASK-03",
+          "authority": "normative"
+        },
+        {
+          "path": "docs/note/SkyLyn-RM-020-机会生命周期动态前置条件与跨任务连续性.md",
+          "locator": "§2–8",
+          "authority": "research"
+        },
+        {
+          "path": "sharing/README.md",
+          "locator": "CAP-001",
+          "authority": "governance"
+        }
+      ],
+      "cases": [
+        "CAP-S02",
+        "CAP-S04"
+      ]
+    },
+    {
+      "id": "ENG-03",
+      "title": "观察模式与强度验收",
+      "keywords": [
+        "研究采集",
+        "胜率下降",
+        "观察模式",
+        "observe-only",
+        "strength gate",
+        "AP120"
+      ],
+      "owner": "Development",
+      "answer": "事前定义有效采集、功能恢复和强度验收；完整弱表现可记录，不完整或非法运行不算研究完成。",
+      "authority": "research",
+      "invariants": [],
+      "sources": [
+        {
+          "path": "CONFORMANCE.md",
+          "locator": "验收与实证评价",
+          "authority": "normative"
+        },
+        {
+          "path": "docs/note/SkyLyn-RM-020-机会生命周期动态前置条件与跨任务连续性.md",
+          "locator": "§2–8",
+          "authority": "research"
+        },
+        {
+          "path": "sharing/README.md",
+          "locator": "CAP-001",
+          "authority": "governance"
+        }
+      ],
+      "cases": [
+        "CAP-S07"
+      ]
+    },
+    {
+      "id": "ENG-04",
+      "title": "零指标与回执测量",
+      "keywords": [
+        "零指标",
+        "缺测",
+        "解析",
+        "回执",
+        "telemetry",
+        "parser",
+        "missing observation",
+        "CAP-001"
+      ],
+      "owner": "Development / L4 / Host",
+      "answer": "分别记录真实零、未观测、解析失败、拒绝及实际效果；不以提交推断完成，测试测量链路。",
+      "authority": "research",
+      "invariants": [
+        "EFFECT-01",
+        "EFFECT-02"
+      ],
+      "sources": [
+        {
+          "path": "INVARIANTS.md",
+          "locator": "EFFECT-01, EFFECT-02",
+          "authority": "normative"
+        },
+        {
+          "path": "docs/note/SkyLyn-RM-020-机会生命周期动态前置条件与跨任务连续性.md",
+          "locator": "§2–8",
+          "authority": "research"
+        },
+        {
+          "path": "sharing/README.md",
+          "locator": "CAP-001",
+          "authority": "governance"
+        }
+      ],
+      "cases": [
+        "CAP-S06"
+      ]
+    },
+    {
+      "id": "ENG-05",
+      "title": "规则机制、动态知识与未知传播",
+      "keywords": [
+        "规则",
+        "机制",
+        "动态知识",
+        "未知",
+        "推导",
+        "缓存",
+        "derived knowledge",
+        "unknown",
+        "invalidation"
+      ],
+      "owner": "L0 / L4",
+      "answer": "规则知识取自有效配置；未知不当缺失或否定；派生知识绑定上下文并随依据重验；规则或上下文变化时重建缓存。",
+      "authority": "research",
+      "invariants": [
+        "KNOW-05",
+        "KNOW-06",
+        "KNOW-09"
+      ],
+      "sources": [
+        {
+          "path": "docs/research/工程化参考.md",
+          "locator": "§2 T02",
+          "authority": "research"
+        },
+        {
+          "path": "INVARIANTS.md",
+          "locator": "KNOW-05, KNOW-06, KNOW-09",
+          "authority": "normative"
+        }
+      ],
+      "cases": [
+        "C14"
+      ]
+    },
+    {
+      "id": "ENG-06",
+      "title": "有界查询、候选完整性与结果采纳",
+      "keywords": [
+        "查询",
+        "候选",
+        "完整性",
+        "未探索",
+        "截止",
+        "采纳",
+        "bounded query",
+        "candidate",
+        "incomplete",
+        "adoption"
+      ],
+      "owner": "L0 / caller",
+      "answer": "预算内返回全部已得有效候选并标注模型、未探索范围、期限与证据；默认保留标准输入、推导与适用经验，仅调用方可显式投影；求解成功不等于最优，采纳时重验版本。",
+      "authority": "research",
+      "invariants": [
+        "KNOW-01",
+        "KNOW-03",
+        "KNOW-07"
+      ],
+      "sources": [
+        {
+          "path": "docs/research/工程化参考.md",
+          "locator": "§2 T03",
+          "authority": "research"
+        },
+        {
+          "path": "INVARIANTS.md",
+          "locator": "KNOW-01, KNOW-03, KNOW-07",
+          "authority": "normative"
+        }
+      ],
+      "cases": [
+        "C09",
+        "C14"
+      ]
+    },
+    {
+      "id": "ENG-07",
+      "title": "规划、排程与联合可行边界",
+      "keywords": [
+        "规划",
+        "排程",
+        "联合可行",
+        "组合",
+        "时间",
+        "容量",
+        "joint feasibility",
+        "planning",
+        "composition"
+      ],
+      "owner": "L0 / L2 / L3",
+      "answer": "个体或单项可行不等于联合可行；核对共享 Actor、任务、时刻、位置与容量；重规划保留承诺与成果；预算耗尽注明未探索。",
+      "authority": "research",
+      "invariants": [
+        "EXEC-02",
+        "RES-07",
+        "TASK-05"
+      ],
+      "sources": [
+        {
+          "path": "docs/research/工程化参考.md",
+          "locator": "§2 T04, T08",
+          "authority": "research"
+        },
+        {
+          "path": "INVARIANTS.md",
+          "locator": "EXEC-02, RES-07, TASK-05",
+          "authority": "normative"
+        }
+      ],
+      "cases": [
+        "C15"
+      ]
+    },
+    {
+      "id": "ENG-08",
+      "title": "持久任务、资源口径与组织账本",
+      "keywords": [
+        "任务",
+        "验收",
+        "存根",
+        "资源",
+        "库存",
+        "在途",
+        "账本",
+        "persistent task",
+        "inventory",
+        "ledger"
+      ],
+      "owner": "L2 / L0",
+      "answer": "Task 是持久承诺，开始、完成、验收与存根分开；先确认宿主余额与在途口径再算可用量；唯一正式账本，不重复计消耗。",
+      "authority": "research",
+      "invariants": [
+        "TASK-01",
+        "TASK-03",
+        "RES-01",
+        "RES-06"
+      ],
+      "sources": [
+        {
+          "path": "docs/research/工程化参考.md",
+          "locator": "§2 T06, T07",
+          "authority": "research"
+        },
+        {
+          "path": "INVARIANTS.md",
+          "locator": "TASK-01, TASK-03, RES-01, RES-06",
+          "authority": "normative"
+        }
+      ],
+      "cases": [
+        "C04"
+      ]
+    },
+    {
+      "id": "ENG-09",
+      "title": "原生准入、可靠性反例与恢复",
+      "keywords": [
+        "准入",
+        "效果",
+        "部分效果",
+        "对账",
+        "恢复",
+        "代次",
+        "admission",
+        "recovery",
+        "counterexample"
+      ],
+      "owner": "L4 / L2 / Host",
+      "answer": "提交、准入、效果与取消确认正交记录；不确定外部提交优先对账而非重放；恢复废止旧授权并保留未决 hold；强 close 需宿主证据。",
+      "authority": "research",
+      "invariants": [
+        "EFFECT-01",
+        "EFFECT-02",
+        "REC-01",
+        "REC-02"
+      ],
+      "sources": [
+        {
+          "path": "docs/research/工程化参考.md",
+          "locator": "§2 T10, T13",
+          "authority": "research"
+        },
+        {
+          "path": "INVARIANTS.md",
+          "locator": "EFFECT-01, EFFECT-02, REC-01, REC-02",
+          "authority": "normative"
+        }
+      ],
+      "cases": [
+        "C06"
+      ]
+    },
+    {
+      "id": "ENG-10",
+      "title": "异步时效、取消与增量性能",
+      "keywords": [
+        "异步",
+        "期限",
+        "取消",
+        "停止",
+        "增量",
+        "调用放大",
+        "成本分解",
+        "async",
+        "cancel",
+        "cost decomposition"
+      ],
+      "owner": "Runtime / caller",
+      "answer": "异步不等于实时；取消请求不等于停止；期限与完整性在采纳边界检查；增量收益需实测；成本分解只做调用次数与单次成本的算术归因。",
+      "authority": "research",
+      "invariants": [
+        "ASYNC-01",
+        "ASYNC-03",
+        "KNOW-08"
+      ],
+      "sources": [
+        {
+          "path": "docs/research/工程化参考.md",
+          "locator": "§2 T11",
+          "authority": "research"
+        },
+        {
+          "path": "INVARIANTS.md",
+          "locator": "ASYNC-01, ASYNC-03, KNOW-08",
+          "authority": "normative"
+        }
+      ],
+      "cases": [
+        "C16"
+      ]
+    },
+    {
+      "id": "ENG-11",
+      "title": "组织 OA、时态与证据对账",
+      "keywords": [
+        "OA",
+        "时态",
+        "观察",
+        "证据",
+        "对账",
+        "历史",
+        "预测",
+        "observation",
+        "temporal",
+        "reconciliation"
+      ],
+      "owner": "L2 / L0",
+      "answer": "OA 是带来源、时间、主体、代次与规则版本的证据和推断；历史、当前事实与预测分开；不完整观察保留未知；按贡献身份结算。",
+      "authority": "research",
+      "invariants": [
+        "RES-04",
+        "RES-05",
+        "KNOW-10"
+      ],
+      "sources": [
+        {
+          "path": "docs/research/工程化参考.md",
+          "locator": "§2 T12",
+          "authority": "research"
+        },
+        {
+          "path": "INVARIANTS.md",
+          "locator": "RES-04, RES-05, KNOW-10",
+          "authority": "normative"
+        }
+      ],
+      "cases": []
+    },
+    {
+      "id": "ENG-12",
+      "title": "经验双通道、公平与模型边界",
+      "keywords": [
+        "经验",
+        "留出",
+        "公平",
+        "模型",
+        "符合性",
+        "反思",
+        "experience",
+        "holdout",
+        "fairness",
+        "model"
+      ],
+      "owner": "L0 / development",
+      "answer": "经验禁用是合法基线；标准与经验分通道返回并标注缺失原因；独立留出与自生成测试隔离；模型通过不等于实现符合；非对称须 Host 提供且获准。",
+      "authority": "research",
+      "invariants": [
+        "EXT-01",
+        "EXT-02",
+        "EXT-03",
+        "FAIR-01",
+        "FAIR-02"
+      ],
+      "sources": [
+        {
+          "path": "docs/research/工程化参考.md",
+          "locator": "§2 T14, T16",
+          "authority": "research"
+        },
+        {
+          "path": "INVARIANTS.md",
+          "locator": "EXT-01, EXT-02, EXT-03, FAIR-01, FAIR-02",
+          "authority": "normative"
+        }
+      ],
+      "cases": [
+        "C08"
+      ]
+    },
+    {
+      "id": "ENG-13",
+      "title": "工程退化治理与自主回归门",
+      "keywords": [
+        "回归",
+        "退化",
+        "双基线",
+        "非劣效",
+        "哨兵",
+        "A/A",
+        "硬上限",
+        "regression",
+        "non-inferiority",
+        "gate"
+      ],
+      "owner": "Development",
+      "answer": "双基线、冻结比较清单、先 A/A 与哨兵灵敏度；硬安全独立失败不被收益抵消；缺失证据与不可比不判通过；非劣效界和完整预期配对须预冻结；缺报不能通过；修订工具须重新通过 Rust 验证。",
+      "authority": "research",
+      "invariants": [
+        "EFFECT-01",
+        "EFFECT-02"
+      ],
+      "sources": [
+        {
+          "path": "docs/research/工程化参考.md",
+          "locator": "§2 T15",
+          "authority": "research"
+        },
+        {
+          "path": "crates/skylyn-tools/README.md",
+          "locator": "regression module scope and limits",
+          "authority": "implementation-doc"
+        },
+        {
+          "path": "INVARIANTS.md",
+          "locator": "EFFECT-01, EFFECT-02",
+          "authority": "normative"
+        }
+      ],
+      "cases": [
+        "C12",
+        "C13"
+      ]
+    },
+    {
+      "id": "ENG-14",
+      "title": "组合反例与跨领域迁移边界",
+      "keywords": [
+        "组合反例",
+        "跨领域",
+        "迁移",
+        "等价",
+        "共同子域",
+        "composition",
+        "cross-domain",
+        "transfer"
+      ],
+      "owner": "L0 / L4 / adapter",
+      "answer": "共同子域等价不证明全域等价；单工具通过不证明联合流程；通用的是条件化能力与契约而非强制算法；迁移需独立语义兼容与真实证据。",
+      "authority": "research",
+      "invariants": [
+        "INT-01",
+        "INT-02",
+        "EXEC-01"
+      ],
+      "sources": [
+        {
+          "path": "docs/research/工程化参考.md",
+          "locator": "§2 T16 (组合反例见 T04)",
+          "authority": "research"
+        },
+        {
+          "path": "INVARIANTS.md",
+          "locator": "INT-01, INT-02, EXEC-01",
+          "authority": "normative"
+        }
+      ],
+      "cases": [
+        "C11",
+        "C15"
+      ]
+    }
+  ]
+}

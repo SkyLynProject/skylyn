@@ -1,0 +1,111 @@
+{
+  "id": "skylyn-vera20k:capital-opportunity-continuity",
+  "revision": 1,
+  "supersedes": null,
+  "title": "Opportunity preservation and cross-task continuity",
+  "kind": "FINDING",
+  "origin": "skylyn-vera20k",
+  "maintainer_role": "VERA20k implementation maintainer (assignment pending)",
+  "spec_version": "2.0",
+  "publication_status": "PROPOSED",
+  "scope": [
+    "observable external resource opportunity",
+    "bounded prospective reservation",
+    "related task progress and stale dependency",
+    "effect diagnostics and research-only acceptance"
+  ],
+  "exclusions": [
+    "V33 restoration or performance improvement claim",
+    "cross-host validation",
+    "shared runtime or normative requirement",
+    "retail assets and private logs"
+  ],
+  "dependencies": [],
+  "license": {
+    "status": "PENDING_REVIEW",
+    "redistribution_permission": "UNCONFIRMED",
+    "reference": null
+  },
+  "access": "restricted",
+  "known_issues": [
+    "native candidate not compiled in current environment",
+    "gameplay and transfer untested",
+    "finite windows and stock are uncalibrated host parameters",
+    "one recorded opportunity per extant target; meaningful reopen remains a research question"
+  ],
+  "record_kind": "safe-summary-index",
+  "source_identity": {
+    "repository": "vera20k-autoplay",
+    "commit": "44af3a6acb413c7b36c96c45373c210e450dbbb0",
+    "tree": "de449268af869c2e4e5ad774d44987412f69a32e",
+    "baseline_commit": "5cfadb040357b5928cdc144a3b322c3c35b2f6af",
+    "archive_sha256": "9caeccb7ae3b95b3152954e06cef6e3cab7c38b14c04e0c3025344c72d26ebd0",
+    "original_manifest_sha256": "a423dd8600c4ba00cd1ffbed4cc0776a229301247bbd588fcb84eaaa9a697679",
+    "original_files_sha256": {
+      "capital-opportunity-continuity-validations.json": "6c25ccefbbed1de20917084cdb321ad8e08a1e8b25c6d7b97f250052dae96961",
+      "capital-opportunity-continuity.zh-CN.md": "9973644c96f25ab577f052d623b04eb0d1ffd3e2d1c9b5be80c346846e61d011",
+      "capital-opportunity-continuity@1.json": "734c620590eb614aad8fdcef15ac17f1d3e989a604cacc9114c3de89af789481"
+    },
+    "original_location": "来源项目/授权者保管；上传包供本次审查，未复制入主仓库"
+  },
+  "summary_path": "docs/note/SkyLyn-RM-020-机会生命周期动态前置条件与跨任务连续性.md",
+  "scenario_ids": [
+    "CAP-S01",
+    "CAP-S02",
+    "CAP-S03",
+    "CAP-S04",
+    "CAP-S05",
+    "CAP-S06",
+    "CAP-S07"
+  ],
+  "reported_validation": [
+    {
+      "event_id": "cap-001-baseline-observation",
+      "kind": "LOCAL",
+      "status": "PASS",
+      "scope": "old-run log integrity and measured opportunity samples only",
+      "source_identity": "5cfadb040357b5928cdc144a3b322c3c35b2f6af",
+      "review_status": "SOURCE_REPORTED_NOT_INDEPENDENTLY_REPRODUCED"
+    },
+    {
+      "event_id": "cap-001-parser-offline",
+      "kind": "LOCAL",
+      "status": "PASS",
+      "scope": "Python reporting and research-mode orchestration",
+      "source_identity": "44af3a6acb413c7b36c96c45373c210e450dbbb0",
+      "review_status": "SOURCE_REPORTED_NOT_INDEPENDENTLY_REPRODUCED"
+    },
+    {
+      "event_id": "cap-001-native-blocked",
+      "kind": "LOCAL",
+      "status": "BLOCKED",
+      "scope": "native tests and build",
+      "source_identity": "44af3a6acb413c7b36c96c45373c210e450dbbb0",
+      "review_status": "SOURCE_REPORTED_NOT_INDEPENDENTLY_REPRODUCED"
+    },
+    {
+      "event_id": "cap-001-new-host-untested",
+      "kind": "LOCAL",
+      "status": "UNTESTED",
+      "scope": "real candidate execution",
+      "source_identity": "44af3a6acb413c7b36c96c45373c210e450dbbb0",
+      "review_status": "SOURCE_REPORTED_NOT_INDEPENDENTLY_REPRODUCED"
+    },
+    {
+      "event_id": "cap-001-transfer-untested",
+      "kind": "TRANSFER",
+      "status": "UNTESTED",
+      "scope": "CAP-S01–S07 independent host semantic adaptation",
+      "source_identity": "44af3a6acb413c7b36c96c45373c210e450dbbb0",
+      "review_status": "SOURCE_REPORTED_NOT_INDEPENDENTLY_REPRODUCED"
+    }
+  ],
+  "intake_checks": {
+    "manifest_files_verified": 3,
+    "standalone_report_byte_equal": true,
+    "raw_logs_reviewed": false,
+    "candidate_code_reviewed": false,
+    "tests_rerun": false
+  },
+  "consumer_records": []
+}

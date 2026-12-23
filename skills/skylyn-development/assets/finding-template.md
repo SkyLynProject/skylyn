@@ -1,0 +1,12 @@
+# 工程发现（候选）
+- Project / exact commit / archive hash:
+- Existing route / invariant / case:
+- Observation + actual local path:
+- Expected behavior / actual effect:
+- Minimal reproduction + host/rules/config/seed:
+- Candidate cause / alternative explanation:
+- Fix / affected interfaces / regression:
+- Evidence status and scope / commands / logs:
+- Reuse applicability / limitations / license:
+- Existing contribution or proposed project:slug@revision:
+- New design question if unresolved / supersedes:

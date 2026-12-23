@@ -36,7 +36,7 @@
 - [CITATION](CITATION.md) — 引用方法。
 - [SHARING.zh.md](../../SHARING.zh.md) / [SHARING.md](../../SHARING.md) — 已批准的 v1.0 跨项目成果共享约定（2026-12-23）；仅约束研发协作，不修改 v2.0 规范。
 - [SHARING-RG-ARCHIVE-REPORT.md](SHARING-RG-ARCHIVE-REPORT.md) — 2026-12-23 统一归档报告：实际变更、来源哈希、共享入口与未确认问题。
-- 跨项目成果目录 `../skylyn-reference/sharing/`（仅本地相对路径，参考库尚无公开远端）— 统一贡献登记与验证/采用/反馈入口；首个成果 `skylyn-reference:regression-governance@1`（RG 离线 PASS，真实宿主 UNTESTED）。
+- [主仓库共享成果目录](../../sharing/README.md)（v1.1）：新贡献、验证、采用与反馈统一入口；RG 保留历史指针，CAP-001 已登记。
 - [项目清单](../../PROJECTS.md) — 领域实现独立维护；运行证据应按实际 commit/tag 引用。
 
 ## 3. 设计问答追踪 Q01–Q63
@@ -174,3 +174,31 @@ P25–46 为工作编号；具体算法不冻结。
 先读取冻结规范、POST-V2-DESIGN 与相应 RM，再映射真实 Host 规则、能力、角色状态及写入边界。按实际启用路径设计 Task/Mission/Intent/Queue、OA、预约、原生准入及恢复；优先复用 L0 机制，不能将所有玩法加入中央 Session。新能力先判断现有语义、原生接口和真实权限。通过小型纵向场景、随机化与实际宿主测试逐步验证；必要时提交规范变更提案。不得把研究方向或伪代码当成已验证 SDK。
 
 English navigation: this index records the Chinese working memoranda, research status, open questions, and traceability. The current authoritative specification is Chinese v2.0; v1.0 is archived. Post-v2.0 research directions and governance are indexed separately. Full English translations are pending; no language parity is claimed.
+
+## 8. DR-001 工程研究（2026-12-23）
+
+独立编号 DR-Q01–45、S01。见 [完整语义追踪与开发入口](DR-001-ENGINEERING-SUPPLEMENT.zh.md) · [English navigation](DR-001-ENGINEERING-SUPPLEMENT.md)。
+- [RM-016](../note/SkyLyn-RM-016-默认自治显式授权与组织可信性.md)
+- [RM-017](../note/SkyLyn-RM-017-实现能力认知成熟度与条件化经验.md)
+- [RM-018](../note/SkyLyn-RM-018-线程池式组织管理与通用协作服务.md)
+- [RM-019](../note/SkyLyn-RM-019-公共模板量化场景与工程防退化.md)
+
+| 研究场景 | 状态 |
+|---|---|
+| RM-016:R16-S01–12 | UNTESTED |
+| RM-017:R17-S01–12 | UNTESTED |
+| RM-018:R18-S01–14 | UNTESTED |
+| RM-019:R19-S01–10 | UNTESTED |
+
+不改变历史 Q/P 编号、冻结不变量或已发表基线；候选契约与实验不视为现行 MUST。详细中文工作稿已整理，完整英文翻译待做。
+
+## 9. AI 开发检索入口
+
+[SkyLyn Development Skill](../../skills/skylyn-development/SKILL.md) 和 [研发速查表](../../skills/skylyn-development/references/QUICK-REFERENCE.md) 为任务导向入口。可用 `knowledge.py catalog` 按 DR-Q、历史 Q 或场景 ID 定位已有表行；保留源路径、章节、行号和编号空间。未自动抽取的散文案例仍以原文为准。该索引不提升任何场景证据状态。
+
+## CAP-001 工程失败经验
+[RM-020](../note/SkyLyn-RM-020-机会生命周期动态前置条件与跨任务连续性.md) · [贡献索引](../../sharing/INDEX.md)。CAP-S01–07：UNTESTED；原始证据状态见贡献记录。
+
+## 10. 工程化参考（2026-12-23）
+
+[工程化参考](工程化参考.md) 融合参考库 15 个工程知识组、244 条经验、RG 候选研究及反例，按 T01–T16 记录研究目的、来源、认识、适用条件、SkyLyn 落点与验证限制；[离线复现与工具验证记录](verification/engineering-reference-repro.txt)。本次重跑上传参考包 824 项教学模型与 36 项 RG 离线测试通过，另新增自主工坊示例（7 项通过）。`skylyn-tools::regression` 原候选的 Rust 测试为历史报告；当前修订源码的 Rust 检查 BLOCKED。这些均为离线/模型证据；真实宿主与 C0–E2 仍 UNTESTED。本文件为 INFORMATIVE，不改变冻结规范。

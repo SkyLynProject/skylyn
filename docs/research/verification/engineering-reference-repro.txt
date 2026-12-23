@@ -1,0 +1,59 @@
+# SkyLyn 工程化参考：离线复现与自主工具验证记录
+
+日期：2026-12-23
+关联文件：[工程化参考.md](../工程化参考.md) · [skylyn-tools README](../../../crates/skylyn-tools/README.md)
+环境：Windows；Python 3.12.13；rustc 1.99.1 (58cf8f9c3 2026-10-13) / cargo 1.99.1 (5f94df478 2026-08-27)
+说明：第 1–3 节是原本地 Agent 的运行报告（旧代码版本），并非本次审查独立证实 Rust 结果；第 4 节记录本次独立复跑；不是真实宿主、游戏对局、上游程序或 C0/C1/C2/E1/E2 验收证据。
+
+## 1. 参考库离线复现（只读运行，未改动参考库文件）
+
+参考库：`skylyn-reference（本地路径不公开）`（HEAD `7864077`，含 `99f039f`，2026-12-23）。
+
+| 命令（在参考库目录内） | 实际结果 |
+|---|---|
+| `python validation/handbook/run_all.py` | 21 套共 609 项教学测试通过；输出 `PASS 609 teaching tests; original counterexamples reproduced. Actual Host UNTESTED.`；H-CE01–05 复现，H-CE03 缩减 7 步→4 步（13 次尝试） |
+| `python -m unittest discover -p "test_*.py"`（experiments/rules） | 65 tests OK（J1 23 + J234 42） |
+| 同上（experiments/long_horizon） | 42 tests OK（K） |
+| 同上（experiments/multi_agent） | 40 tests OK（L） |
+| 同上（experiments/performance） | 21 tests OK（M 模型；未重测本地计时基准） |
+| 同上（experiments/formal） | 23 tests OK（N） |
+| 同上（experiments/third_round） | 24 tests OK（X） |
+| 合计 | 609 + 215 = 824 项通过，0 失败（与参考库历史记录一致） |
+| `python -m unittest discover -s experiments/regression -p "test_rg_compare.py"` | 36 tests OK（RG-0 原创离线比较器；许可待审，未复制代码） |
+| `python experiments/regression/rg_probe.py` | 运行完成；两类各 15 对本地合成查询，输出 SHA-256 与既有记录一致；耗时随本机环境变化 |
+
+说明：long_horizon / multi_agent / performance / third_round 的测试在参考库内通过 `PYTHONPATH` 指向 `experiments/rules` 等目录导入共享模型模块；首次直接 `unittest discover` 因缺少该搜索路径报 `ModuleNotFoundError: j234_model`，补全路径后全部通过。参考库工作区未产生已跟踪文件改动。
+
+## 2. 主仓库 skylyn-tools 验证（crates/skylyn-tools 0.2.0）
+
+新增 `regression` 模块（原创实现，原则来源见工程化参考 T03/T11/T15，未移植参考库比较器）：`ComparisonContext`、`GateSpec`、`evaluate_gate`、`CostObservation`、`decompose_costs`。
+
+| 命令（主仓库根目录） | 结果 |
+|---|---|
+| `cargo fmt --all` 后 `cargo fmt --all -- --check` | 通过 |
+| `cargo check --workspace --offline`（更新本地 Cargo.lock 版本为 0.2.0） | 退出码 0 |
+| `cargo check --workspace --locked --offline` | 退出码 0 |
+| `cargo test --workspace --locked --offline` | 24 passed, 0 failed（既有 7 + regression 17）；doc-tests 0 |
+| `cargo clippy --workspace --all-targets --locked --offline -- -D warnings` | 无警告，退出码 0 |
+
+`regression` 单元测试（17 项）覆盖：上下文规范化/重复键拒绝、非劣效边界包含式通过、双向有害差值、相对界与零基线、缺失证据不通过、空配对集、硬上限在缺基线时独立失败、跨上下文 Incomparable、非法定义/非有限值/错误 case/重复 pair、回归不被缺失项掩盖；成本分解覆盖调用放大、单次变慢、混合变化、结构性新增/消失/双空、`625` 组小域恒等式穷举及溢出报告。
+
+## 3. 限制
+
+- 参考库均为原创教学模型或离线工具；其中 5 个 H 反例与 8 个 X 反例的复现表示旧行为存在，不代表已修复。
+- RG 合成探针是本机 Python 合成查询，不是 Vera20k/SC2/Minecraft 性能；真实阈值须本地 A/A 校准。
+- 主仓库工具测试不构成宿主集成、并发、持久化、WASM 或新增研究场景通过；相关项保持 UNTESTED。
+- 未运行参考库上游程序、真实游戏、真实 Rust 实现项目或历史 AP 版本。
+
+## 4. 本次交付复核（Linux / Python 3.12.16）
+
+输入：用户上传 skylyn.zip 与 skylyn-reference-key-files.zip（关键文件包无 Git 历史，未核对参考库远端与上游源码）。未修改 Reference 原件。
+- `python validation/handbook/run_all.py`：PASS 609；校验固定测试文件 SHA-256；H-CE01–05 原反例重新出现。
+- 设置 PYTHONPATH 为 experiments 各专题子目录后，逐目录 `python -m unittest discover -s experiments/<专题> -p "test_*.py"`：rules 65、long_horizon 42、multi_agent 40、performance 21、formal 23、third_round 24；全部 PASS。合计 609+215=824，均为既有教学模型重跑，不是独立重建。
+- regression 同命令：36 PASS。未重跑计时探针或性能基准。
+- `python -m unittest discover -s docs/research/verification -p engineering_reference_examples.py -v`：7 PASS，0 FAIL。新编虚构工坊示例，非游戏实现。
+- 七份冻结 v2.0 文件比较上一轮用户提供工作树：全部逐字节一致。Reference 上游第三方原源码未提供，不作完整版权、许可证或源码相似性保证。
+- Rust 修订：补预期配对 ID、按方向解释硬界限、数值溢出及已证实退化优先级；增补 4 项新单测，既有穷举改为独立选取的 576 组正反向实例。预期 21 项 regression + 7 项旧模块测试。当前 `cargo`、`rustc`、`rustfmt` 不可用，编译/格式/单测/Clippy 全部 BLOCKED；旧 24 PASS 不覆盖修改后的源码。禁止未验证直接用于验收或发布。
+- Skill：重新刷新来源清单与速查表、结构自检 PASS（41 路由、23 案例），11 项 Python 单测 PASS；结构检查不证明语义或真实宿主。
+- 对当前文件中的 244 个原始经验 ID 进行覆盖核对，补入 T205/T209/S506/T703/T707/T709；该核对是条目覆盖，不等于 244 条上游事实逐项验证。
+- 三个真实实现仓库未提供，真实 Host/C0–E2/跨宿主采用 UNTESTED。

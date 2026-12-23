@@ -1,0 +1,20 @@
+{
+  "id": "TOPIC-NN",
+  "title": "问题标题",
+  "keywords": [
+    "中文关键词",
+    "english keyword"
+  ],
+  "owner": "责任层",
+  "answer": "简明答案与边界",
+  "authority": "research",
+  "invariants": [],
+  "sources": [
+    {
+      "path": "实际仓库相对路径",
+      "locator": "真实条款",
+      "authority": "research"
+    }
+  ],
+  "cases": []
+}

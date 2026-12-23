@@ -5,3 +5,4 @@
 pub mod advice;
 pub mod knowledge;
 pub mod quantity;
+pub mod regression;

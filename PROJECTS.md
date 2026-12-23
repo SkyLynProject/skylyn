@@ -14,7 +14,7 @@
 | **skylyn-sc2** | 实现项目：StarCraft II | [GitHub](https://github.com/SkyLynProject/skylyn-sc2) | `../skylyn-sc2` |
 | **vera20k-autoplay** | VERA20K AutoPlay 原始项目，早期架构与对局数据来源 | [GitHub](https://github.com/HaoJun0823/vera20k-autoplay) | `../vera20k-autoplay` |
 | **skylyn-minecraft** | 实现项目：Minecraft（Java 17 / NeoForge 1.21.1） | [GitHub](https://github.com/SkyLynProject/skylyn-minecraft) | `../skylyn-minecraft` |
-| **skylyn-reference** | 参考研究库：外部工程资料、经验与跨项目共享成果目录（本地，未上传远端） | 无公开远端（本地仓库） | `../skylyn-reference` |
+| **skylyn-reference** | 历史参考研究档案（本地，未上传远端；不再为新贡献维护独立目录） | 无公开远端（本地仓库） | `../skylyn-reference` |
 
 > `../vera20k-replay-config` 是配套回放配置目录，不是 Git 仓库，故不列入上表。
 
@@ -30,11 +30,11 @@
 
 ### 新增研究与复用关系
 
-`skylyn-reference`：设计者创建的参考研究仓库，用于分析其他项目并抽象工程资料。Reference 提供研究证据，主仓库维护规范及实验性工具，领域项目负责实际实现与验证。公共工具不要求领域项目全部迁移 Rust。
+`skylyn-reference`：设计者创建的参考研究仓库，用于分析其他项目并抽象工程资料。历史 Reference 提供来源证据，主仓库统一维护共享索引、规范及实验性工具，领域项目负责实际实现与验证。公共工具不要求领域项目全部迁移 Rust。
 
 ### 跨项目成果共享机制
 
-已批准的 [SHARING.zh.md](SHARING.zh.md) / [SHARING.md](SHARING.md)（v1.0，2026-12-23）规定贡献登记、验证分级、选择性采用与反馈流程；唯一成果目录为 `../skylyn-reference/sharing/`，包含贡献记录、验证事件、采用与缺陷通知入口。首个登记成果为 `skylyn-reference:regression-governance@1`（RG 退化检测与治理）：离线验证 PASS，三个实现项目的真实宿主验证均为 UNTESTED。共享约定不新增游戏内权限、不强制抽离公共 SDK、不要求三个项目立即采用同一代码。
+[SHARING.zh.md](SHARING.zh.md) / [SHARING.md](SHARING.md) v1.1：唯一活跃成果目录为 [主仓库 sharing/](sharing/README.md)。旧 RG 记录保留历史身份，CAP-001 为新增 PROPOSED 安全摘要。验证/采用/反馈统一在此登记，不改变运行时权限或强制统一代码。
 
 ## 已移除的子模块
 

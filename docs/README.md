@@ -17,7 +17,8 @@
 ## 研究、版本与治理
 
 - [POST-V2-DESIGN](research/POST-V2-DESIGN.md)：默认完整 L0 依据、行动经济性、场景与外部资源、过去时、退化控制与库计划。
-- [Rust 公共工具](../crates/skylyn-tools/README.md)：初始独立 crate，编译及测试待验证。
+- [Rust 公共工具](../crates/skylyn-tools/README.md)：独立试验 crate；0.2.0 原候选报告 24 项单测通过；修订后的 Rust 检查 BLOCKED，真实宿主未验证。
+- [工程化参考](research/工程化参考.md)：对参考库工程研究的审查、主题融合、本地复现与自主实现记录（非规范）。
 - [V2-MIGRATION](research/V2-MIGRATION.md)：v1.0 → v2.0 语义及不变量映射。
 - [研究索引](research/RESEARCH-INDEX.md)：RM-001–015、Q01–Q72、原则及场景。
 - [TR-001](research/TR-001-形式化验证与实证研究体系.md)：有限状态模型、随机化及真实宿主研究。
@@ -33,3 +34,21 @@
 [NOTICE](../NOTICE) · [GOVERNANCE](../GOVERNANCE.md) · [CONTRIBUTING](../CONTRIBUTING.md) · [DCO](../DCO.md) · [RESEARCH-INTEGRITY](../RESEARCH-INTEGRITY.md) · [REPRESENTATION-POLICY](../REPRESENTATION-POLICY.md) · [COMPETITION-POLICY](../COMPETITION-POLICY.md) · [PATENT-POLICY](../PATENT-POLICY.md) · [THIRD-PARTY-NOTICES](../THIRD-PARTY-NOTICES.md) · [CITATION.cff](../CITATION.cff) · [CONTRIBUTORS](../CONTRIBUTORS.md)。
 
 软件与文稿分开许可；不追溯撤销历史许可，不在开源许可证增加用途限制。正常引用和独立研究不需要代表授权。
+
+## DR-001 后续工程资料（2026-12-23）
+
+[统一开发入口](research/DR-001-ENGINEERING-SUPPLEMENT.zh.md) · [English navigation](research/DR-001-ENGINEERING-SUPPLEMENT.md)。以下研究备忘录不替代冻结规范：
+- [RM-016](note/SkyLyn-RM-016-默认自治显式授权与组织可信性.md)
+- [RM-017](note/SkyLyn-RM-017-实现能力认知成熟度与条件化经验.md)
+- [RM-018](note/SkyLyn-RM-018-线程池式组织管理与通用协作服务.md)
+- [RM-019](note/SkyLyn-RM-019-公共模板量化场景与工程防退化.md)
+
+## AI 开发知识入口（非规范）
+
+[Skill](../skills/skylyn-development/SKILL.md) · [速查](../skills/skylyn-development/references/QUICK-REFERENCE.md) · [维护](../skills/skylyn-development/references/maintenance.md)。原规范、RM 与证据依然是权威；索引仅为派生导航。
+
+## 主仓库统一共享目录
+[共享成果与维护](../sharing/README.md) · [RM-020](note/SkyLyn-RM-020-机会生命周期动态前置条件与跨任务连续性.md)。旧 Reference 仅作历史来源，不再新增双重登记。
+
+## 工程化参考（非规范）
+[工程化参考](research/工程化参考.md) · [离线复现记录](research/verification/engineering-reference-repro.txt)。主题化整理参考库研究成果、审查取舍与自主实现；Skill 0.3.1 路由 ENG-05–ENG-14 可检索。真实宿主与跨项目采用 UNTESTED。

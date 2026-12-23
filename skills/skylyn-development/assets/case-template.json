@@ -1,0 +1,12 @@
+{
+  "id": "C-NNN",
+  "title": "场景名",
+  "primary_route": "TOPIC-NN",
+  "setup": "最小前提",
+  "oracle": "可观察判定",
+  "variants": "失败与边界",
+  "invariants": [],
+  "memo": "RM-NNN",
+  "status": "UNTESTED",
+  "evidence_scope": "scenario-design"
+}

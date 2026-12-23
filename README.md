@@ -44,7 +44,7 @@ Q01–Q63 为冻结设计基线；Q64–Q72 及后续资源、许可与治理讨
 
 **2026-12-22 研究更新**：[后续设计补充](docs/research/POST-V2-DESIGN.md) · [行动经济性与外部资源（RM-013）](docs/note/SkyLyn-RM-013-行动经济性场景资源与机会保留.md) · [Rust 公共工具](crates/skylyn-tools/README.md)。冻结规范未改，新增工程研究待实证。
 
-**2026-12-23 共享机制**：[SHARING.zh.md](SHARING.zh.md) / [SHARING.md](SHARING.md)（v1.0 已批准跨项目成果共享约定）；统一成果目录位于本地 `../skylyn-reference/sharing/`，首个登记成果为 RG 退化检测与治理（离线 PASS，真实宿主 UNTESTED）。共享约定不修改 v2.0 冻结规范。
+**2026-12-23 共享机制 v1.1**：[SHARING 中文](SHARING.zh.md) / [English](SHARING.md) · [主仓库共享目录](sharing/README.md)。新增/更新贡献统一在主仓库登记，原 Reference 保留历史来源。CAP-001 已收录安全摘要，RG 保留历史指针；不改变 v2.0。
 
 ## 研究主仓库
 
@@ -115,4 +115,21 @@ Yang, Haojun; Chen, Botao (2026). *SkyLyn: A Rule-Grounded Architecture for Dele
 - [PATENT-POLICY](PATENT-POLICY.md)、[THIRD-PARTY-NOTICES](THIRD-PARTY-NOTICES.md)：保护公共成果，尊重独立发明，核对第三方许可。
 - [CITATION.cff](CITATION.cff)、[学术引用](docs/research/CITATION.md)、[CONTRIBUTORS](CONTRIBUTORS.md)：科研信用与实际署名。
 
-技术报告 DOI 与报告作者署名已按 Zenodo 记录核实（见上节）；其余权属、历史重新授权与完整贡献清单仍待维护者确认；不虚构姓名、注册、出版或学术元数据。当前新 Rust 工具未编译，新增研究场景未执行。
+技术报告 DOI 与报告作者署名已按 Zenodo 记录核实（见上节）；其余权属、历史重新授权与完整贡献清单仍待维护者确认；不虚构姓名、注册、出版或学术元数据。当前新 Rust 工具已在本机通过离线单元测试（非宿主验证），新增研究场景未执行。
+
+## 2026-12-23 · DR-001 后续工程研究
+
+[中文开发入口](docs/research/DR-001-ENGINEERING-SUPPLEMENT.zh.md) · [English navigation](docs/research/DR-001-ENGINEERING-SUPPLEMENT.md)。新增 RM-016–019，覆盖 DR-Q01–45 及 S01：显式约束/默认自治、L0 能力成熟度及条件经验、线程池式资源与协作服务、公共模板及基准防退化。其他实现项目可按需采用，48项候选场景均 UNTESTED；冻结 v2.0 和历史研究基线不变。
+
+## AI 开发速查 / Agent development skill
+
+[SkyLyn Development Skill](skills/skylyn-development/SKILL.md) · [速查表](skills/skylyn-development/references/QUICK-REFERENCE.md) · [维护手册](skills/skylyn-development/references/maintenance.md) · [公共 Rust 工具维护](skills/skylyn-development/references/tools.md)。
+
+研发入口 0.3.1，覆盖现有 RM-001–020 的主题索引、工程化参考主题及原始问答/场景表行导航。AI 按任务查表、精读源文、验证真实路径，再贡献新发现。无需每次加载全部研究文稿。独立项目由本地 AGENTS.md 接入；可使用固定版本便携 Skill。未修改冻结 v2.0 或任何领域实现。
+
+## CAP-001 · AP120 失败经验
+[RM-020](docs/note/SkyLyn-RM-020-机会生命周期动态前置条件与跨任务连续性.md) · [共享成果索引](sharing/INDEX.md)。新增机会生命周期、动态依赖重验证、共同目的进展与测量有效性；CAP-S01–07 均 UNTESTED。Skill v0.2.0 已增加相应查询入口。
+
+## 2026-12-23 · 工程化参考（Reference 研究成果融合）
+
+[工程化参考](docs/research/工程化参考.md) 按 16 个主题（T01–T16）记录对参考库工程研究的目的、来源、认识、适用条件、自主实现与验证限制，并说明审查取舍和权利边界；[离线复现记录](docs/research/verification/engineering-reference-repro.txt) 保留本轮实际运行结果。Skill 0.3.1 延续 ENG-05–ENG-14 与 C13–C16；本次增加独立编写的工坊教学实例（7 项单测 PASS），并修正 `skylyn-tools` 0.2.0 未发布候选的回归判定（原候选报告 24 项单测 PASS；修订源码的 Rust 检查 BLOCKED）。上传 Reference 包的 824 项教学模型与 36 项 RG 离线测试重新运行通过，但全部真实宿主、阈值校准与规范验收仍 UNTESTED；冻结 v2.0 未修改。
