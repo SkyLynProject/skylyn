@@ -1,12 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-labelledby="title desc">
   <title id="title">SkyLyn · 天翎</title>
   <desc id="desc">Five independent feathers form a unified ascending wing.</desc>
-  <!-- Five autonomous forms, one shared direction. Transparent vector mark. -->
-  <g fill="#173E63">
-    <path d="M24 66 C57 87 91 88 130 74 L226 24 C213 59 185 85 151 97 C103 115 59 103 24 66Z"/>
-    <path d="M29 106 C67 124 106 124 145 109 L204 82 C187 115 157 135 122 142 C85 149 51 136 29 106Z"/>
-    <path d="M44 144 C75 159 109 159 141 145 L176 129 C161 157 137 175 108 179 C81 182 59 169 44 144Z"/>
+  <!-- Five autonomous forms, one shared direction. Transparent vector mark.
+       From bottom to top: L0 green -> L1 teal-green -> L2 cyan -> L3 blue-cyan -> L4 deep blue. -->
+  <g>
+    <path fill="#173C63" d="M24 66 C57 87 91 88 130 74 L226 24 C213 59 185 85 151 97 C103 115 59 103 24 66Z"/>
+    <path fill="#1B82B1" d="M29 106 C67 124 106 124 145 109 L204 82 C187 115 157 135 122 142 C85 149 51 136 29 106Z"/>
+    <path fill="#1EC8C8" d="M44 144 C75 159 109 159 141 145 L176 129 C161 157 137 175 108 179 C81 182 59 169 44 144Z"/>
   </g>
-  <path fill="#218DA9" d="M65 181 C89 192 115 189 139 177 C130 199 111 214 92 215 C80 207 71 195 65 181Z"/>
-  <path fill="#42C5D4" d="M102 225 C116 220 130 208 139 194 C142 213 131 231 116 241Z"/>
+  <path fill="#21CAA2" d="M65 181 C89 192 115 189 139 177 C130 199 111 214 92 215 C80 207 71 195 65 181Z"/>
+  <path fill="#31C46E" d="M102 225 C116 220 130 208 139 194 C142 213 131 231 116 241Z"/>
 </svg>
