@@ -64,3 +64,14 @@ v1.0 规范适用于 SkyLyn 架构及 `skylyn-vera20k` 重构，亦可供独立�
 | `L0-SDK.md` | 9353 | `66ae4faea6c6dd8cc9556b8494561cb9311057f1081a5c57b05c8cf84cde5bd0` |
 | `REFERENCE.md` | 10438 | `6e8edd923be06a81110a2c67e102a850ce5cb860c14bd491fa3dcd541865156c` |
 | `CONFORMANCE.md` | 28223 | `1ea5fd6b45ee4fe001bdda9d8d450db640128c9de3b5af73c835a7aec4706918` |
+
+
+## 2026-12-22 后续研究、公共工具及开放治理整合
+
+- 基线：本轮实际上传 `skylyn.zip`（SHA-256 `001ce5de362db65fc649d12c4c2c96e584148e8132a3859ffd812b31631a5bc8`），而非较早生成的 v2.0 压缩包。
+- Reference 输入：`skylyn-reference-digest.zip`（SHA-256 `27e879549fb6031050c7db7d2971557e2a8f0f6c0a1628f222df8efa54c18591`）；实际查阅 INTEGRATION、SKP-05/06/09/12 参考材料。未复制上游实现，未运行 Reference 测试。
+- 新增 RM-012–015、POST-V2-DESIGN，记录 Q64–Q72、学术信用/代表权与 VERA20K 3/10 容量驻扎建筑情景。冻结七份 v2.0 文件及历史 v1.0 字节保持不变，上列 v2.0 哈希仍适用。
+- 主仓库新增 `skylyn-tools` 试验性 Rust crate，三模块、七项单元测试，无外部 Cargo 依赖。编译工具链缺失，全部 Rust 测试 UNTESTED；没有宣称其为成熟 SDK 或符合性实现。
+- 软件新代码采用标准 Apache-2.0（本机标准许可证副本）；新原创研究资料按 CC BY 4.0 范围声明。历史材料及旧脚本保留原许可，旧许可说明原字节归档至 `docs/archive/LICENSE-CC-BY-SA-4.0-original.txt`，不擅自重新授权。
+- 治理：DCO、创始人主导、真实贡献与学术引用、代表权、赛事及专利政策。正式姓名、完整贡献者清单、DOI 和历史权利清查待维护者确认。不附加非 OSI 用途限制。
+- 本次为供维护 Agent 合并的工作树包，不含 `.git`，不覆盖目标仓库历史或提交；未执行 commit/push，未修改任何领域仓库。新增真实宿主和回归场景未运行。

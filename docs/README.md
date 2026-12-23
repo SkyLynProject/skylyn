@@ -1,6 +1,6 @@
 # SkyLyn 文档索引 / Documentation
 
-当前统一开发基线：**v2.0 · 2026-12-20**。Q01–Q63 已整理，旧 v1.0 保留原文。规范不是实际实现认证。
+当前统一开发基线：**v2.0 · 2026-12-20**。Q01–Q63 已整理，旧 v1.0 保留原文。Q64–Q72 与后续案例见研究补充，不修改冻结 v2.0。规范不是实际实现认证。
 
 ## 现行规范 / Current specification
 
@@ -16,12 +16,20 @@
 
 ## 研究、版本与治理
 
+- [POST-V2-DESIGN](research/POST-V2-DESIGN.md)：默认完整 L0 依据、行动经济性、场景与外部资源、过去时、退化控制与库计划。
+- [Rust 公共工具](../crates/skylyn-tools/README.md)：初始独立 crate，编译及测试待验证。
 - [V2-MIGRATION](research/V2-MIGRATION.md)：v1.0 → v2.0 语义及不变量映射。
-- [研究索引](research/RESEARCH-INDEX.md)：RM-001–011、Q01–Q63、原则及场景。
+- [研究索引](research/RESEARCH-INDEX.md)：RM-001–015、Q01–Q72、原则及场景。
 - [TR-001](research/TR-001-形式化验证与实证研究体系.md)：有限状态模型、随机化及真实宿主研究。
 - [相关文献](research/RELATED-WORK.md)、[研究纲领](research/MANIFESTO.md)、[RESEARCH](research/RESEARCH.md)、[引用](research/CITATION.md)。
 - [v1.0 原始归档](archive/v1.0/README.md)：冻结四件套，逐字节保存。
 - [历史后续设计提案](proposals/post-v1.0-design-clarifications.md)：已被 v2.0 取代；保留来源。
-- [README](../README.md)、[AGENTS](../AGENTS.md)、[PROJECTS](../PROJECTS.md)、[PROVENANCE](../PROVENANCE.md)、[LICENSE](../LICENSE)、[商标及标识](policy/TRADEMARKS.md)。
+- [README](../README.md)、[AGENTS](../AGENTS.md)、[PROJECTS](../PROJECTS.md)、[PROVENANCE](../PROVENANCE.md)、[软件许可](../LICENSE)、[文稿许可范围](../LICENSE-DOCS)、[商标及标识](policy/TRADEMARKS.md)。
 
 开发者先阅读七份根目录规范、迁移说明，再查相关 RM。按实际运行路径映射、修复与验证；不要求逐份重读历史问答或提前实现全部扩展。当前中文为权威文本，英文全文待译。
+
+## 开放许可与研究治理
+
+[NOTICE](../NOTICE) · [GOVERNANCE](../GOVERNANCE.md) · [CONTRIBUTING](../CONTRIBUTING.md) · [DCO](../DCO.md) · [RESEARCH-INTEGRITY](../RESEARCH-INTEGRITY.md) · [REPRESENTATION-POLICY](../REPRESENTATION-POLICY.md) · [COMPETITION-POLICY](../COMPETITION-POLICY.md) · [PATENT-POLICY](../PATENT-POLICY.md) · [THIRD-PARTY-NOTICES](../THIRD-PARTY-NOTICES.md) · [CITATION.cff](../CITATION.cff) · [CONTRIBUTORS](../CONTRIBUTORS.md)。
+
+软件与文稿分开许可；不追溯撤销历史许可，不在开源许可证增加用途限制。正常引用和独立研究不需要代表授权。

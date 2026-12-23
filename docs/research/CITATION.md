@@ -1,7 +1,7 @@
 # 学术引用 / Citation
 
 SkyLyn 研究纲领：v0.1（2026-12-16，工作稿）；当前统一架构规范：v2.0（2026-12-20）。
-尚无本研究主仓库正式论文 DOI 或经确认的正式作者列表。
+本次上传仓库未提供可核实的正式论文 DOI 或正式作者名单；不推断是否在其他平台另行注册。
 引用时优先使用所引用版本的实际作者/署名、准确标题、稳定地址与 Git commit 或 release。
 本仓库不根据 GitHub 账号猜测作者真实姓名，也不把维护团队名称当作法律权利主体证明。
 
@@ -26,7 +26,7 @@ SkyLyn 项目（临时项目署名）．天翎：面向无障碍与人机协作�
 ## 复用与成果引用
 
 - 复用原创文本或图示：依据 [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
-  保留应有的署名、来源、许可及改动说明。
+  保留应有的署名、来源、许可及改动说明；本次新原创文稿采用 CC BY 4.0，具体范围见 [LICENSE-DOCS](../../LICENSE-DOCS)，历史材料不自动重新许可。
 - 讨论架构思想：按学术惯例引用实际来源，并区分思想继承与独立贡献。
 - 引用具体游戏实现或实验：同时引用相应领域仓库的版本、实验协议和结果，
   而不是仅引用本研究纲领。
@@ -41,3 +41,11 @@ SkyLyn 项目（临时项目署名）．天翎：面向无障碍与人机协作�
 ## 引用 v2.0 设计规范
 
 SkyLyn Project（临时项目署名）. (2026). *SkyLyn Architecture Specification, v2.0*. Design specification, 2026-12-20. [填写实际仓库与版本/提交]。历史 v1.0 见 [归档](../archive/v1.0/README.md)。引用具体实现时另附其实际版本、实验与证据；本交付尚未创建发布标签或 DOI。
+
+## 2026-12-22：引用、开放许可与研究诚信
+
+官方仓库：https://github.com/HaoJun0823/skylyn 。新增根目录 [CITATION.cff](../../CITATION.cff) 提供暂时项目级引文入口。仓库命名空间并非已经核实的作者姓名；维护者需以创始人本人确认的公开学术署名和相应版本实际贡献者完善作者列表。引用具体版本可使用仓库、标题、准确 commit/release 和实际日期，不需等待 DOI。
+
+引用原始研究不等于合著：独立研究者应注明 SkyLyn 及原始作者的实际来源，不强制邀请创始人或贡献者成为论文作者。既有结论、数据、表达及实现不得改名后冒充原创；新贡献独立归属。正常引用无需官方授权；代表项目或贡献者投稿、列名、声明须取得相应授权。见 [RESEARCH-INTEGRITY](../../RESEARCH-INTEGRITY.md) 与 [REPRESENTATION-POLICY](../../REPRESENTATION-POLICY.md)。
+
+建议维护者确认作者信息、权属和许可证后，通过真实版本 Release 归档到 Zenodo 等科研平台，取得实际版本 DOI 和可能的项目级 DOI；不要提前填写虚构标识。引用 DOI 能提高可追溯性，但不证明论文已发表、原创性已审查或专利无效。操作入口：https://zenodo.org/ ；GitHub 引用说明：https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-citation-files 。

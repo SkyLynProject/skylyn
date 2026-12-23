@@ -1,0 +1,36 @@
+# skylyn-tools 实际构建与测试记录 / Rust tools validation
+
+日期：2026-12-22
+执行位置：E:\Projects\skylyn（仓库根）
+工具链：rustc 1.99.1 (58cf8f9c3 2026-10-13) / cargo 1.99.1 (5f94df478 2026-08-27)
+说明：本记录是在实际 Rust 工具链下首次对 crates/skylyn-tools 的真实构建与测试，不是上游或真实游戏运行证据，也不是 C0/C1/C2/E1/E2 符合性证明。
+
+## 命令与实际输出
+
+| 命令 | 结果 |
+|---|---|
+| `cargo generate-lockfile --offline` | 退出码 0；生成 Cargo.lock（仅 skylyn-tools，无外部依赖） |
+| `cargo fmt --all -- --check` | 初次退出码 1（advice.rs/quantity.rs 需重排）；应用 `cargo fmt --all` 后退出码 0 |
+| `cargo check --workspace --locked --offline` | 退出码 0；Finished dev profile |
+| `cargo test --workspace --locked --offline` | 退出码 0；7 passed, 0 failed |
+| `cargo clippy --workspace --all-targets --locked --offline` | 退出码 0；无警告 |
+
+## 单元测试明细（7/7 通过）
+
+- advice::tests::explicit_projection_retains_completion_and_full_candidate_set ... ok
+- advice::tests::standard_returns_all_parts_and_candidates ... ok
+- knowledge::tests::known_false_remains_a_known_value ... ok
+- knowledge::tests::mapping_unknown_preserves_reason ... ok
+- quantity::tests::arithmetic_reports_limits ... ok
+- quantity::tests::rejects_distinct_measurement_bases ... ok
+- quantity::tests::same_unit_addition_and_subtraction ... ok
+
+## 格式修正说明
+
+首次 fmt check 发现 advice.rs 与 quantity.rs 存在行宽导致的格式差异；已运行 `cargo fmt --all` 修正为 rustfmt 标准格式。修正仅涉及换行与空白，未改变任何逻辑或测试语义。修正后测试仍 7/7 通过。
+
+## 边界
+
+- 本记录仅证明该 crate 在本地稳定工具链下编译、格式、lint 与 7 项单元测试通过。
+- 不代表 host 集成、真实游戏性能、并发、持久化或新增 26 项研究场景（R12/R13/R14/R15）已通过；这些仍为 UNTESTED。
+- Cargo.lock 由实际生成，是否提交由维护者决定。

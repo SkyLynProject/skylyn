@@ -313,4 +313,4 @@ SkyLyn 是一个待验证的研究主张。其价值不在五层这一数字本�
 来源：SkyLyn / AutoPlay 的原开发者设计讨论与已上传父仓库 VISION、
 DECISIONS、NAMING、PROJECTS 的现有研究边界。本文将其合并成跨游戏纲领；
 具体实现和历史证据仍归各项目，不在此复制。
-许可与引用见 [LICENSE](LICENSE) 和 [CITATION.md](CITATION.md)。
+许可与引用见 [LICENSE-DOCS](../../LICENSE-DOCS) 和 [CITATION.md](CITATION.md)。

@@ -1,6 +1,6 @@
 # SkyLyn Research Index / 研究索引
 
-更新：2026-12-20。Q01–Q63 设计问答已收口；v2.0 为当前统一开发基线。研究导航（informative），不替代规范。
+更新：2026-12-22。Q01–Q63 为 v2.0 已确认设计；Q64–Q72 与后续资源思想作为研究补充。v2.0 仍为冻结开发基线。研究导航（informative），不替代规范。
 
 ## 1. 权威顺序 / Authority order
 
@@ -25,6 +25,11 @@
 
 - [RM-010：宿主交互抽象、接口契约与智能迁移](../note/SkyLyn-RM-010-宿主交互抽象接口契约与智能迁移.md) — 宿主适配、语义能力差额、接口契约测试与迁移验证。
 - [RM-011：公平性、能力优势与最终设计澄清](../note/SkyLyn-RM-011-公平性能力优势与最终设计澄清.md) — Q46–Q63、完整候选、时效、FATAL、公平性及实证抽离。
+- [RM-012：012-决策依据完整性与专业认知](../note/SkyLyn-RM-012-决策依据完整性与专业认知.md)
+- [RM-013：013-行动经济性场景资源与机会保留](../note/SkyLyn-RM-013-行动经济性场景资源与机会保留.md)
+- [RM-014：014-生产目的溯源与局内决策复盘](../note/SkyLyn-RM-014-生产目的溯源与局内决策复盘.md)
+- [RM-015：015-退化抑制与Rust公共工具库](../note/SkyLyn-RM-015-退化抑制与Rust公共工具库.md)
+- [POST-V2-DESIGN](POST-V2-DESIGN.md) — 最新确认方向、开放治理与工程验收入口。
 - [TR-001：形式化验证与实证研究体系](TR-001-形式化验证与实证研究体系.md) — 有限模型、随机化测试、评价及实验模板。
 - [RELATED-WORK：相关文献](RELATED-WORK.md) — 理论背景、比较方向与证据边界。
 - [RESEARCH](RESEARCH.md) — 研究纲领的假设与论文方向。
@@ -116,7 +121,11 @@
 | Q62 | FATAL 局部隔离，无关合法工作继续 | DIAG-01 |
 | Q63 | 标准/非对称配置，允许识别宿主额外能力，不自行实现作弊 | FAIR-01/02 |
 
-原则问答已完成。后续风险函数、可靠性、数据结构、具体 ABI、线程、阈值、预算、存档、协调算法及扩展覆盖为工程验证事项；出现真正新权责冲突时提交版本化变更，不擅自改规范。
+v2.0 的原有原则问答已完成。后续风险函数、可靠性、数据结构、具体 ABI、线程、阈值、预算、存档、协调算法及扩展覆盖为工程验证事项；出现真正新权责冲突时提交版本化变更，不擅自改规范。
+
+### 4.1 Q64–Q72 与新增研究
+
+[后续设计补充](POST-V2-DESIGN.md) 记录全部最新答复；RM-012–015 为详细研究方向，未改变 v2.0 不变量。特别记录 VERA20K 3/10 容量驻扎建筑在少量/大量单位情景中的机会价值与暴露成本。开源治理与代表权采用独立政策，不构成软件用途限制。
 
 ## 5. 原则编号 / Principle namespace
 
@@ -148,6 +157,10 @@ P25–46 为工作编号；具体算法不冻结。
 | RM-009:R9-S01–08 | 时态与预算 | UNTESTED |
 | RM-010:R10-S01–12 | 宿主接口、适配、迁移验证 | UNTESTED |
 | RM-011:R11-S01–07 | 最终设计澄清、公平与时效 | UNTESTED |
+| RM-012:R12-S01–06 | 决策依据、完整性与经验 | UNTESTED |
+| RM-013:R13-S01–08 | 行动经济性、时间、场景与外部资源机会 | UNTESTED |
+| RM-014:R14-S01–05 | 生产目的溯源与局内决策复盘 | UNTESTED |
+| RM-015:R15-S01–07 | 退化、公共工具与复用 | UNTESTED |
 | TR-001:M-AUTH-demo | 有界抽象模型的旧授权问题 | 已执行；见日志，仅模型证据 |
 | TR-001:其余模型、CX0–7 | 形式化及随机化计划 | UNTESTED |
 
@@ -155,6 +168,6 @@ P25–46 为工作编号；具体算法不冻结。
 
 ## 7. 给开发 Agent 的阅读与执行顺序
 
-先读取冻结规范与相应 RM，再映射真实 Host 规则、能力、角色状态及写入边界。按实际启用路径设计 Task/Mission/Intent/Queue、OA、预约、原生准入及恢复；优先复用 L0 机制，不能将所有玩法加入中央 Session。新能力先判断现有语义、原生接口和真实权限。通过小型纵向场景、随机化与实际宿主测试逐步验证；必要时提交规范变更提案。不得把研究方向或伪代码当成已验证 SDK。
+先读取冻结规范、POST-V2-DESIGN 与相应 RM，再映射真实 Host 规则、能力、角色状态及写入边界。按实际启用路径设计 Task/Mission/Intent/Queue、OA、预约、原生准入及恢复；优先复用 L0 机制，不能将所有玩法加入中央 Session。新能力先判断现有语义、原生接口和真实权限。通过小型纵向场景、随机化与实际宿主测试逐步验证；必要时提交规范变更提案。不得把研究方向或伪代码当成已验证 SDK。
 
-English navigation: this index records the Chinese working memoranda, research status, open questions, and traceability. The current authoritative specification is Chinese v2.0; v1.0 is archived. Full English translations are pending; no language parity is claimed.
+English navigation: this index records the Chinese working memoranda, research status, open questions, and traceability. The current authoritative specification is Chinese v2.0; v1.0 is archived. Post-v2.0 research directions and governance are indexed separately. Full English translations are pending; no language parity is claimed.

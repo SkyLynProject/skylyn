@@ -1,0 +1,45 @@
+SkyLyn — Research materials licensing scope / 研究资料许可范围
+SPDX-License-Identifier (new eligible research materials): CC-BY-4.0
+
+The original research text, diagrams, and scholarly materials first added
+in the 2026-12-22 research update, and future original research materials
+explicitly marked CC-BY-4.0, are offered under Creative Commons Attribution
+4.0 International, to the extent that the actual rights holders may grant
+that license.
+
+Official legal code:
+https://creativecommons.org/licenses/by/4.0/legalcode
+License summary:
+https://creativecommons.org/licenses/by/4.0/
+
+Legacy materials: previously released CC BY-SA 4.0 material, the archived
+v1.0 and current frozen v2.0 specifications, and pre-existing research
+documents (including edits to them in this update) retain their applicable
+CC BY-SA 4.0 license unless a rights holder has explicitly authorized an
+additional license for the particular work. This update does not revoke
+earlier permissions, convert third-party or co-authored materials without
+authorization, or assert that every historical work has been relicensed.
+Historical notice:
+docs/archive/LICENSE-CC-BY-SA-4.0-original.txt
+Official legacy legal code:
+https://creativecommons.org/licenses/by-sa/4.0/legalcode
+
+Software code explicitly marked Apache-2.0, including the new Rust tools,
+uses the unmodified Apache License 2.0 in LICENSE. Legacy research scripts
+retain their prior applicable terms pending rights/scope review. Separate
+domain repositories and third-party works retain their own licenses.
+The official logo assets/skylyn-logo.svg is excluded from these grants;
+see docs/policy/TRADEMARKS.md. Copyright, patent, trademark and attribution
+are distinct. No additional software use restrictions are created by
+the research-integrity, patent, competition or representation policies.
+
+中文说明（不替代标准法律文本）：
+本轮新原创研究文档及未来明确标记的文稿采用 CC BY 4.0，允许商业传播、
+改编及分享，按许可保留署名、来源、许可、修改说明。历史 v1.0/v2.0 规范、
+既有研究文稿及本次对它们的编辑继续适用原有 CC BY-SA 4.0；只有具体权利人
+有权且明确同意时才能另行授权为 CC BY 4.0。此前授权不撤销。
+新软件代码采用 Apache-2.0；其他仓库、旧研究脚本、第三方内容和官方标志
+分别核对，不因根 LICENSE 变化自动换证。
+新增治理与许可范围说明为本轮原创文本（CC BY 4.0，以实际权利为限），
+标准许可证文本本身不被改写或另行加许可。此文件只是范围说明，
+不增加 CC 或 Apache 的限制。发布前维护者应核对实际作者、权属与授权。

@@ -1,0 +1,56 @@
+SkyLyn Research Materials — License Notice
+SPDX-License-Identifier: CC-BY-SA-4.0
+
+Copyright (c) 2026 the respective authors and copyright holders of the
+original SkyLyn research materials.
+
+Except where otherwise noted, original copyrightable research text,
+architecture diagrams and original scholarly materials in this parent
+repository are made available under the Creative Commons
+Attribution-ShareAlike 4.0 International Public License (CC BY-SA 4.0),
+to the extent that their rights holders are entitled to grant that license.
+
+Official license:
+https://creativecommons.org/licenses/by-sa/4.0/
+
+Authoritative legal code:
+https://creativecommons.org/licenses/by-sa/4.0/legalcode
+
+This file is a notice identifying the applicable standard license, not
+a modified license text. The official legal code governs the grant.
+This notice does not impose restrictions additional to that legal code.
+
+Scope and exclusions
+
+- Each implementation repository, including a Git submodule checked out
+  under projects/, retains its own license. This notice does not relicense
+  implementation code, dependencies, third-party content or experiment data.
+- Patent and trademark rights are not granted by CC BY-SA 4.0.
+  See docs/policy/TRADEMARKS.md for guidance on the SkyLyn project names and identity.
+- The official logo graphic at assets/skylyn-logo.svg is not covered by this
+  license. Its copyright is retained by the author; licensing of the mark is
+  handled separately under docs/policy/TRADEMARKS.md, not granted here.
+- Bibliographic references identify external works; they do not place
+  those works under this repository's license.
+- No claim is made to exclusive ownership of abstract ideas, algorithms,
+  methods, facts or other material beyond the scope of applicable rights.
+
+Please identify the authors or designated attribution parties, the source
+and version of the material, the applicable license, and changes as required
+by the official license. See CITATION.md for suggested scholarly attribution.
+
+The maintainer should verify the identity of the copyright holders, their
+permission to license the material, and the final attribution information
+before the first public release of this research revision.
+
+---
+
+许可说明（便于阅读，不替代正式法律文本）
+
+本父仓库的原创研究文本、原创架构图和原创学术材料采用 CC BY-SA 4.0。
+在许可适用范围内，允许复制、分享、改编和商业使用；传播时应按许可署名、
+指明修改及许可，传播改编材料须遵守相同或兼容许可要求。
+该许可不自动改变子模块代码和数据的许可证，也不授予专利及商标权。
+官方标志图形 assets/skylyn-logo.svg 不在本许可范围内，其著作权由作者保留，
+标志的授权另行按 docs/policy/TRADEMARKS.md 处理，本许可不授予该标志的使用权。
+完整法律条款以上述 Creative Commons 官方链接为准。

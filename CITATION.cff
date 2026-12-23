@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "Please cite SkyLyn and the actual original authors/contributors of the cited version. The current project-level author is provisional; confirm the founder's public scholarly name and exact commit or release. No DOI has been verified in this archive."
+title: "SkyLyn (天翎): Rule-Grounded Hierarchical Agency for Accessible and Cooperative Game AI"
+type: software
+authors:
+  - name: "SkyLyn Project"
+repository-code: "https://github.com/HaoJun0823/skylyn"
+url: "https://github.com/HaoJun0823/skylyn"

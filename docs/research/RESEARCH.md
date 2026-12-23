@@ -194,7 +194,7 @@ SkyLyn 依赖宿主暴露真实且合法的观察与操作接口。
 
 ---
 
-引用方式与许可见 [CITATION.md](CITATION.md) 及 [LICENSE](../../LICENSE)。
+引用方式与许可见 [CITATION.md](CITATION.md) 及 [LICENSE-DOCS](../../LICENSE-DOCS)。
 
 
 ## 9. 后续研究路线（2026-12-20）
@@ -205,3 +205,7 @@ SkyLyn 依赖宿主暴露真实且合法的观察与操作接口。
 ## 10. v2.0 统一开发基线
 
 [ARCHITECTURE](../../ARCHITECTURE.md) 及六份配套文档已收口 Q01–Q63；[V2-MIGRATION](V2-MIGRATION.md) 记录版本变化。研究假设仍待检验。先验证 VERA20K、Minecraft、SC2，再抽离通用库。公平条件与完整候选、截止期限见 RM-011；真实宿主验收仍 UNTESTED。
+
+## 11. 2026-12-22 后续研究
+
+[POST-V2-DESIGN](POST-V2-DESIGN.md) 与 RM-012–015 记录 Q64–Q72、最新驻扎建筑情景以及工程退化问题。候选研究方向是 L0 证据完整性、游戏内行动经济性、场景/外部资源机会保留、局内实际结果反馈及通用工具复用。现有假设及 v2.0 冻结规范不改。26个新增研究场景 UNTESTED，不以 Reference 教学测试或 Rust 初始类型代替真实宿主证据。主仓库新增独立 Rust 工具，成熟通用运行框架仍须由实证抽离。

@@ -1,6 +1,6 @@
 # SkyLyn 项目关联索引
 
-主仓库只保存跨游戏设计、研究论证、论文准备和项目关联；实现代码、CI、测试、历史对局与实验数据由各仓库独立拥有。
+主仓库保存跨游戏设计、研究论证、论文准备、项目关联及独立 Rust 公共工具；实现代码、CI、测试、历史对局与实验数据由各仓库独立拥有。
 
 本文件用**仓库链接**替代原先的 Git submodule 关联方式。主仓库不再包含任何子模块或 gitlink，`projects/` 目录已移除。
 
@@ -8,7 +8,7 @@
 
 | 项目 | 定位与状态 | 远端仓库 | 本地目录（相对） |
 |---|---|---|---|
-| **skylyn** | 研究主仓库：v0.1 研究纲领、v1.0 冻结架构规范、论文准备 | [GitHub](https://github.com/HaoJun0823/skylyn) | 当前仓库 |
+| **skylyn** | 研究主仓库：v0.1 研究纲领、v2.0 冻结规范、后续研究及 Rust 公共工具 | [GitHub](https://github.com/HaoJun0823/skylyn) | 当前仓库 |
 | **skylyn-vera20k** | 第一个实现项目：红色警戒 2 / VERA20K | [GitHub](https://github.com/HaoJun0823/skylyn-vera20k) | `../skylyn-vera20k` |
 | **skylyn-sc2** | 实现项目：StarCraft II | [GitHub](https://github.com/HaoJun0823/skylyn-sc2) | `../skylyn-sc2` |
 | **vera20k-autoplay** | VERA20K AutoPlay 原始项目，早期架构与对局数据来源 | [GitHub](https://github.com/HaoJun0823/vera20k-autoplay) | `../vera20k-autoplay` |
@@ -18,11 +18,15 @@
 
 ### 逐项说明
 
-- **skylyn**：本仓库。五层架构的冻结基线（ARCHITECTURE / CONTRACTS / INVARIANTS / CONFORMANCE）与研究纲领（MANIFESTO / RESEARCH / CITATION）均在此维护。
+- **skylyn**：本仓库。五层 v2.0 冻结基线、后续研究与论文资料、[公共工具 crate](crates/skylyn-tools/README.md) 均在此维护。
 - **skylyn-vera20k**：五层架构的第一个落地实现，针对红色警戒 2 / VERA20K。曾以子模块形式固定在父仓库，现独立维护。
 - **skylyn-sc2**：StarCraft II 方向的实现项目，按领域独立拥有源码与实验记录。
 - **vera20k-autoplay**：SkyLyn 之前的 VERA20K AutoPlay 工作，是早期设计证据与历史对局数据的来源；保留其独立历史，不并入主仓库。
 - **skylyn-minecraft**：Minecraft 方向的实现项目，目前仅有本地 Git 仓库，尚无公开远端。
+
+### 新增研究与复用关系
+
+`skylyn-reference`：设计者创建的参考研究仓库，用于分析其他项目并抽象工程资料。本轮依据上传的 Reference Digest，不猜测其远端 URL；完整源码和许可证各自审查。Reference 提供研究证据，主仓库维护规范及实验性工具，领域项目负责实际实现与验证。公共工具不要求领域项目全部迁移 Rust。
 
 ## 已移除的子模块
 
@@ -37,7 +41,7 @@
 
 ## 维护约定
 
-- 新增实现仓库时，在本文件登记项目名、定位、远端 URL 与本地目录；不要把实现文件提交到主仓库。
+- 新增实现仓库时，在本文件登记项目名、定位、远端 URL 与本地目录；不要把具体游戏实现文件提交到主仓库；通用 Rust 工具例外。
 - 尚无远端的本地仓库如实标注「尚未发布远端」，不要臆造 URL。
 - 领域实现统一采用 `skylyn-<domain>` 命名；历史项目保留原名。
 - 本文件只记录关联与状态，不宣称任何实现已通过符合性验证。验证结论以 CONFORMANCE.md 与各仓库实测记录为准。

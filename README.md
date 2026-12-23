@@ -39,14 +39,16 @@ L2 不决定每个实体的微观路线；L3 不把队友的能力当作自己�
 **完整文档导航见 [docs/README.md](docs/README.md)。**
 
 **当前开发基线：SkyLyn v2.0（2026-12-20）**  
-Q01–Q63 的设计方向已收口。请首先阅读 [统一规范](ARCHITECTURE.md)、[工程参考](REFERENCE.md) 与 [版本迁移](docs/research/V2-MIGRATION.md)。  
-研究资料：[RM-001–011 与问题索引](docs/research/RESEARCH-INDEX.md) · [相关文献](docs/research/RELATED-WORK.md) · [TR-001](docs/research/TR-001-形式化验证与实证研究体系.md)。v2.0 是设计基线，不是实测认证。
+Q01–Q63 为冻结设计基线；Q64–Q72 及后续资源、许可与治理讨论已形成研究补充。请首先阅读 [统一规范](ARCHITECTURE.md)、[工程参考](REFERENCE.md) 与 [版本迁移](docs/research/V2-MIGRATION.md)。  
+研究资料：[RM-001–015 与问题索引](docs/research/RESEARCH-INDEX.md) · [相关文献](docs/research/RELATED-WORK.md) · [TR-001](docs/research/TR-001-形式化验证与实证研究体系.md)。v2.0 是设计基线，不是实测认证。
+
+**2026-12-22 研究更新**：[后续设计补充](docs/research/POST-V2-DESIGN.md) · [行动经济性与外部资源（RM-013）](docs/note/SkyLyn-RM-013-行动经济性场景资源与机会保留.md) · [Rust 公共工具](crates/skylyn-tools/README.md)。冻结规范未改，新增工程研究待实证。
 
 ## 研究主仓库
 
-本仓库只保存跨游戏设计、研究论证、论文准备和项目关联。
+本仓库维护跨游戏设计、研究论证、论文准备、项目关联及独立可复用的 Rust 公共工具。
 各领域独立拥有实现代码、CI、测试、历史对局、实验数据与开发记录。
-项目之间通过仓库链接关联，而不把实现文件提交到主仓库；
+领域实现之间通过仓库链接关联，不将具体游戏实现并入主仓库；
 **完整清单与远端地址见 [PROJECTS.md](PROJECTS.md)**。
 
 **研究纲领 v0.1（工作稿）** — 回答「为什么这样设计」：
@@ -54,7 +56,7 @@ Q01–Q63 的设计方向已收口。请首先阅读 [统一规范](ARCHITECTURE
 - [MANIFESTO.md](docs/research/MANIFESTO.md)：正式设计纲领、概念定义、五层权责与必要约束。
 - [RESEARCH.md](docs/research/RESEARCH.md)：论文方向、待检验的研究假设、评价协议和相关工作。
 - [CITATION.md](docs/research/CITATION.md)：引用方法与学术署名约定。
-- [LICENSE](LICENSE)：研究文本许可。
+- [LICENSE](LICENSE)：Apache-2.0 软件许可；[LICENSE-DOCS](LICENSE-DOCS)：研究材料许可范围。
 - [TRADEMARKS.md](docs/policy/TRADEMARKS.md)：项目名称与标识使用政策。
 
 **架构规范 v2.0（当前统一开发基线）** — 回答「工程上必须遵守什么、如何验收」：
@@ -71,7 +73,7 @@ Q01–Q63 的设计方向已收口。请首先阅读 [统一规范](ARCHITECTURE
 
 [历史 v1.0](docs/archive/v1.0/README.md) 四份原文完整归档，哈希见 [PROVENANCE](PROVENANCE.md)；[版本迁移说明](docs/research/V2-MIGRATION.md) 记录语义变化。当前规范为中文权威文本，英文完整译文待制作。研究纲领 v0.1 仍是历史动机，不替代 v2.0。
 
-> VERA20K、Minecraft、SC2 先依据统一语义完成真实工程验证，再提取公共库反哺各项目；不要求立即使用同一实现。新增验收尚未运行。
+> VERA20K、Minecraft、SC2 继续依据统一语义验证，成熟的通用框架从实证抽离；独立的基础 Rust 工具可先行试验。不要求立即使用同一实现。新增验收尚未运行。
 
 **实现项目（独立仓库，通过链接关联）**：
 
@@ -82,7 +84,7 @@ Q01–Q63 的设计方向已收口。请首先阅读 [统一规范](ARCHITECTURE
 
 各实现是独立仓库，主仓库不使用 Git submodule，也不记录 gitlink。
 新增项目时在 [PROJECTS.md](PROJECTS.md) 登记项目名、定位与仓库地址，
-不要把实现文件提交到主仓库；研究主仓库本身不承担 Rust workspace 或 SDK 构建。
+不要把具体游戏实现提交到主仓库；主仓库维护 Cargo workspace 下的公共工具，领域项目可以按需调用。
 具体行为与复现版本以各实现仓库的 commit/tag 为准。
 
 ## 命名、许可与引用
@@ -92,14 +94,17 @@ Q01–Q63 的设计方向已收口。请首先阅读 [统一规范](ARCHITECTURE
 历史代号 Starweave / 星织 已停止用于新工作。
 领域实现采用 `skylyn-<domain>` 的命名约定。
 
-原创研究材料采用 [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)；
-具体权利范围与例外见 LICENSE。名称及标识使用与文稿许可分开管理。
-官方标志图形 `assets/skylyn-logo.svg` 由作者本人原创，著作权归作者所有、不可冒用，
-不在 CC 授权范围内；使用边界见 [TRADEMARKS.md](docs/policy/TRADEMARKS.md)。
-关联实现仓库的许可证独立，不受主仓库文稿许可自动变更。
+## 开放许可与研究信用
 
-引用设计时请保留原作者、标题、版本或提交、来源地址和许可信息。
-当前是架构研究工作稿，并非已经发表的论文、跨游戏有效性证明或商标注册声明。
+软件（本次新增 Rust 工具）采用原版 [Apache-2.0](LICENSE)，允许商业化、修改、闭源二进制发行及独立创新，保留标准许可规定的归属信息。新原创研究资料采用 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)；历史文稿与冻结规范保留原 CC BY-SA 4.0，具体范围与重新授权边界见 [LICENSE-DOCS](LICENSE-DOCS)。[NOTICE](NOTICE) 记录项目来源。独立领域仓库许可不自动变更。
 
-在首次公开发布前，维护者应确认署名、许可授权范围及商标可用性；
-如考虑专利，应先评估已有公开内容及新披露对申请的影响。
+官方标志 `assets/skylyn-logo.svg` 不在上述软件或研究文稿授权范围内；名称及标识见 [TRADEMARKS](docs/policy/TRADEMARKS.md)。不开源限制性参赛条款、不在 NOTICE 增加限制，保护研究信用与真实身份不妨碍独立使用。
+
+- [GOVERNANCE](GOVERNANCE.md)：创始人主导的开放治理，尊重各贡献者的实际权利。
+- [CONTRIBUTING](CONTRIBUTING.md)、[DCO](DCO.md)：开放贡献、来源确认、不默认要求版权转让。
+- [RESEARCH-INTEGRITY](RESEARCH-INTEGRITY.md)：引用真实原始作者、来源及版本，区分原始工作、复现和独立贡献；没有 DOI 也应准确引用。
+- [REPRESENTATION-POLICY](REPRESENTATION-POLICY.md)、[COMPETITION-POLICY](COMPETITION-POLICY.md)：代表 SkyLyn 及其贡献者需相应明确授权；独立研究、复用、合法参赛和正常引用无需官方代表授权。
+- [PATENT-POLICY](PATENT-POLICY.md)、[THIRD-PARTY-NOTICES](THIRD-PARTY-NOTICES.md)：保护公共成果，尊重独立发明，核对第三方许可。
+- [CITATION.cff](CITATION.cff)、[学术引用](docs/research/CITATION.md)、[CONTRIBUTORS](CONTRIBUTORS.md)：科研信用与实际署名。
+
+正式作者署名、具体权属、历史重新授权及 DOI 待维护者核实；不虚构姓名、注册、出版或学术元数据。当前新 Rust 工具未编译，新增研究场景未执行。

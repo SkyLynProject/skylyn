@@ -1,7 +1,10 @@
-# Research parent repository. Implementation repositories are linked from
+# Research and reusable tools parent repository. Domain implementations are linked from
 # PROJECTS.md and own their data, source files, CI and ignore rules independently.
 *.tmp
 *.swp
 .DS_Store
 Thumbs.db
 *.miora
+
+# Rust workspace build artifacts (retain actual Cargo.lock if generated/committed)
+/target/
