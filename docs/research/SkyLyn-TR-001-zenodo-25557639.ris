@@ -1,0 +1,18 @@
+TY  - RPRT
+TI  - SkyLyn: A Rule-Grounded Architecture for Delegated Autonomy and Cooperative Game Intelligence
+AU  - Yang, Haojun
+AU  - Chen, Botao
+DO  - 10.5281/zenodo.25557639
+UR  - https://doi.org/10.5281/zenodo.25557639
+PY  - 2026
+DA  - 2026/12/23
+PB  - Zenodo
+VL  - 1.0-RC3
+LA  - en
+KW  - SkyLyn
+KW  - Game AI
+KW  - Delegated Autonomy
+KW  - Software Architecture
+KW  - Human-AI Collaboration
+AB  - Technical report presenting the origins, design rationale, architectural principles, and preliminary engineering evidence of SkyLyn. Not formally peer reviewed.
+ER  -

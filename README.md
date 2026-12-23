@@ -92,6 +92,12 @@ Q01–Q63 为冻结设计基线；Q64–Q72 及后续资源、许可与治理讨
 ## 命名、许可与引用
 
 中文名称为 **天翎**，英文展示为 **SkyLyn**，技术标识统一使用 `skylyn`。
+
+### 已发布技术报告与 DOI
+
+Yang, Haojun; Chen, Botao (2026). *SkyLyn: A Rule-Grounded Architecture for Delegated Autonomy and Cooperative Game Intelligence*. Technical Report, version `1.0-RC3`, Zenodo, 2026-12-23. DOI: **[10.5281/zenodo.25557639](https://doi.org/10.5281/zenodo.25557639)** · [Zenodo 记录](https://zenodo.org/records/25557639) · CC BY 4.0。
+
+报告包含英文技术报告、中文阅读版、可编辑 LaTeX 与 Markdown 源码、架构插图、选定实验数据与统计复现脚本；**未经正式同行评审**，不宣称完整架构符合性或经实验确立的无障碍收益。规范与引用入口见 [CITATION.cff](CITATION.cff) 与 [学术引用](docs/research/CITATION.md)。
 名称表达获得行动能力后如翼展于天空的自由感。
 历史代号 Starweave / 星织 已停止用于新工作。
 领域实现采用 `skylyn-<domain>` 的命名约定。
@@ -109,4 +115,4 @@ Q01–Q63 为冻结设计基线；Q64–Q72 及后续资源、许可与治理讨
 - [PATENT-POLICY](PATENT-POLICY.md)、[THIRD-PARTY-NOTICES](THIRD-PARTY-NOTICES.md)：保护公共成果，尊重独立发明，核对第三方许可。
 - [CITATION.cff](CITATION.cff)、[学术引用](docs/research/CITATION.md)、[CONTRIBUTORS](CONTRIBUTORS.md)：科研信用与实际署名。
 
-正式作者署名、具体权属、历史重新授权及 DOI 待维护者核实；不虚构姓名、注册、出版或学术元数据。当前新 Rust 工具未编译，新增研究场景未执行。
+技术报告 DOI 与报告作者署名已按 Zenodo 记录核实（见上节）；其余权属、历史重新授权与完整贡献清单仍待维护者确认；不虚构姓名、注册、出版或学术元数据。当前新 Rust 工具未编译，新增研究场景未执行。

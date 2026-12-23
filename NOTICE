@@ -1,13 +1,14 @@
 SkyLyn (天翎)
 
 Copyright 2026 the respective authors and copyright holders.
-Official project repository: https://github.com/HaoJun0823/skylyn
+Official project repository: https://github.com/SkyLynProject/skylyn
 
 SkyLyn's original architecture and research originate with its founder;
 subsequent contributions are credited to their actual authors and
 contributors. See docs/research/CITATION.md and CONTRIBUTORS.md.
-The repository namespace HaoJun0823 is a source identifier, not a
-verified legal name or a complete author list.
+The official repository namespace is SkyLynProject; the historical
+source namespace HaoJun0823 is retained for provenance only. Neither
+is a verified legal name or a complete author list.
 
 Software specifically designated Apache-2.0 uses the unmodified
 Apache License 2.0. Research materials follow LICENSE-DOCS.

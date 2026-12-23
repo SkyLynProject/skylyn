@@ -1,8 +1,39 @@
 cff-version: 1.2.0
-message: "Please cite SkyLyn and the actual original authors/contributors of the cited version. The current project-level author is provisional; confirm the founder's public scholarly name and exact commit or release. No DOI has been verified in this archive."
+message: "Please cite SkyLyn and the actual original authors/contributors of the cited version. The published technical report DOI below is verified; see preferred-citation for the archived report."
 title: "SkyLyn (天翎): Rule-Grounded Hierarchical Agency for Accessible and Cooperative Game AI"
 type: software
 authors:
-  - name: "SkyLyn Project"
-repository-code: "https://github.com/HaoJun0823/skylyn"
-url: "https://github.com/HaoJun0823/skylyn"
+  - family-names: "Yang"
+    given-names: "Haojun"
+    orcid: "https://orcid.org/0000-0002-2285-0503"
+    affiliation: "SkyLyn Project"
+  - family-names: "Chen"
+    given-names: "Botao"
+    orcid: "https://orcid.org/0009-0003-8314-3807"
+    affiliation: "SkyLyn Project"
+repository-code: "https://github.com/SkyLynProject/skylyn"
+url: "https://github.com/SkyLynProject/skylyn"
+license: Apache-2.0
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.25557639
+    description: "Published technical report 1.0-RC3 (Zenodo, 2026-12-23)"
+preferred-citation:
+  type: report
+  title: "SkyLyn: A Rule-Grounded Architecture for Delegated Autonomy and Cooperative Game Intelligence"
+  authors:
+    - family-names: "Yang"
+      given-names: "Haojun"
+      orcid: "https://orcid.org/0000-0002-2285-0503"
+      affiliation: "SkyLyn Project"
+    - family-names: "Chen"
+      given-names: "Botao"
+      orcid: "https://orcid.org/0009-0003-8314-3807"
+      affiliation: "SkyLyn Project"
+  year: 2026
+  version: "1.0-RC3"
+  publisher:
+    name: "Zenodo"
+  doi: 10.5281/zenodo.25557639
+  url: "https://doi.org/10.5281/zenodo.25557639"
+  license: CC-BY-4.0
