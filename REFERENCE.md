@@ -185,3 +185,7 @@ status: UNTESTED
 ```
 
 规范是统一语义，不是性能保证；在真实运行路径证明，不能仅凭命名、文件数量、mock 或历史 AutoPlay 成绩认证。
+
+## 8. 跨项目成果共享入口
+
+已批准的 [SHARING.zh.md](SHARING.zh.md) / [SHARING.md](SHARING.md) 定义贡献、验证、采用与反馈流程；统一成果目录在本地 `../skylyn-reference/sharing/`（参考库暂无公开远端）。共享成果不自动成为本文件或其他冻结规范的 MUST，也不强制各实现采用相同代码。

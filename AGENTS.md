@@ -56,3 +56,9 @@
 - Action economy is game-side; runtime computation cost is separate. Each layer considers its own action and downstream change costs; do not centralize L3/L4 micro-control quotas. Treat time, scene and external resource opportunities as context-dependent, not automatically owned resources.
 - Track actual production purpose where applicable, not for every Actor. Use in-session outcomes for L1 review. Keep real capability baselines, isolate regressions, measure actual performance and effect evidence.
 - For the main repository's `crates/skylyn-tools`, read its README, run actual workspace checks with a local Rust toolchain, and report any BLOCKED/UNTESTED. Do not claim that initial code is compiled or a conformance implementation. No automatic migration of domain code or third-party copying.
+
+## Cross-project sharing / 跨项目成果共享
+
+- [SHARING.zh.md](SHARING.zh.md) / [SHARING.md](SHARING.md) is the approved v1.0 cross-project collaboration agreement (2026-12-23). It governs contribution, validation, adoption and feedback workflows only; it adds no runtime authority or core conformance condition, and does not modify the frozen v2.0 specification. / 已批准的 v1.0 跨项目协作约定，仅约束研发协作，不新增运行权限或核心符合性条件。
+- The authoritative contribution catalog is `skylyn-reference/sharing/` (`../skylyn-reference/sharing/`, local-only reference repository, no public remote). RG (`skylyn-reference:regression-governance@1`) is the first registered cross-project result; its offline validation is PASS and real validation in Vera20k, SC2 and Minecraft is UNTESTED. / 共享成果目录；RG 为首个登记成果，三个宿主真实验证尚未执行。
+- Implementation repositories maintain their own contribution/adoption entry points in their local development guides; umbrella instructions do not load automatically across repositories. Restricted handoff material and source with unconfirmed licensing must not be published or redistributed. / 各实现仓库自行维护本地入口；受限材料与许可未核验源码不得发布传播。

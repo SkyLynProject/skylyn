@@ -8,11 +8,12 @@
 
 | 项目 | 定位与状态 | 远端仓库 | 本地目录（相对） |
 |---|---|---|---|
-| **skylyn** | 研究主仓库：v0.1 研究纲领、v2.0 冻结规范、后续研究及 Rust 公共工具 | [GitHub](https://github.com/HaoJun0823/skylyn) | 当前仓库 |
-| **skylyn-vera20k** | 第一个实现项目：红色警戒 2 / VERA20K | [GitHub](https://github.com/HaoJun0823/skylyn-vera20k) | `../skylyn-vera20k` |
-| **skylyn-sc2** | 实现项目：StarCraft II | [GitHub](https://github.com/HaoJun0823/skylyn-sc2) | `../skylyn-sc2` |
+| **skylyn** | 研究主仓库：v0.1 研究纲领、v2.0 冻结规范、后续研究及 Rust 公共工具 | [GitHub](https://github.com/SkyLynProject/skylyn) | 当前仓库 |
+| **skylyn-vera20k** | 第一个实现项目：红色警戒 2 / VERA20K | [GitHub](https://github.com/SkyLynProject/skylyn-vera20k) | `../skylyn-vera20k` |
+| **skylyn-sc2** | 实现项目：StarCraft II | [GitHub](https://github.com/SkyLynProject/skylyn-sc2) | `../skylyn-sc2` |
 | **vera20k-autoplay** | VERA20K AutoPlay 原始项目，早期架构与对局数据来源 | [GitHub](https://github.com/HaoJun0823/vera20k-autoplay) | `../vera20k-autoplay` |
-| **skylyn-minecraft** | 实现项目：Minecraft（Java 17 / NeoForge 1.21.1） | 本地仓库，尚未发布远端 | `../skylyn-minecraft` |
+| **skylyn-minecraft** | 实现项目：Minecraft（Java 17 / NeoForge 1.21.1） | [GitHub](https://github.com/SkyLynProject/skylyn-minecraft) | `../skylyn-minecraft` |
+| **skylyn-reference** | 参考研究库：外部工程资料、经验与跨项目共享成果目录（本地，未上传远端） | 无公开远端（本地仓库） | `../skylyn-reference` |
 
 > `../vera20k-replay-config` 是配套回放配置目录，不是 Git 仓库，故不列入上表。
 
@@ -22,11 +23,16 @@
 - **skylyn-vera20k**：五层架构的第一个落地实现，针对红色警戒 2 / VERA20K。曾以子模块形式固定在父仓库，现独立维护。
 - **skylyn-sc2**：StarCraft II 方向的实现项目，按领域独立拥有源码与实验记录。
 - **vera20k-autoplay**：SkyLyn 之前的 VERA20K AutoPlay 工作，是早期设计证据与历史对局数据的来源；保留其独立历史，不并入主仓库。
-- **skylyn-minecraft**：Minecraft 方向的实现项目，目前仅有本地 Git 仓库，尚无公开远端。
+- **skylyn-minecraft**：Minecraft 方向的实现项目，远端为 `SkyLynProject/skylyn-minecraft`，本地独立维护。
+- **skylyn-reference**：设计者创建的参考研究仓库，当前仅本地存在，未上传远端；不猜测其公开 URL，完整源码和许可证各自审查。
 
 ### 新增研究与复用关系
 
-`skylyn-reference`：设计者创建的参考研究仓库，用于分析其他项目并抽象工程资料。本轮依据上传的 Reference Digest，不猜测其远端 URL；完整源码和许可证各自审查。Reference 提供研究证据，主仓库维护规范及实验性工具，领域项目负责实际实现与验证。公共工具不要求领域项目全部迁移 Rust。
+`skylyn-reference`：设计者创建的参考研究仓库，用于分析其他项目并抽象工程资料。Reference 提供研究证据，主仓库维护规范及实验性工具，领域项目负责实际实现与验证。公共工具不要求领域项目全部迁移 Rust。
+
+### 跨项目成果共享机制
+
+已批准的 [SHARING.zh.md](SHARING.zh.md) / [SHARING.md](SHARING.md)（v1.0，2026-12-23）规定贡献登记、验证分级、选择性采用与反馈流程；唯一成果目录为 `../skylyn-reference/sharing/`，包含贡献记录、验证事件、采用与缺陷通知入口。首个登记成果为 `skylyn-reference:regression-governance@1`（RG 退化检测与治理）：离线验证 PASS，三个实现项目的真实宿主验证均为 UNTESTED。共享约定不新增游戏内权限、不强制抽离公共 SDK、不要求三个项目立即采用同一代码。
 
 ## 已移除的子模块
 

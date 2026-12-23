@@ -44,6 +44,8 @@ Q01–Q63 为冻结设计基线；Q64–Q72 及后续资源、许可与治理讨
 
 **2026-12-22 研究更新**：[后续设计补充](docs/research/POST-V2-DESIGN.md) · [行动经济性与外部资源（RM-013）](docs/note/SkyLyn-RM-013-行动经济性场景资源与机会保留.md) · [Rust 公共工具](crates/skylyn-tools/README.md)。冻结规范未改，新增工程研究待实证。
 
+**2026-12-23 共享机制**：[SHARING.zh.md](SHARING.zh.md) / [SHARING.md](SHARING.md)（v1.0 已批准跨项目成果共享约定）；统一成果目录位于本地 `../skylyn-reference/sharing/`，首个登记成果为 RG 退化检测与治理（离线 PASS，真实宿主 UNTESTED）。共享约定不修改 v2.0 冻结规范。
+
 ## 研究主仓库
 
 本仓库维护跨游戏设计、研究论证、论文准备、项目关联及独立可复用的 Rust 公共工具。

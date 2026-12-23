@@ -34,6 +34,9 @@
 - [RELATED-WORK：相关文献](RELATED-WORK.md) — 理论背景、比较方向与证据边界。
 - [RESEARCH](RESEARCH.md) — 研究纲领的假设与论文方向。
 - [CITATION](CITATION.md) — 引用方法。
+- [SHARING.zh.md](../../SHARING.zh.md) / [SHARING.md](../../SHARING.md) — 已批准的 v1.0 跨项目成果共享约定（2026-12-23）；仅约束研发协作，不修改 v2.0 规范。
+- [SHARING-RG-ARCHIVE-REPORT.md](SHARING-RG-ARCHIVE-REPORT.md) — 2026-12-23 统一归档报告：实际变更、来源哈希、共享入口与未确认问题。
+- 跨项目成果目录 `../skylyn-reference/sharing/`（仅本地相对路径，参考库尚无公开远端）— 统一贡献登记与验证/采用/反馈入口；首个成果 `skylyn-reference:regression-governance@1`（RG 离线 PASS，真实宿主 UNTESTED）。
 - [项目清单](../../PROJECTS.md) — 领域实现独立维护；运行证据应按实际 commit/tag 引用。
 
 ## 3. 设计问答追踪 Q01–Q63
