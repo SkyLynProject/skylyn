@@ -1,0 +1,2949 @@
+{
+  "schema_version": 1,
+  "description": "Derived navigation of reviewed questions/directions and known open research. Not normative or implementation evidence.",
+  "records": [
+    {
+      "namespace": "BASELINE",
+      "id": "Q01",
+      "status": "BASELINE_DIRECTION",
+      "authority": "v2.0: read original normative clauses; RESEARCH-INDEX is informative",
+      "key": "BASELINE:Q01",
+      "summary": "行为下播颗粒度、合法准备及组合",
+      "source": {
+        "path": "docs/research/RESEARCH-INDEX.md",
+        "line": 54
+      },
+      "source_reference": "CONTRACTS §6；RM-005 §2",
+      "aliases": [],
+      "related": [],
+      "routes": [
+        "ORG-01",
+        "CAP-03",
+        "EXEC-01"
+      ]
+    },
+    {
+      "namespace": "BASELINE",
+      "id": "Q02",
+      "status": "BASELINE_DIRECTION",
+      "authority": "v2.0: read original normative clauses; RESEARCH-INDEX is informative",
+      "key": "BASELINE:Q02",
+      "summary": "任务内自行处理生存、工具、运输、探索等条件",
+      "source": {
+        "path": "docs/research/RESEARCH-INDEX.md",
+        "line": 55
+      },
+      "source_reference": "ARCHITECTURE §6；RM-005 §2",
+      "aliases": [],
+      "related": [],
+      "routes": [
+        "EXEC-01"
+      ]
+    },
+    {
+      "namespace": "BASELINE",
+      "id": "Q03",
+      "status": "BASELINE_DIRECTION",
+      "authority": "v2.0: read original normative clauses; RESEARCH-INDEX is informative",
+      "key": "BASELINE:Q03",
+      "summary": "意外升级与任务后果、重要性、可替代性",
+      "source": {
+        "path": "docs/research/RESEARCH-INDEX.md",
+        "line": 56
+      },
+      "source_reference": "CONTRACTS §11.4；RM-005 §3–4",
+      "aliases": [],
+      "related": [],
+      "routes": [
+        "AUTH-04",
+        "DIAG-01",
+        "LIFE-04",
+        "AUTH-06"
+      ]
+    },
+    {
+      "namespace": "BASELINE",
+      "id": "Q04",
+      "status": "BASELINE_DIRECTION",
+      "authority": "v2.0: read original normative clauses; RESEARCH-INDEX is informative",
+      "key": "BASELINE:Q04",
+      "summary": "L2 管理共享情报，L3 可合法跨队查询",
+      "source": {
+        "path": "docs/research/RESEARCH-INDEX.md",
+        "line": 57
+      },
+      "source_reference": "RES-05；RM-005 §5",
+      "aliases": [],
+      "related": [],
+      "routes": [
+        "ORG-02",
+        "ORG-05",
+        "ENG-11"
+      ]
+    },
+    {
+      "namespace": "BASELINE",
+      "id": "Q05",
+      "status": "BASELINE_DIRECTION",
+      "authority": "v2.0: read original normative clauses; RESEARCH-INDEX is informative",
+      "key": "BASELINE:Q05",
+      "summary": "L2 负责协助分派及后备资源",
+      "source": {
+        "path": "docs/research/RESEARCH-INDEX.md",
+        "line": 58
+      },
+      "source_reference": "RES-06；RM-005 §5",
+      "aliases": [],
+      "related": [],
+      "routes": [
+        "ORG-04",
+        "ORG-05",
+        "ENG-08",
+        "ORG-11"
+      ]
+    },
+    {
+      "namespace": "BASELINE",
+      "id": "Q06",
+      "status": "BASELINE_DIRECTION",
+      "authority": "v2.0: read original normative clauses; RESEARCH-INDEX is informative",
+      "key": "BASELINE:Q06",
+      "summary": "优先级；同级先感知方通知并避让",
+      "source": {
+        "path": "docs/research/RESEARCH-INDEX.md",
+        "line": 59
+      },
+      "source_reference": "ACTOR-07；RM-005 §6",
+      "aliases": [],
+      "related": [],
+      "routes": [
+        "ORG-03"
+      ]
+    },
+    {
+      "namespace": "BASELINE",
+      "id": "Q07",
+      "status": "BASELINE_DIRECTION",
+      "authority": "v2.0: read original normative clauses; RESEARCH-INDEX is informative",
+      "key": "BASELINE:Q07",
+      "summary": "L2 结合持久信息和任务队列发现效果矛盾",
+      "source": {
+        "path": "docs/research/RESEARCH-INDEX.md",
+        "line": 60
+      },
+      "source_reference": "RES-07；RM-005 §7",
+      "aliases": [],
+      "related": [],
+      "routes": [
+        "ORG-03",
+        "ORG-09",
+        "ENG-07"
+      ]
+    },
+    {
+      "namespace": "BASELINE",
+      "id": "Q08",
+      "status": "BASELINE_DIRECTION",
+      "authority": "v2.0: read original normative clauses; RESEARCH-INDEX is informative",
+      "key": "BASELINE:Q08",
+      "summary": "L2 借 L0 协调可共享成果",
+      "source": {
+        "path": "docs/research/RESEARCH-INDEX.md",
+        "line": 61
+      },
+      "source_reference": "RES-07；RM-005 §7",
+      "aliases": [],
+      "related": [],
+      "routes": [
+        "ORG-03",
+        "ORG-09",
+        "ENG-07"
+      ]
+    },
+    {
+      "namespace": "BASELINE",
+      "id": "Q09",
+      "status": "BASELINE_DIRECTION",
+      "authority": "v2.0: read original normative clauses; RESEARCH-INDEX is informative",
+      "key": "BASELINE:Q09",
+      "summary": "L2 副官，固定决定不擅改，已委托可调配",
+      "source": {
+        "path": "docs/research/RESEARCH-INDEX.md",
+        "line": 62
+      },
+      "source_reference": "DEC-02/03/05；RM-005 §4",
+      "aliases": [],
+      "related": [],
+      "routes": [
+        "AUTH-02",
+        "AUTH-06"
+      ]
+    },
+    {
+      "namespace": "BASELINE",
+      "id": "Q10",
+      "status": "BASELINE_DIRECTION",
+      "authority": "v2.0: read original normative clauses; RESEARCH-INDEX is informative",
+      "key": "BASELINE:Q10",
+      "summary": "依据能力及信任在授权内动态委托",
+      "source": {
+        "path": "docs/research/RESEARCH-INDEX.md",
+        "line": 63
+      },
+      "source_reference": "RES-06；RM-005 §2、14",
+      "aliases": [],
+      "related": [],
+      "routes": [
+        "AUTH-02",
+        "ORG-04",
+        "ORG-05",
+        "AUTH-06"
+      ]
+    },
+    {
+      "namespace": "BASELINE",
+      "id": "Q11",
+      "status": "BASELINE_DIRECTION",
+      "authority": "v2.0: read original normative clauses; RESEARCH-INDEX is informative",
+      "key": "BASELINE:Q11",
+      "summary": "L0 给候选，调用者决定，可选择候选外方案",
+      "source": {
+        "path": "docs/research/RESEARCH-INDEX.md",
+        "line": 64
+      },
+      "source_reference": "KNOW-02/07；RM-005 §4",
+      "aliases": [],
+      "related": [],
+      "routes": [
+        "KNOW-01",
+        "ENG-06"
+      ]
+    },
+    {
+      "namespace": "BASELINE",
+      "id": "Q12",
+      "status": "BASELINE_DIRECTION",
+      "authority": "v2.0: read original normative clauses; RESEARCH-INDEX is informative",
+      "key": "BASELINE:Q12",
+      "summary": "可多 L2 分域，倾向统一 L1，内部可有专家",
+      "source": {
+        "path": "docs/research/RESEARCH-INDEX.md",
+        "line": 65
+      },
+      "source_reference": "RES-01/06；RM-005 §8",
+      "aliases": [],
+      "related": [],
+      "routes": []
+    },
+    {
+      "namespace": "BASELINE",
+      "id": "Q13",
+      "status": "BASELINE_DIRECTION",
+      "authority": "v2.0: read original normative clauses; RESEARCH-INDEX is informative",
+      "key": "BASELINE:Q13",
+      "summary": "L2 处理死亡与补员，L3 专注任务",
+      "source": {
+        "path": "docs/research/RESEARCH-INDEX.md",
+        "line": 66
+      },
+      "source_reference": "RES-03/06；RM-005 §5",
+      "aliases": [],
+      "related": [],
+      "routes": [
+        "ORG-06",
+        "LIFE-02",
+        "ORG-11"
+      ]
+    },
+    {
+      "namespace": "BASELINE",
+      "id": "Q14",
+      "status": "BASELINE_DIRECTION",
+      "authority": "v2.0: read original normative clauses; RESEARCH-INDEX is informative",
+      "key": "BASELINE:Q14",
+      "summary": "同等资源竞争先到优先，后到可调整任务内顺序",
+      "source": {
+        "path": "docs/research/RESEARCH-INDEX.md",
+        "line": 67
+      },
+      "source_reference": "ACTOR-07；RM-005 §6",
+      "aliases": [],
+      "related": [],
+      "routes": [
+        "ORG-03"
+      ]
+    },
+    {
+      "namespace": "BASELINE",
+      "id": "Q15",
+      "status": "BASELINE_DIRECTION",
+      "authority": "v2.0: read original normative clauses; RESEARCH-INDEX is informative",
+      "key": "BASELINE:Q15",
+      "summary": "L1 战略决定，L2 分配协作",
+      "source": {
+        "path": "docs/research/RESEARCH-INDEX.md",
+        "line": 68
+      },
+      "source_reference": "DEC-03、RES-06；RM-005 §8",
+      "aliases": [],
+      "related": [],
+      "routes": []
+    },
+    {
+      "namespace": "BASELINE",
+      "id": "Q16",
+      "status": "BASELINE_DIRECTION",
+      "authority": "v2.0: read original normative clauses; RESEARCH-INDEX is informative",
+      "key": "BASELINE:Q16",
+      "summary": "L0 提供能力结论，L2 可动态调整；需要显式后备或默认基本生存，避免发呆",
+      "source": {
+        "path": "docs/research/RESEARCH-INDEX.md",
+        "line": 69
+      },
+      "source_reference": "RM-005 §14；RM-006 §5",
+      "aliases": [],
+      "related": [],
+      "routes": [
+        "ORG-04"
+      ]
+    },
+    {
+      "namespace": "BASELINE",
+      "id": "Q17",
+      "status": "BASELINE_DIRECTION",
+      "authority": "v2.0: read original normative clauses; RESEARCH-INDEX is informative",
+      "key": "BASELINE:Q17",
+      "summary": "Actor 重要性随实际情况变化",
+      "source": {
+        "path": "docs/research/RESEARCH-INDEX.md",
+        "line": 70
+      },
+      "source_reference": "RM-005 §14",
+      "aliases": [],
+      "related": [],
+      "routes": [
+        "AUTH-04",
+        "ORG-06"
+      ]
+    },
+    {
+      "namespace": "BASELINE",
+      "id": "Q18",
+      "status": "BASELINE_DIRECTION",
+      "authority": "v2.0: read original normative clauses; RESEARCH-INDEX is informative",
+      "key": "BASELINE:Q18",
+      "summary": "显式协作结束条件，可多项：成功、失败、无法继续等",
+      "source": {
+        "path": "docs/research/RESEARCH-INDEX.md",
+        "line": 71
+      },
+      "source_reference": "RM-005 §14",
+      "aliases": [],
+      "related": [],
+      "routes": [
+        "LIFE-01",
+        "ENG-08"
+      ]
+    },
+    {
+      "namespace": "BASELINE",
+      "id": "Q19",
+      "status": "BASELINE_DIRECTION",
+      "authority": "v2.0: read original normative clauses; RESEARCH-INDEX is informative",
+      "key": "BASELINE:Q19",
+      "summary": "L1 持续战略，依 L2 完整持久过程事实判断；允许主观记忆和 L0 候选外决策",
+      "source": {
+        "path": "docs/research/RESEARCH-INDEX.md",
+        "line": 72
+      },
+      "source_reference": "RM-006 §1",
+      "aliases": [],
+      "related": [],
+      "routes": [
+        "ENG-11"
+      ]
+    },
+    {
+      "namespace": "BASELINE",
+      "id": "Q20",
+      "status": "BASELINE_DIRECTION",
+      "authority": "v2.0: read original normative clauses; RESEARCH-INDEX is informative",
+      "key": "BASELINE:Q20",
+      "summary": "L1 自身 Tick，消费 L2 过程状态",
+      "source": {
+        "path": "docs/research/RESEARCH-INDEX.md",
+        "line": 73
+      },
+      "source_reference": "RM-006 §2",
+      "aliases": [],
+      "related": [],
+      "routes": [
+        "ENG-11"
+      ]
+    },
+    {
+      "namespace": "BASELINE",
+      "id": "Q21",
+      "status": "BASELINE_DIRECTION",
+      "authority": "v2.0: read original normative clauses; RESEARCH-INDEX is informative",
+      "key": "BASELINE:Q21",
+      "summary": "允许长期决策政策",
+      "source": {
+        "path": "docs/research/RESEARCH-INDEX.md",
+        "line": 74
+      },
+      "source_reference": "RM-006 §3",
+      "aliases": [],
+      "related": [],
+      "routes": [
+        "ORG-01",
+        "ORG-07",
+        "ORG-10"
+      ]
+    },
+    {
+      "namespace": "BASELINE",
+      "id": "Q22",
+      "status": "BASELINE_DIRECTION",
+      "authority": "v2.0: read original normative clauses; RESEARCH-INDEX is informative",
+      "key": "BASELINE:Q22",
+      "summary": "AutoPlay v4 生产、战斗、能力独立开关与编队范围；完整 BOT 能力支撑部分托管",
+      "source": {
+        "path": "docs/research/RESEARCH-INDEX.md",
+        "line": 75
+      },
+      "source_reference": "RM-006 §4",
+      "aliases": [],
+      "related": [],
+      "routes": [
+        "AUTH-01"
+      ]
+    },
+    {
+      "namespace": "BASELINE",
+      "id": "Q23",
+      "status": "BASELINE_DIRECTION",
+      "authority": "v2.0: read original normative clauses; RESEARCH-INDEX is informative",
+      "key": "BASELINE:Q23",
+      "summary": "玩家最高优先级；编队控制、尊重手动动作或快捷键关闭/恢复",
+      "source": {
+        "path": "docs/research/RESEARCH-INDEX.md",
+        "line": 76
+      },
+      "source_reference": "RM-006 §4",
+      "aliases": [],
+      "related": [],
+      "routes": [
+        "AUTH-01"
+      ]
+    },
+    {
+      "namespace": "BASELINE",
+      "id": "Q24",
+      "status": "BASELINE_DIRECTION",
+      "authority": "v2.0: read original normative clauses; RESEARCH-INDEX is informative",
+      "key": "BASELINE:Q24",
+      "summary": "VERA20K 玩家可见状态，切回手动不需强制交付",
+      "source": {
+        "path": "docs/research/RESEARCH-INDEX.md",
+        "line": 77
+      },
+      "source_reference": "RM-006 §4",
+      "aliases": [],
+      "related": [],
+      "routes": [
+        "AUTH-01"
+      ]
+    },
+    {
+      "namespace": "BASELINE",
+      "id": "Q25",
+      "status": "BASELINE_DIRECTION",
+      "authority": "v2.0: read original normative clauses; RESEARCH-INDEX is informative",
+      "key": "BASELINE:Q25",
+      "summary": "L2 保存任务存根，L1 显式移除才彻底抛弃",
+      "source": {
+        "path": "docs/research/RESEARCH-INDEX.md",
+        "line": 78
+      },
+      "source_reference": "RM-007 §1–2",
+      "aliases": [
+        "删除任务",
+        "任务存根",
+        "任务记录",
+        "移除任务",
+        "task stub"
+      ],
+      "related": [],
+      "routes": [
+        "ORG-01",
+        "LIFE-01",
+        "ORG-09",
+        "LIFE-04",
+        "ENG-08"
+      ]
+    },
+    {
+      "namespace": "BASELINE",
+      "id": "Q26",
+      "status": "BASELINE_DIRECTION",
+      "authority": "v2.0: read original normative clauses; RESEARCH-INDEX is informative",
+      "key": "BASELINE:Q26",
+      "summary": "跨重启保存状态，避免丢失认知且无法重建",
+      "source": {
+        "path": "docs/research/RESEARCH-INDEX.md",
+        "line": 79
+      },
+      "source_reference": "RM-007 §3",
+      "aliases": [
+        "跨重启",
+        "重启保存",
+        "恢复存档",
+        "持久状态",
+        "restart recovery"
+      ],
+      "related": [],
+      "routes": [
+        "LIFE-02",
+        "ENG-08",
+        "ENG-09"
+      ]
+    },
+    {
+      "namespace": "BASELINE",
+      "id": "Q27",
+      "status": "BASELINE_DIRECTION",
+      "authority": "v2.0: read original normative clauses; RESEARCH-INDEX is informative",
+      "key": "BASELINE:Q27",
+      "summary": "正常设计允许 L1 不可用，L0+L2 接续",
+      "source": {
+        "path": "docs/research/RESEARCH-INDEX.md",
+        "line": 80
+      },
+      "source_reference": "RM-006 §5；RM-007 §5",
+      "aliases": [
+        "L1缺席",
+        "L1不运行",
+        "L1暂时不可用",
+        "没有L1",
+        "L1停机",
+        "基础发展",
+        "L1 unavailable"
+      ],
+      "related": [],
+      "routes": [
+        "AUTH-03"
+      ]
+    },
+    {
+      "namespace": "BASELINE",
+      "id": "Q28",
+      "status": "BASELINE_DIRECTION",
+      "authority": "v2.0: read original normative clauses; RESEARCH-INDEX is informative",
+      "key": "BASELINE:Q28",
+      "summary": "L0 理解、解释、转义、识别实际机制；积累经验并提供标准/经验两类建议",
+      "source": {
+        "path": "docs/research/RESEARCH-INDEX.md",
+        "line": 81
+      },
+      "source_reference": "RM-008 §1–3",
+      "aliases": [],
+      "related": [],
+      "routes": [
+        "CAP-01",
+        "KNOW-01",
+        "KNOW-02",
+        "ENG-05",
+        "ENG-12",
+        "CAP-04"
+      ]
+    },
+    {
+      "namespace": "BASELINE",
+      "id": "Q29",
+      "status": "BASELINE_DIRECTION",
+      "authority": "v2.0: read original normative clauses; RESEARCH-INDEX is informative",
+      "key": "BASELINE:Q29",
+      "summary": "经验使用同 Q28，调用者自行采纳",
+      "source": {
+        "path": "docs/research/RESEARCH-INDEX.md",
+        "line": 82
+      },
+      "source_reference": "RM-008 §3",
+      "aliases": [],
+      "related": [],
+      "routes": [
+        "KNOW-01",
+        "KNOW-02",
+        "ENG-12"
+      ]
+    },
+    {
+      "namespace": "BASELINE",
+      "id": "Q30",
+      "status": "BASELINE_DIRECTION",
+      "authority": "v2.0: read original normative clauses; RESEARCH-INDEX is informative",
+      "key": "BASELINE:Q30",
+      "summary": "L2 先解决 B 的问题，必要时求助 L0、调整任务、依据 L1 需求升级或放行",
+      "source": {
+        "path": "docs/research/RESEARCH-INDEX.md",
+        "line": 83
+      },
+      "source_reference": "RM-008 §4",
+      "aliases": [],
+      "related": [],
+      "routes": []
+    },
+    {
+      "namespace": "BASELINE",
+      "id": "Q31",
+      "status": "BASELINE_DIRECTION",
+      "authority": "v2.0: read original normative clauses; RESEARCH-INDEX is informative",
+      "key": "BASELINE:Q31",
+      "summary": "L0 支撑信息价值，L1 决策、L2 调度、L3 参与、L4 执行",
+      "source": {
+        "path": "docs/research/RESEARCH-INDEX.md",
+        "line": 84
+      },
+      "source_reference": "RM-009 §1",
+      "aliases": [],
+      "related": [],
+      "routes": []
+    },
+    {
+      "namespace": "BASELINE",
+      "id": "Q32",
+      "status": "BASELINE_DIRECTION",
+      "authority": "v2.0: read original normative clauses; RESEARCH-INDEX is informative",
+      "key": "BASELINE:Q32",
+      "summary": "宽容度阈值；不等待未知答案，结果到达后再判断",
+      "source": {
+        "path": "docs/research/RESEARCH-INDEX.md",
+        "line": 85
+      },
+      "source_reference": "RM-009 §2",
+      "aliases": [],
+      "related": [],
+      "routes": [
+        "KNOW-03",
+        "ENG-10"
+      ]
+    },
+    {
+      "namespace": "BASELINE",
+      "id": "Q33",
+      "status": "BASELINE_DIRECTION",
+      "authority": "v2.0: read original normative clauses; RESEARCH-INDEX is informative",
+      "key": "BASELINE:Q33",
+      "summary": "必须纳入时效；局势前中后期认知不足",
+      "source": {
+        "path": "docs/research/RESEARCH-INDEX.md",
+        "line": 86
+      },
+      "source_reference": "RM-009 §3",
+      "aliases": [],
+      "related": [],
+      "routes": [
+        "KNOW-03",
+        "LIFE-04",
+        "ENG-10"
+      ]
+    },
+    {
+      "namespace": "BASELINE",
+      "id": "Q34",
+      "status": "QUALIFIED",
+      "authority": "v2.0: read original normative clauses; RESEARCH-INDEX is informative",
+      "key": "BASELINE:Q34",
+      "summary": "搭载角色取决于独立控制能力（Q43 修正）；彻底消失时旧操作为空",
+      "source": {
+        "path": "docs/research/RESEARCH-INDEX.md",
+        "line": 87
+      },
+      "source_reference": "RM-007 §4",
+      "aliases": [],
+      "related": [
+        "BASELINE:Q43",
+        "BASELINE:Q57",
+        "DR-002:DR2-D06"
+      ],
+      "routes": [
+        "LIFE-02",
+        "LIFE-03",
+        "ENG-09"
+      ],
+      "note": "历史搭载问题已由 Q43、Q57 纠正；按实际独立控制入口判断，不按实体名。"
+    },
+    {
+      "namespace": "BASELINE",
+      "id": "Q35",
+      "status": "BASELINE_DIRECTION",
+      "authority": "v2.0: read original normative clauses; RESEARCH-INDEX is informative",
+      "key": "BASELINE:Q35",
+      "summary": "外部工具作为外部状态，panic 兜底、灾难重建及玩家干预鲁棒性",
+      "source": {
+        "path": "docs/research/RESEARCH-INDEX.md",
+        "line": 88
+      },
+      "source_reference": "RM-007 §5",
+      "aliases": [],
+      "related": [],
+      "routes": [
+        "LIFE-02",
+        "ENG-09"
+      ]
+    },
+    {
+      "namespace": "BASELINE",
+      "id": "Q36",
+      "status": "BASELINE_DIRECTION",
+      "authority": "v2.0: read original normative clauses; RESEARCH-INDEX is informative",
+      "key": "BASELINE:Q36",
+      "summary": "允许条件分支决策",
+      "source": {
+        "path": "docs/research/RESEARCH-INDEX.md",
+        "line": 89
+      },
+      "source_reference": "RM-006 §3",
+      "aliases": [],
+      "related": [],
+      "routes": [
+        "ORG-01",
+        "ORG-07",
+        "ORG-10"
+      ]
+    },
+    {
+      "namespace": "BASELINE",
+      "id": "Q37",
+      "status": "BASELINE_DIRECTION",
+      "authority": "v2.0: read original normative clauses; RESEARCH-INDEX is informative",
+      "key": "BASELINE:Q37",
+      "summary": "L0 提供工具/动作预估预算，由各职责消费",
+      "source": {
+        "path": "docs/research/RESEARCH-INDEX.md",
+        "line": 90
+      },
+      "source_reference": "RM-009 §4",
+      "aliases": [],
+      "related": [],
+      "routes": [
+        "KNOW-03",
+        "ENG-10"
+      ]
+    },
+    {
+      "namespace": "BASELINE",
+      "id": "Q38",
+      "status": "BASELINE_DIRECTION",
+      "authority": "v2.0: read original normative clauses; RESEARCH-INDEX is informative",
+      "key": "BASELINE:Q38",
+      "summary": "优势而非胜利；玩家明确需求，做好委托工作",
+      "source": {
+        "path": "docs/research/RESEARCH-INDEX.md",
+        "line": 91
+      },
+      "source_reference": "RM-006 §4.2",
+      "aliases": [],
+      "related": [],
+      "routes": [
+        "VALUE-01"
+      ]
+    },
+    {
+      "namespace": "BASELINE",
+      "id": "Q39",
+      "status": "BASELINE_DIRECTION",
+      "authority": "v2.0: read original normative clauses; RESEARCH-INDEX is informative",
+      "key": "BASELINE:Q39",
+      "summary": "无专项任务时持续基础发展：采矿、基地、探索、种地、食物、材料",
+      "source": {
+        "path": "docs/research/RESEARCH-INDEX.md",
+        "line": 92
+      },
+      "source_reference": "RM-006 §5",
+      "aliases": [],
+      "related": [],
+      "routes": [
+        "AUTH-03"
+      ]
+    },
+    {
+      "namespace": "BASELINE",
+      "id": "Q40",
+      "status": "BASELINE_DIRECTION",
+      "authority": "v2.0: read original normative clauses; RESEARCH-INDEX is informative",
+      "key": "BASELINE:Q40",
+      "summary": "大量随机化、复杂度递增，更短时间、更高效率和质量；不推定简单场景也强",
+      "source": {
+        "path": "docs/research/RESEARCH-INDEX.md",
+        "line": 93
+      },
+      "source_reference": "TR-001 §5–6",
+      "aliases": [],
+      "related": [],
+      "routes": [
+        "ENG-02",
+        "ENG-03",
+        "ENG-04",
+        "ENG-13",
+        "ENG-15"
+      ]
+    },
+    {
+      "namespace": "BASELINE",
+      "id": "Q41",
+      "status": "QUALIFIED",
+      "authority": "v2.0: read original normative clauses; RESEARCH-INDEX is informative",
+      "key": "BASELINE:Q41",
+      "summary": "基础政策由 L1 提供；L2 主动应对环境，L1 非信任对象时应主动；Q46 确认尊重明确合法决定、超界请示",
+      "source": {
+        "path": "docs/research/RESEARCH-INDEX.md",
+        "line": 100
+      },
+      "source_reference": "RM-006 §5、8；Q46",
+      "aliases": [],
+      "related": [
+        "BASELINE:Q46",
+        "BASELINE:Q27",
+        "DR-001:DR-Q12",
+        "DR-001:DR-S01"
+      ],
+      "routes": [
+        "AUTH-03"
+      ],
+      "note": "不能因 L1 低能力/不可信擅自否决合法固定决定；Q46 澄清边界。"
+    },
+    {
+      "namespace": "BASELINE",
+      "id": "Q42",
+      "status": "BASELINE_DIRECTION",
+      "authority": "v2.0: read original normative clauses; RESEARCH-INDEX is informative",
+      "key": "BASELINE:Q42",
+      "summary": "L2 充分保存过程及历史；本局成功失败可交 L0 归档并作为 L1 的经验参考",
+      "source": {
+        "path": "docs/research/RESEARCH-INDEX.md",
+        "line": 101
+      },
+      "source_reference": "RM-006 §8；RM-008 §5",
+      "aliases": [],
+      "related": [],
+      "routes": [
+        "ENG-11"
+      ]
+    },
+    {
+      "namespace": "BASELINE",
+      "id": "Q43",
+      "status": "BASELINE_DIRECTION",
+      "authority": "v2.0: read original normative clauses; RESEARCH-INDEX is informative",
+      "key": "BASELINE:Q43",
+      "summary": "保留原任务；多人载具中独立控制者仍为 L3，失去独立控制的战斗要塞乘员为 L4 执行资源",
+      "source": {
+        "path": "docs/research/RESEARCH-INDEX.md",
+        "line": 102
+      },
+      "source_reference": "RM-007 §4",
+      "aliases": [
+        "乘员",
+        "搭载",
+        "炮手",
+        "战斗要塞",
+        "多人载具",
+        "passenger"
+      ],
+      "related": [],
+      "routes": [
+        "LIFE-02",
+        "LIFE-03",
+        "AUTH-05"
+      ]
+    },
+    {
+      "namespace": "BASELINE",
+      "id": "Q44",
+      "status": "BASELINE_DIRECTION",
+      "authority": "v2.0: read original normative clauses; RESEARCH-INDEX is informative",
+      "key": "BASELINE:Q44",
+      "summary": "足够精细的机制语义支持跨 MOD/游戏复用，类别标签不是唯一依据",
+      "source": {
+        "path": "docs/research/RESEARCH-INDEX.md",
+        "line": 103
+      },
+      "source_reference": "RM-008 §5；RM-010 §4",
+      "aliases": [],
+      "related": [
+        "DR-002:DR2-D07"
+      ],
+      "routes": [
+        "CAP-01",
+        "HOST-01",
+        "ENG-05",
+        "ENG-14",
+        "CAP-04",
+        "CAP-05"
+      ],
+      "note": "D07 进一步明确多维度、多精度和丰富分类可同时存在。"
+    },
+    {
+      "namespace": "BASELINE",
+      "id": "Q45",
+      "status": "BASELINE_DIRECTION",
+      "authority": "v2.0: read original normative clauses; RESEARCH-INDEX is informative",
+      "key": "BASELINE:Q45",
+      "summary": "认可 L0 估计、调用者选择、运行时执行预算的参考分工",
+      "source": {
+        "path": "docs/research/RESEARCH-INDEX.md",
+        "line": 104
+      },
+      "source_reference": "RM-009 §4",
+      "aliases": [],
+      "related": [],
+      "routes": [
+        "KNOW-03"
+      ]
+    },
+    {
+      "namespace": "BASELINE",
+      "id": "Q46",
+      "status": "BASELINE_DIRECTION",
+      "authority": "v2.0: read original normative clauses; RESEARCH-INDEX is informative",
+      "key": "BASELINE:Q46",
+      "summary": "尊重上级决定，超界意外请示，不因信任不足自行否决",
+      "source": {
+        "path": "docs/research/RESEARCH-INDEX.md",
+        "line": 114
+      },
+      "source_reference": "DEC-05",
+      "aliases": [
+        "不信任L1",
+        "L1不可靠",
+        "L1很弱",
+        "L1错误",
+        "L1判断差",
+        "下层纠正",
+        "否决上级",
+        "L2擅改",
+        "weak L1",
+        "unreliable L1"
+      ],
+      "related": [
+        "BASELINE:Q41",
+        "DR-001:DR-Q12",
+        "DR-002:DR2-D01",
+        "DR-002:DR2-D03"
+      ],
+      "routes": [
+        "AUTH-02",
+        "AUTH-03",
+        "DIAG-01",
+        "AUTH-06"
+      ]
+    },
+    {
+      "namespace": "BASELINE",
+      "id": "Q47",
+      "status": "BASELINE_DIRECTION",
+      "authority": "v2.0: read original normative clauses; RESEARCH-INDEX is informative",
+      "key": "BASELINE:Q47",
+      "summary": "L0 共同客观计算、默认优先级和妥协机制，L2 可适当排列",
+      "source": {
+        "path": "docs/research/RESEARCH-INDEX.md",
+        "line": 115
+      },
+      "source_reference": "KNOW-07/10、ACTOR-07",
+      "aliases": [],
+      "related": [],
+      "routes": [
+        "ORG-03",
+        "KNOW-01",
+        "ENG-06",
+        "ENG-07"
+      ]
+    },
+    {
+      "namespace": "BASELINE",
+      "id": "Q48",
+      "status": "BASELINE_DIRECTION",
+      "authority": "v2.0: read original normative clauses; RESEARCH-INDEX is informative",
+      "key": "BASELINE:Q48",
+      "summary": "允许原生原子/复合操作，或 L4 自行实现技巧",
+      "source": {
+        "path": "docs/research/RESEARCH-INDEX.md",
+        "line": 116
+      },
+      "source_reference": "INTERACTION §1",
+      "aliases": [],
+      "related": [],
+      "routes": [
+        "CAP-03",
+        "EXEC-01",
+        "HOST-01",
+        "ENG-07",
+        "ENG-09",
+        "CAP-05"
+      ]
+    },
+    {
+      "namespace": "BASELINE",
+      "id": "Q49",
+      "status": "BASELINE_DIRECTION",
+      "authority": "v2.0: read original normative clauses; RESEARCH-INDEX is informative",
+      "key": "BASELINE:Q49",
+      "summary": "异步容忍信息差，游戏不等待 SkyLyn 计算",
+      "source": {
+        "path": "docs/research/RESEARCH-INDEX.md",
+        "line": 117
+      },
+      "source_reference": "INT-02、ASYNC",
+      "aliases": [],
+      "related": [],
+      "routes": [
+        "KNOW-03",
+        "HOST-01",
+        "ENG-10"
+      ]
+    },
+    {
+      "namespace": "BASELINE",
+      "id": "Q50",
+      "status": "BASELINE_DIRECTION",
+      "authority": "v2.0: read original normative clauses; RESEARCH-INDEX is informative",
+      "key": "BASELINE:Q50",
+      "summary": "已知能力继续，未知降级、关闭或拒绝",
+      "source": {
+        "path": "docs/research/RESEARCH-INDEX.md",
+        "line": 118
+      },
+      "source_reference": "KNOW-06、INT-01",
+      "aliases": [],
+      "related": [
+        "BASELINE:Q44",
+        "DR-002:DR2-D07"
+      ],
+      "routes": [
+        "CAP-01",
+        "EXEC-01",
+        "HOST-01",
+        "ENG-05",
+        "ENG-14",
+        "CAP-04",
+        "CAP-05"
+      ]
+    },
+    {
+      "namespace": "BASELINE",
+      "id": "Q51",
+      "status": "BASELINE_DIRECTION",
+      "authority": "v2.0: read original normative clauses; RESEARCH-INDEX is informative",
+      "key": "BASELINE:Q51",
+      "summary": "L2 确定事实及时序，L0 推算兜底",
+      "source": {
+        "path": "docs/research/RESEARCH-INDEX.md",
+        "line": 119
+      },
+      "source_reference": "RES-05、KNOW-10",
+      "aliases": [],
+      "related": [],
+      "routes": [
+        "ORG-02",
+        "HOST-01",
+        "ORG-09",
+        "ENG-08",
+        "ENG-11"
+      ]
+    },
+    {
+      "namespace": "BASELINE",
+      "id": "Q52",
+      "status": "BASELINE_DIRECTION",
+      "authority": "v2.0: read original normative clauses; RESEARCH-INDEX is informative",
+      "key": "BASELINE:Q52",
+      "summary": "交互 API 版本、兼容及测试",
+      "source": {
+        "path": "docs/research/RESEARCH-INDEX.md",
+        "line": 120
+      },
+      "source_reference": "INTERACTION §§2、7",
+      "aliases": [],
+      "related": [],
+      "routes": [
+        "HOST-01"
+      ]
+    },
+    {
+      "namespace": "BASELINE",
+      "id": "Q53",
+      "status": "BASELINE_DIRECTION",
+      "authority": "v2.0: read original normative clauses; RESEARCH-INDEX is informative",
+      "key": "BASELINE:Q53",
+      "summary": "统一基础协议、宿主领域扩展",
+      "source": {
+        "path": "docs/research/RESEARCH-INDEX.md",
+        "line": 121
+      },
+      "source_reference": "INT-01",
+      "aliases": [],
+      "related": [],
+      "routes": [
+        "CAP-01",
+        "HOST-01",
+        "ENG-14",
+        "CAP-04"
+      ]
+    },
+    {
+      "namespace": "BASELINE",
+      "id": "Q54",
+      "status": "BASELINE_DIRECTION",
+      "authority": "v2.0: read original normative clauses; RESEARCH-INDEX is informative",
+      "key": "BASELINE:Q54",
+      "summary": "全部已得有效候选，不随机迫选",
+      "source": {
+        "path": "docs/research/RESEARCH-INDEX.md",
+        "line": 122
+      },
+      "source_reference": "KNOW-07",
+      "aliases": [
+        "全部候选",
+        "全部有效",
+        "完整候选",
+        "不随机选择",
+        "所有候选",
+        "all valid candidates"
+      ],
+      "related": [],
+      "routes": [
+        "KNOW-01",
+        "ENG-06",
+        "CAP-05"
+      ]
+    },
+    {
+      "namespace": "BASELINE",
+      "id": "Q55",
+      "status": "BASELINE_DIRECTION",
+      "authority": "v2.0: read original normative clauses; RESEARCH-INDEX is informative",
+      "key": "BASELINE:Q55",
+      "summary": "分级诊断，决策矛盾 FATAL，不替初学者或有缺陷 L1 决策",
+      "source": {
+        "path": "docs/research/RESEARCH-INDEX.md",
+        "line": 123
+      },
+      "source_reference": "DIAG-01、DEC-05",
+      "aliases": [],
+      "related": [],
+      "routes": [
+        "ORG-03",
+        "DIAG-01"
+      ]
+    },
+    {
+      "namespace": "BASELINE",
+      "id": "Q56",
+      "status": "BASELINE_DIRECTION",
+      "authority": "v2.0: read original normative clauses; RESEARCH-INDEX is informative",
+      "key": "BASELINE:Q56",
+      "summary": "L2 预案，L3 再反馈，等待继续有效工作，完成后后备",
+      "source": {
+        "path": "docs/research/RESEARCH-INDEX.md",
+        "line": 124
+      },
+      "source_reference": "TASK-05、ACTOR-03",
+      "aliases": [],
+      "related": [],
+      "routes": [
+        "AUTH-04",
+        "LIFE-01",
+        "EXEC-01",
+        "LIFE-04",
+        "AUTH-06"
+      ]
+    },
+    {
+      "namespace": "BASELINE",
+      "id": "Q57",
+      "status": "BASELINE_DIRECTION",
+      "authority": "v2.0: read original normative clauses; RESEARCH-INDEX is informative",
+      "key": "BASELINE:Q57",
+      "summary": "尊重实际原生控制入口，不人为转移不存在的炮手权限",
+      "source": {
+        "path": "docs/research/RESEARCH-INDEX.md",
+        "line": 125
+      },
+      "source_reference": "ACTOR-06",
+      "aliases": [],
+      "related": [
+        "BASELINE:Q43",
+        "DR-002:DR2-D06"
+      ],
+      "routes": [
+        "LIFE-03",
+        "ENG-09",
+        "AUTH-05"
+      ]
+    },
+    {
+      "namespace": "BASELINE",
+      "id": "Q58",
+      "status": "BASELINE_DIRECTION",
+      "authority": "v2.0: read original normative clauses; RESEARCH-INDEX is informative",
+      "key": "BASELINE:Q58",
+      "summary": "L0 更新规则时暂停决策分析，完成才恢复",
+      "source": {
+        "path": "docs/research/RESEARCH-INDEX.md",
+        "line": 126
+      },
+      "source_reference": "KNOW-09",
+      "aliases": [
+        "规则更新",
+        "更新规则",
+        "规则变化",
+        "rule update"
+      ],
+      "related": [],
+      "routes": [
+        "KNOW-03",
+        "ENG-05"
+      ]
+    },
+    {
+      "namespace": "BASELINE",
+      "id": "Q59",
+      "status": "BASELINE_DIRECTION",
+      "authority": "v2.0: read original normative clauses; RESEARCH-INDEX is informative",
+      "key": "BASELINE:Q59",
+      "summary": "先实证再抽离通用库，反哺 VERA20K、Minecraft、SC2",
+      "source": {
+        "path": "docs/research/RESEARCH-INDEX.md",
+        "line": 127
+      },
+      "source_reference": "REFERENCE §6",
+      "aliases": [],
+      "related": [],
+      "routes": [
+        "HOST-01",
+        "ENG-01",
+        "ENG-13",
+        "ENG-14"
+      ]
+    },
+    {
+      "namespace": "BASELINE",
+      "id": "Q60",
+      "status": "BASELINE_DIRECTION",
+      "authority": "v2.0: read original normative clauses; RESEARCH-INDEX is informative",
+      "key": "BASELINE:Q60",
+      "summary": "提前设计核心符合性及扩展覆盖，当前验证构造优先",
+      "source": {
+        "path": "docs/research/RESEARCH-INDEX.md",
+        "line": 128
+      },
+      "source_reference": "CONFORMANCE §10",
+      "aliases": [],
+      "related": [],
+      "routes": [
+        "ENG-02",
+        "ENG-03",
+        "ENG-04",
+        "ENG-13",
+        "ENG-15"
+      ]
+    },
+    {
+      "namespace": "BASELINE",
+      "id": "Q61",
+      "status": "BASELINE_DIRECTION",
+      "authority": "v2.0: read original normative clauses; RESEARCH-INDEX is informative",
+      "key": "BASELINE:Q61",
+      "summary": "有期限按期返回并终止；无期限则完整范围完成或超时",
+      "source": {
+        "path": "docs/research/RESEARCH-INDEX.md",
+        "line": 129
+      },
+      "source_reference": "KNOW-08、L0-SDK §4",
+      "aliases": [
+        "截止",
+        "超时",
+        "deadline",
+        "time budget"
+      ],
+      "related": [],
+      "routes": [
+        "KNOW-03",
+        "LIFE-04",
+        "ENG-06",
+        "ENG-10",
+        "CAP-05"
+      ]
+    },
+    {
+      "namespace": "BASELINE",
+      "id": "Q62",
+      "status": "BASELINE_DIRECTION",
+      "authority": "v2.0: read original normative clauses; RESEARCH-INDEX is informative",
+      "key": "BASELINE:Q62",
+      "summary": "FATAL 局部隔离，无关合法工作继续",
+      "source": {
+        "path": "docs/research/RESEARCH-INDEX.md",
+        "line": 130
+      },
+      "source_reference": "DIAG-01",
+      "aliases": [
+        "FATAL",
+        "局部隔离",
+        "其他任务继续",
+        "局部问题",
+        "全局阻塞"
+      ],
+      "related": [],
+      "routes": [
+        "ORG-03",
+        "DIAG-01",
+        "AUTH-06"
+      ]
+    },
+    {
+      "namespace": "BASELINE",
+      "id": "Q63",
+      "status": "BASELINE_DIRECTION",
+      "authority": "v2.0: read original normative clauses; RESEARCH-INDEX is informative",
+      "key": "BASELINE:Q63",
+      "summary": "标准/非对称配置，允许识别宿主额外能力，不自行实现作弊",
+      "source": {
+        "path": "docs/research/RESEARCH-INDEX.md",
+        "line": 131
+      },
+      "source_reference": "FAIR-01/02",
+      "aliases": [
+        "非对称",
+        "作弊",
+        "公平性",
+        "asymmetric",
+        "fairness"
+      ],
+      "related": [],
+      "routes": [
+        "HOST-01",
+        "ENG-12"
+      ]
+    },
+    {
+      "namespace": "POST-V2",
+      "id": "Q64",
+      "status": "CONFIRMED_DIRECTION",
+      "authority": "post-v2.0 research direction or governance; no new frozen MUST",
+      "key": "POST-V2:Q64",
+      "summary": "默认标准设计的全部内容和答案；调用者可显式指定返回内容",
+      "source": {
+        "path": "docs/research/POST-V2-DESIGN.md",
+        "line": 13
+      },
+      "source_reference": "[RM-012](../note/SkyLyn-RM-012-决策依据完整性与专业认知.md)",
+      "aliases": [
+        "返回内容",
+        "全部内容",
+        "标准回答",
+        "显式限定返回",
+        "full response"
+      ],
+      "related": [
+        "BASELINE:Q54",
+        "BASELINE:Q61"
+      ],
+      "routes": [
+        "KNOW-01",
+        "KNOW-03",
+        "ENG-06"
+      ],
+      "note": "合法观察范围、全部已得有效候选及截止等仍适用；调用者可以显式限定。"
+    },
+    {
+      "namespace": "POST-V2",
+      "id": "Q65",
+      "status": "CONFIRMED_DIRECTION",
+      "authority": "post-v2.0 research direction or governance; no new frozen MUST",
+      "key": "POST-V2:Q65",
+      "summary": "重点是游戏内行动成本；游戏外计算成本单列；已有有效行动时不因搜索其他可能而空等",
+      "source": {
+        "path": "docs/research/POST-V2-DESIGN.md",
+        "line": 14
+      },
+      "source_reference": "RM-013 §§1、5",
+      "aliases": [],
+      "related": [],
+      "routes": [
+        "VALUE-01",
+        "ORG-08",
+        "ENG-10",
+        "ENG-15"
+      ]
+    },
+    {
+      "namespace": "POST-V2",
+      "id": "Q66",
+      "status": "CONFIRMED_DIRECTION",
+      "authority": "post-v2.0 research direction or governance; no new frozen MUST",
+      "key": "POST-V2:Q66",
+      "summary": "L1–L4 分别具有自身预算意识、信任下层；不集中审批微操",
+      "source": {
+        "path": "docs/research/POST-V2-DESIGN.md",
+        "line": 15
+      },
+      "source_reference": "RM-013 §4",
+      "aliases": [],
+      "related": [
+        "DR-002:DR2-D03"
+      ],
+      "routes": [
+        "VALUE-01",
+        "ORG-08",
+        "AUTH-06",
+        "ENG-15"
+      ]
+    },
+    {
+      "namespace": "POST-V2",
+      "id": "Q67",
+      "status": "CONFIRMED_DIRECTION",
+      "authority": "post-v2.0 research direction or governance; no new frozen MUST",
+      "key": "POST-V2:Q67",
+      "summary": "主要针对 VERA20K 生产单位的原始目的；不强制适用 Minecraft 初始 Actor；权重算法非当前重点",
+      "source": {
+        "path": "docs/research/POST-V2-DESIGN.md",
+        "line": 16
+      },
+      "source_reference": "[RM-014](../note/SkyLyn-RM-014-生产目的溯源与局内决策复盘.md)",
+      "aliases": [
+        "生产目的",
+        "原始目的",
+        "Minecraft初始Actor",
+        "production purpose"
+      ],
+      "related": [],
+      "routes": [
+        "ORG-06",
+        "ENG-08",
+        "ORG-11"
+      ],
+      "note": "领域限定：不强制 Minecraft 初始 Actor；权重算法未冻结。"
+    },
+    {
+      "namespace": "POST-V2",
+      "id": "Q68",
+      "status": "CONFIRMED_DIRECTION",
+      "authority": "post-v2.0 research direction or governance; no new frozen MUST",
+      "key": "POST-V2:Q68",
+      "summary": "L1 同时理解过去、现在、未来；本局实际成败是本局决定依据",
+      "source": {
+        "path": "docs/research/POST-V2-DESIGN.md",
+        "line": 17
+      },
+      "source_reference": "RM-014 §2",
+      "aliases": [],
+      "related": [],
+      "routes": [
+        "VALUE-01",
+        "ENG-11"
+      ]
+    },
+    {
+      "namespace": "POST-V2",
+      "id": "Q69",
+      "status": "QUALIFIED",
+      "authority": "post-v2.0 research direction or governance; no new frozen MUST",
+      "key": "POST-V2:Q69",
+      "summary": "主仓库维护 Rust 公共工具，方便调用及复现；工具本身独立自洽；完整运行框架范围未定",
+      "source": {
+        "path": "docs/research/POST-V2-DESIGN.md",
+        "line": 18
+      },
+      "source_reference": "[RM-015](../note/SkyLyn-RM-015-退化抑制与Rust公共工具库.md)",
+      "aliases": [
+        "Rust公用库",
+        "统一Rust",
+        "统一框架",
+        "公共工具",
+        "共享框架",
+        "Rust library",
+        "common runtime",
+        "必须Rust",
+        "都用Rust",
+        "统一的Rust框架"
+      ],
+      "related": [],
+      "routes": [
+        "ENG-01"
+      ],
+      "note": "独立公共工具方向明确，完整运行框架范围未定，不强制所有领域直接依赖 Rust。"
+    },
+    {
+      "namespace": "POST-V2",
+      "id": "Q70",
+      "status": "GOVERNANCE_DECISION",
+      "authority": "post-v2.0 research direction or governance; no new frozen MUST",
+      "key": "POST-V2:Q70",
+      "summary": "开源复用不限制参赛用途；参赛资格依赛事规则，实际原创贡献应如实披露",
+      "source": {
+        "path": "docs/research/POST-V2-DESIGN.md",
+        "line": 19
+      },
+      "source_reference": "[COMPETITION-POLICY](../../COMPETITION-POLICY.md)",
+      "aliases": [
+        "参赛",
+        "比赛许可",
+        "competition"
+      ],
+      "related": [],
+      "routes": [],
+      "note": "读取对应现行治理政策；不新增许可限制或实时架构权限。"
+    },
+    {
+      "namespace": "POST-V2",
+      "id": "Q71",
+      "status": "GOVERNANCE_DECISION",
+      "authority": "post-v2.0 research direction or governance; no new frozen MUST",
+      "key": "POST-V2:Q71",
+      "summary": "保护公共既有成果，尊重独立新发明；采用标准许可与防御性公开，不另加专利用途限制",
+      "source": {
+        "path": "docs/research/POST-V2-DESIGN.md",
+        "line": 20
+      },
+      "source_reference": "[PATENT-POLICY](../../PATENT-POLICY.md)",
+      "aliases": [
+        "专利",
+        "防御公开",
+        "patent"
+      ],
+      "related": [],
+      "routes": [],
+      "note": "读取对应现行治理政策；不新增许可限制或实时架构权限。"
+    },
+    {
+      "namespace": "POST-V2",
+      "id": "Q72",
+      "status": "GOVERNANCE_DECISION",
+      "authority": "post-v2.0 research direction or governance; no new frozen MUST",
+      "key": "POST-V2:Q72",
+      "summary": "欢迎开放贡献，不垄断他人的独立成果；DCO，不默认要求版权转让；创始人主导官方治理",
+      "source": {
+        "path": "docs/research/POST-V2-DESIGN.md",
+        "line": 21
+      },
+      "source_reference": "[GOVERNANCE](../../GOVERNANCE.md)、[CONTRIBUTING](../../CONTRIBUTING.md)",
+      "aliases": [
+        "DCO",
+        "版权转让",
+        "治理",
+        "governance"
+      ],
+      "related": [],
+      "routes": [],
+      "note": "读取对应现行治理政策；不新增许可限制或实时架构权限。"
+    },
+    {
+      "namespace": "DR-001",
+      "id": "DR-Q01",
+      "status": "CONTEXT_ONLY",
+      "authority": "DR-001 interview summary; read §3 version limits, not frozen v2.1",
+      "key": "DR-001:DR-Q01",
+      "summary": "RTS 长程负担、移动端、行动不便及初学者；访谈仅为非正式观察",
+      "source": {
+        "path": "docs/research/DR-001-ENGINEERING-SUPPLEMENT.zh.md",
+        "line": 74
+      },
+      "source_reference": "RM-016",
+      "aliases": [],
+      "related": [],
+      "routes": [],
+      "note": "研究动机及非正式访谈，不是效果验证。"
+    },
+    {
+      "namespace": "DR-001",
+      "id": "DR-Q02",
+      "status": "CONFIRMED_DIRECTION",
+      "authority": "DR-001 interview summary; read §3 version limits, not frozen v2.1",
+      "key": "DR-001:DR-Q02",
+      "summary": "充分强度是协作的重要基础，不能只强调服从",
+      "source": {
+        "path": "docs/research/DR-001-ENGINEERING-SUPPLEMENT.zh.md",
+        "line": 75
+      },
+      "source_reference": "RM-016、019",
+      "aliases": [],
+      "related": [],
+      "routes": []
+    },
+    {
+      "namespace": "DR-001",
+      "id": "DR-Q03",
+      "status": "CONFIRMED_DIRECTION",
+      "authority": "DR-001 interview summary; read §3 version limits, not frozen v2.1",
+      "key": "DR-001:DR-Q03",
+      "summary": "相对需求的优势；保留资源及未来选择，不只追求胜利",
+      "source": {
+        "path": "docs/research/DR-001-ENGINEERING-SUPPLEMENT.zh.md",
+        "line": 76
+      },
+      "source_reference": "RM-016",
+      "aliases": [],
+      "related": [],
+      "routes": [
+        "VALUE-01"
+      ]
+    },
+    {
+      "namespace": "DR-001",
+      "id": "DR-Q04",
+      "status": "CONFIRMED_DIRECTION",
+      "authority": "DR-001 interview summary; read §3 version limits, not frozen v2.1",
+      "key": "DR-001:DR-Q04",
+      "summary": "L0 专业解释与 L2 过程管理为 L1 减负",
+      "source": {
+        "path": "docs/research/DR-001-ENGINEERING-SUPPLEMENT.zh.md",
+        "line": 77
+      },
+      "source_reference": "RM-017",
+      "aliases": [],
+      "related": [],
+      "routes": []
+    },
+    {
+      "namespace": "DR-001",
+      "id": "DR-Q05",
+      "status": "CONFIRMED_DIRECTION",
+      "authority": "DR-001 interview summary; read §3 version limits, not frozen v2.1",
+      "key": "DR-001:DR-Q05",
+      "summary": "L0 如操作系统、字典、封装和例句",
+      "source": {
+        "path": "docs/research/DR-001-ENGINEERING-SUPPLEMENT.zh.md",
+        "line": 78
+      },
+      "source_reference": "RM-017",
+      "aliases": [],
+      "related": [],
+      "routes": []
+    },
+    {
+      "namespace": "DR-001",
+      "id": "DR-Q06",
+      "status": "CONFIRMED_DIRECTION",
+      "authority": "DR-001 interview summary; read §3 version limits, not frozen v2.1",
+      "key": "DR-001:DR-Q06",
+      "summary": "L1 可有战略偏好；L0/L2 不另立战略目的",
+      "source": {
+        "path": "docs/research/DR-001-ENGINEERING-SUPPLEMENT.zh.md",
+        "line": 79
+      },
+      "source_reference": "RM-016",
+      "aliases": [],
+      "related": [],
+      "routes": []
+    },
+    {
+      "namespace": "DR-001",
+      "id": "DR-Q07",
+      "status": "CONTEXT_ONLY",
+      "authority": "DR-001 interview summary; read §3 version limits, not frozen v2.1",
+      "key": "DR-001:DR-Q07",
+      "summary": "盟军第四关玩家与 AutoPlay 并行工作，作者报告案例",
+      "source": {
+        "path": "docs/research/DR-001-ENGINEERING-SUPPLEMENT.zh.md",
+        "line": 80
+      },
+      "source_reference": "RM-016",
+      "aliases": [],
+      "related": [],
+      "routes": [],
+      "note": "作者报告的示例，不是新的可复现实验或性能结果。"
+    },
+    {
+      "namespace": "DR-001",
+      "id": "DR-Q08",
+      "status": "CONFIRMED_DIRECTION",
+      "authority": "DR-001 interview summary; read §3 version limits, not frozen v2.1",
+      "key": "DR-001:DR-Q08",
+      "summary": "强度、功能覆盖、协调和可复用范式仍需改进",
+      "source": {
+        "path": "docs/research/DR-001-ENGINEERING-SUPPLEMENT.zh.md",
+        "line": 81
+      },
+      "source_reference": "RM-019",
+      "aliases": [],
+      "related": [],
+      "routes": []
+    },
+    {
+      "namespace": "DR-001",
+      "id": "DR-Q09",
+      "status": "CONFIRMED_DIRECTION",
+      "authority": "DR-001 interview summary; read §3 version limits, not frozen v2.1",
+      "key": "DR-001:DR-Q09",
+      "summary": "从规则理解出发的代码驱动智能，避免固定全局流程",
+      "source": {
+        "path": "docs/research/DR-001-ENGINEERING-SUPPLEMENT.zh.md",
+        "line": 82
+      },
+      "source_reference": "RM-016、017、019",
+      "aliases": [],
+      "related": [],
+      "routes": []
+    },
+    {
+      "namespace": "DR-001",
+      "id": "DR-Q10",
+      "status": "CONFIRMED_DIRECTION",
+      "authority": "DR-001 interview summary; read §3 version limits, not frozen v2.1",
+      "key": "DR-001:DR-Q10",
+      "summary": "减少不必要硬编码；兼顾独立 BOT 与协作减负",
+      "source": {
+        "path": "docs/research/DR-001-ENGINEERING-SUPPLEMENT.zh.md",
+        "line": 83
+      },
+      "source_reference": "RM-016、017、019",
+      "aliases": [],
+      "related": [],
+      "routes": []
+    },
+    {
+      "namespace": "DR-001",
+      "id": "DR-Q11",
+      "status": "CONFIRMED_DIRECTION",
+      "authority": "DR-001 interview summary; read §3 version limits, not frozen v2.1",
+      "key": "DR-001:DR-Q11",
+      "summary": "生产/战斗/能力门控与意图配置，不提倡刻意削弱能力",
+      "source": {
+        "path": "docs/research/DR-001-ENGINEERING-SUPPLEMENT.zh.md",
+        "line": 84
+      },
+      "source_reference": "RM-016",
+      "aliases": [],
+      "related": [],
+      "routes": [
+        "AUTH-01"
+      ]
+    },
+    {
+      "namespace": "DR-001",
+      "id": "DR-Q12",
+      "status": "CONFIRMED_DIRECTION",
+      "authority": "DR-001 interview summary; read §3 version limits, not frozen v2.1",
+      "key": "DR-001:DR-Q12",
+      "summary": "即使 L1 判断较差，仍尊重其合法有效决定；L0/L2 客观",
+      "source": {
+        "path": "docs/research/DR-001-ENGINEERING-SUPPLEMENT.zh.md",
+        "line": 85
+      },
+      "source_reference": "RM-016",
+      "aliases": [],
+      "related": [],
+      "routes": [
+        "AUTH-02",
+        "AUTH-03"
+      ]
+    },
+    {
+      "namespace": "DR-001",
+      "id": "DR-Q13",
+      "status": "CONFIRMED_DIRECTION",
+      "authority": "DR-001 interview summary; read §3 version limits, not frozen v2.1",
+      "key": "DR-001:DR-Q13",
+      "summary": "职责内自洽与量化单一场景评价；不宣称数学全局最优",
+      "source": {
+        "path": "docs/research/DR-001-ENGINEERING-SUPPLEMENT.zh.md",
+        "line": 86
+      },
+      "source_reference": "RM-016、019",
+      "aliases": [],
+      "related": [],
+      "routes": [
+        "ENG-02"
+      ]
+    },
+    {
+      "namespace": "DR-001",
+      "id": "DR-Q14",
+      "status": "CONFIRMED_DIRECTION",
+      "authority": "DR-001 interview summary; read §3 version limits, not frozen v2.1",
+      "key": "DR-001:DR-Q14",
+      "summary": "工具、组件、框架、开发方法及复用模型均希望发展",
+      "source": {
+        "path": "docs/research/DR-001-ENGINEERING-SUPPLEMENT.zh.md",
+        "line": 87
+      },
+      "source_reference": "RM-019",
+      "aliases": [],
+      "related": [],
+      "routes": [
+        "ENG-01"
+      ]
+    },
+    {
+      "namespace": "DR-001",
+      "id": "DR-Q15",
+      "status": "CONFIRMED_DIRECTION",
+      "authority": "DR-001 interview summary; read §3 version limits, not frozen v2.1",
+      "key": "DR-001:DR-Q15",
+      "summary": "默认持续提醒，显式禁止例外；Actor 理解自身可能死亡",
+      "source": {
+        "path": "docs/research/DR-001-ENGINEERING-SUPPLEMENT.zh.md",
+        "line": 88
+      },
+      "source_reference": "RM-016",
+      "aliases": [],
+      "related": [],
+      "routes": [
+        "AUTH-04",
+        "DIAG-01"
+      ]
+    },
+    {
+      "namespace": "DR-001",
+      "id": "DR-Q16",
+      "status": "CONFIRMED_DIRECTION",
+      "authority": "DR-001 interview summary; read §3 version limits, not frozen v2.1",
+      "key": "DR-001:DR-Q16",
+      "summary": "员工式自主选择；可咨询，未获附加指示仍在既有授权内工作",
+      "source": {
+        "path": "docs/research/DR-001-ENGINEERING-SUPPLEMENT.zh.md",
+        "line": 89
+      },
+      "source_reference": "RM-016",
+      "aliases": [],
+      "related": [],
+      "routes": [
+        "AUTH-02",
+        "AUTH-03",
+        "AUTH-06"
+      ]
+    },
+    {
+      "namespace": "DR-001",
+      "id": "DR-Q17",
+      "status": "CONFIRMED_DIRECTION",
+      "authority": "DR-001 interview summary; read §3 version limits, not frozen v2.1",
+      "key": "DR-001:DR-Q17",
+      "summary": "L1 可将管理选择托管给 L2",
+      "source": {
+        "path": "docs/research/DR-001-ENGINEERING-SUPPLEMENT.zh.md",
+        "line": 90
+      },
+      "source_reference": "RM-016、018",
+      "aliases": [],
+      "related": [],
+      "routes": []
+    },
+    {
+      "namespace": "DR-001",
+      "id": "DR-Q18",
+      "status": "CONFIRMED_DIRECTION",
+      "authority": "DR-001 interview summary; read §3 version limits, not frozen v2.1",
+      "key": "DR-001:DR-Q18",
+      "summary": "从实际实现汇总可自由组合的标准模板",
+      "source": {
+        "path": "docs/research/DR-001-ENGINEERING-SUPPLEMENT.zh.md",
+        "line": 91
+      },
+      "source_reference": "RM-019",
+      "aliases": [],
+      "related": [],
+      "routes": [
+        "ENG-01"
+      ]
+    },
+    {
+      "namespace": "DR-001",
+      "id": "DR-Q19",
+      "status": "CONFIRMED_DIRECTION",
+      "authority": "DR-001 interview summary; read §3 version limits, not frozen v2.1",
+      "key": "DR-001:DR-Q19",
+      "summary": "每次 L1 思考可见尚未解除的显式警告",
+      "source": {
+        "path": "docs/research/DR-001-ENGINEERING-SUPPLEMENT.zh.md",
+        "line": 92
+      },
+      "source_reference": "RM-016",
+      "aliases": [],
+      "related": [],
+      "routes": [
+        "DIAG-01"
+      ]
+    },
+    {
+      "namespace": "DR-001",
+      "id": "DR-Q20",
+      "status": "CONFIRMED_DIRECTION",
+      "authority": "DR-001 interview summary; read §3 version limits, not frozen v2.1",
+      "key": "DR-001:DR-Q20",
+      "summary": "Actor 状态变化后仍须具备风险判断与工作能力",
+      "source": {
+        "path": "docs/research/DR-001-ENGINEERING-SUPPLEMENT.zh.md",
+        "line": 93
+      },
+      "source_reference": "RM-016",
+      "aliases": [],
+      "related": [],
+      "routes": []
+    },
+    {
+      "namespace": "DR-001",
+      "id": "DR-Q21",
+      "status": "CONFIRMED_DIRECTION",
+      "authority": "DR-001 interview summary; read §3 version limits, not frozen v2.1",
+      "key": "DR-001:DR-Q21",
+      "summary": "既有机制：L3 上报、L2 持久化处理、L1 使用事实",
+      "source": {
+        "path": "docs/research/DR-001-ENGINEERING-SUPPLEMENT.zh.md",
+        "line": 94
+      },
+      "source_reference": "RM-016、018",
+      "aliases": [],
+      "related": [],
+      "routes": [
+        "ORG-02"
+      ]
+    },
+    {
+      "namespace": "DR-001",
+      "id": "DR-Q22",
+      "status": "CONFIRMED_DIRECTION",
+      "authority": "DR-001 interview summary; read §3 version limits, not frozen v2.1",
+      "key": "DR-001:DR-Q22",
+      "summary": "L2 应分配；未分配时 L3 依法择优，不转嫁组织失误",
+      "source": {
+        "path": "docs/research/DR-001-ENGINEERING-SUPPLEMENT.zh.md",
+        "line": 95
+      },
+      "source_reference": "RM-016、018",
+      "aliases": [],
+      "related": [],
+      "routes": []
+    },
+    {
+      "namespace": "DR-001",
+      "id": "DR-Q23",
+      "status": "CONFIRMED_DIRECTION",
+      "authority": "DR-001 interview summary; read §3 version limits, not frozen v2.1",
+      "key": "DR-001:DR-Q23",
+      "summary": "L0 可查询 L3/L4 的实际实现能力",
+      "source": {
+        "path": "docs/research/DR-001-ENGINEERING-SUPPLEMENT.zh.md",
+        "line": 96
+      },
+      "source_reference": "RM-017",
+      "aliases": [],
+      "related": [],
+      "routes": [
+        "CAP-02",
+        "CAP-04"
+      ]
+    },
+    {
+      "namespace": "DR-001",
+      "id": "DR-Q24",
+      "status": "CONFIRMED_DIRECTION",
+      "authority": "DR-001 interview summary; read §3 version limits, not frozen v2.1",
+      "key": "DR-001:DR-Q24",
+      "summary": "允许行为级不同实现及成熟度共存，L0 标注状态",
+      "source": {
+        "path": "docs/research/DR-001-ENGINEERING-SUPPLEMENT.zh.md",
+        "line": 97
+      },
+      "source_reference": "RM-017、019",
+      "aliases": [],
+      "related": [],
+      "routes": [
+        "CAP-02",
+        "CAP-04"
+      ]
+    },
+    {
+      "namespace": "DR-001",
+      "id": "DR-Q25",
+      "status": "CONFIRMED_DIRECTION",
+      "authority": "DR-001 interview summary; read §3 version limits, not frozen v2.1",
+      "key": "DR-001:DR-Q25",
+      "summary": "多个可量化场景验证功能而非仅看完整对局",
+      "source": {
+        "path": "docs/research/DR-001-ENGINEERING-SUPPLEMENT.zh.md",
+        "line": 98
+      },
+      "source_reference": "RM-017、019",
+      "aliases": [],
+      "related": [],
+      "routes": [
+        "CAP-02",
+        "ENG-02",
+        "ENG-03",
+        "ENG-04",
+        "ENG-13"
+      ]
+    },
+    {
+      "namespace": "DR-001",
+      "id": "DR-Q26",
+      "status": "PARTIAL_OR_OPEN",
+      "authority": "DR-001 interview summary; read §3 version limits, not frozen v2.1",
+      "key": "DR-001:DR-Q26",
+      "summary": "组合成熟度尚不确定；希望 L0 适配建立在可组合工具上",
+      "source": {
+        "path": "docs/research/DR-001-ENGINEERING-SUPPLEMENT.zh.md",
+        "line": 99
+      },
+      "source_reference": "RM-017、019",
+      "aliases": [
+        "组合成熟度",
+        "组合能力成熟",
+        "composition maturity"
+      ],
+      "related": [
+        "DR-002:DR2-D05",
+        "DR-002:DR2-D07"
+      ],
+      "routes": [
+        "CAP-02",
+        "CAP-03",
+        "ENG-07",
+        "ENG-14",
+        "CAP-05"
+      ],
+      "note": "组合工具方向明确；组合成熟度管理尚未决定。"
+    },
+    {
+      "namespace": "DR-001",
+      "id": "DR-Q27",
+      "status": "PARTIAL_OR_OPEN",
+      "authority": "DR-001 interview summary; read §3 version limits, not frozen v2.1",
+      "key": "DR-001:DR-Q27",
+      "summary": "原题实验方案 B 可以使用；通用选型/门控政策未定",
+      "source": {
+        "path": "docs/research/DR-001-ENGINEERING-SUPPLEMENT.zh.md",
+        "line": 100
+      },
+      "source_reference": "RM-017",
+      "aliases": [
+        "通用门控",
+        "通用选型",
+        "方案B",
+        "general gate"
+      ],
+      "related": [],
+      "routes": [
+        "CAP-02"
+      ],
+      "note": "仅允许原题实验方案 B；通用门控和选型未获确认，勿猜方案细节。"
+    },
+    {
+      "namespace": "DR-001",
+      "id": "DR-Q28",
+      "status": "CONFIRMED_DIRECTION",
+      "authority": "DR-001 interview summary; read §3 version limits, not frozen v2.1",
+      "key": "DR-001:DR-Q28",
+      "summary": "测试产生的经验属于 L0",
+      "source": {
+        "path": "docs/research/DR-001-ENGINEERING-SUPPLEMENT.zh.md",
+        "line": 101
+      },
+      "source_reference": "RM-017",
+      "aliases": [],
+      "related": [],
+      "routes": [
+        "KNOW-02",
+        "ENG-12"
+      ]
+    },
+    {
+      "namespace": "DR-001",
+      "id": "DR-Q29",
+      "status": "QUALIFIED",
+      "authority": "DR-001 interview summary; read §3 version limits, not frozen v2.1",
+      "key": "DR-001:DR-Q29",
+      "summary": "盖棺定论；L0 不负责正常游戏中主动积累经验认知",
+      "source": {
+        "path": "docs/research/DR-001-ENGINEERING-SUPPLEMENT.zh.md",
+        "line": 102
+      },
+      "source_reference": "RM-017",
+      "aliases": [
+        "经验积累",
+        "运行时学习",
+        "盖棺定论",
+        "自动学习",
+        "经验生成",
+        "runtime learning",
+        "online learning"
+      ],
+      "related": [
+        "DR-001:DR-Q28",
+        "DR-001:DR-Q30",
+        "DR-001:DR-Q32",
+        "BASELINE:Q28",
+        "BASELINE:Q29"
+      ],
+      "routes": [
+        "KNOW-02",
+        "ENG-12"
+      ],
+      "note": "DR-001 §3 的已确定经验运行配置；不能静默删除 v2.0 可选经验服务。"
+    },
+    {
+      "namespace": "DR-001",
+      "id": "DR-Q30",
+      "status": "CONFIRMED_DIRECTION",
+      "authority": "DR-001 interview summary; read §3 version limits, not frozen v2.1",
+      "key": "DR-001:DR-Q30",
+      "summary": "工具级条件向量与经验反馈，允许符合条件的复用",
+      "source": {
+        "path": "docs/research/DR-001-ENGINEERING-SUPPLEMENT.zh.md",
+        "line": 103
+      },
+      "source_reference": "RM-017",
+      "aliases": [],
+      "related": [],
+      "routes": [
+        "KNOW-02",
+        "ENG-12"
+      ]
+    },
+    {
+      "namespace": "DR-001",
+      "id": "DR-Q31",
+      "status": "CONFIRMED_DIRECTION",
+      "authority": "DR-001 interview summary; read §3 version limits, not frozen v2.1",
+      "key": "DR-001:DR-Q31",
+      "summary": "严格条件；粗略条件下的结果必须显式声明",
+      "source": {
+        "path": "docs/research/DR-001-ENGINEERING-SUPPLEMENT.zh.md",
+        "line": 104
+      },
+      "source_reference": "RM-017",
+      "aliases": [],
+      "related": [],
+      "routes": [
+        "KNOW-02",
+        "ENG-12"
+      ]
+    },
+    {
+      "namespace": "DR-001",
+      "id": "DR-Q32",
+      "status": "CONFIRMED_DIRECTION",
+      "authority": "DR-001 interview summary; read §3 version limits, not frozen v2.1",
+      "key": "DR-001:DR-Q32",
+      "summary": "内部显式标记；开发、基准、评价、成熟后结构化持久",
+      "source": {
+        "path": "docs/research/DR-001-ENGINEERING-SUPPLEMENT.zh.md",
+        "line": 105
+      },
+      "source_reference": "RM-017、019",
+      "aliases": [],
+      "related": [],
+      "routes": [
+        "KNOW-02",
+        "ENG-12"
+      ]
+    },
+    {
+      "namespace": "DR-001",
+      "id": "DR-Q33",
+      "status": "CONFIRMED_DIRECTION",
+      "authority": "DR-001 interview summary; read §3 version limits, not frozen v2.1",
+      "key": "DR-001:DR-Q33",
+      "summary": "理论与实际经验的战略取舍由 L1 决定",
+      "source": {
+        "path": "docs/research/DR-001-ENGINEERING-SUPPLEMENT.zh.md",
+        "line": 106
+      },
+      "source_reference": "RM-016、017",
+      "aliases": [],
+      "related": [],
+      "routes": [
+        "KNOW-01",
+        "KNOW-02"
+      ]
+    },
+    {
+      "namespace": "DR-001",
+      "id": "DR-Q34",
+      "status": "CONFIRMED_DIRECTION",
+      "authority": "DR-001 interview summary; read §3 version limits, not frozen v2.1",
+      "key": "DR-001:DR-Q34",
+      "summary": "教学可行但不是目前重点；观察行为也可能学习",
+      "source": {
+        "path": "docs/research/DR-001-ENGINEERING-SUPPLEMENT.zh.md",
+        "line": 107
+      },
+      "source_reference": "RM-016",
+      "aliases": [],
+      "related": [],
+      "routes": []
+    },
+    {
+      "namespace": "DR-001",
+      "id": "DR-Q35",
+      "status": "CONFIRMED_DIRECTION",
+      "authority": "DR-001 interview summary; read §3 version limits, not frozen v2.1",
+      "key": "DR-001:DR-Q35",
+      "summary": "预生产协作池；生产目的溯源；L3 直接查询已有服务资源",
+      "source": {
+        "path": "docs/research/DR-001-ENGINEERING-SUPPLEMENT.zh.md",
+        "line": 108
+      },
+      "source_reference": "RM-018",
+      "aliases": [],
+      "related": [],
+      "routes": [
+        "ORG-04",
+        "ORG-05",
+        "ORG-06",
+        "ORG-11"
+      ]
+    },
+    {
+      "namespace": "DR-001",
+      "id": "DR-Q36",
+      "status": "CONFIRMED_DIRECTION",
+      "authority": "DR-001 interview summary; read §3 version limits, not frozen v2.1",
+      "key": "DR-001:DR-Q36",
+      "summary": "预留最小行动组、兼容调拨；无闲置时 L2 裁决",
+      "source": {
+        "path": "docs/research/DR-001-ENGINEERING-SUPPLEMENT.zh.md",
+        "line": 109
+      },
+      "source_reference": "RM-018",
+      "aliases": [],
+      "related": [],
+      "routes": [
+        "ORG-04",
+        "ORG-05",
+        "ORG-11"
+      ]
+    },
+    {
+      "namespace": "DR-001",
+      "id": "DR-Q37",
+      "status": "CONFIRMED_DIRECTION",
+      "authority": "DR-001 interview summary; read §3 version limits, not frozen v2.1",
+      "key": "DR-001:DR-Q37",
+      "summary": "通用服务接口、防退化及消融实验",
+      "source": {
+        "path": "docs/research/DR-001-ENGINEERING-SUPPLEMENT.zh.md",
+        "line": 110
+      },
+      "source_reference": "RM-018、019",
+      "aliases": [],
+      "related": [],
+      "routes": [
+        "ENG-01",
+        "ENG-02",
+        "ENG-03",
+        "ENG-13"
+      ]
+    },
+    {
+      "namespace": "DR-001",
+      "id": "DR-Q38",
+      "status": "CONFIRMED_DIRECTION",
+      "authority": "DR-001 interview summary; read §3 version limits, not frozen v2.1",
+      "key": "DR-001:DR-Q38",
+      "summary": "当前池职责第一；超范围工作由 L2 重新划分",
+      "source": {
+        "path": "docs/research/DR-001-ENGINEERING-SUPPLEMENT.zh.md",
+        "line": 111
+      },
+      "source_reference": "RM-016、018",
+      "aliases": [],
+      "related": [],
+      "routes": [
+        "ORG-05",
+        "ORG-06",
+        "ORG-11"
+      ]
+    },
+    {
+      "namespace": "DR-001",
+      "id": "DR-Q39",
+      "status": "QUALIFIED",
+      "authority": "DR-001 interview summary; read §3 version limits, not frozen v2.1",
+      "key": "DR-001:DR-Q39",
+      "summary": "任务外意外需上报协调；共享 L0 降低开销，毫秒预期未测",
+      "source": {
+        "path": "docs/research/DR-001-ENGINEERING-SUPPLEMENT.zh.md",
+        "line": 112
+      },
+      "source_reference": "RM-016",
+      "aliases": [],
+      "related": [],
+      "routes": [
+        "AUTH-04"
+      ],
+      "note": "共享计算、超界协调方向明确；毫秒性能仍未实测。"
+    },
+    {
+      "namespace": "DR-001",
+      "id": "DR-Q40",
+      "status": "CONFIRMED_DIRECTION",
+      "authority": "DR-001 interview summary; read §3 version limits, not frozen v2.1",
+      "key": "DR-001:DR-Q40",
+      "summary": "L2 充分授权，依据可做/不可做范围决定上报",
+      "source": {
+        "path": "docs/research/DR-001-ENGINEERING-SUPPLEMENT.zh.md",
+        "line": 113
+      },
+      "source_reference": "RM-016",
+      "aliases": [],
+      "related": [],
+      "routes": [
+        "AUTH-04"
+      ]
+    },
+    {
+      "namespace": "DR-001",
+      "id": "DR-Q41",
+      "status": "CONFIRMED_DIRECTION",
+      "authority": "DR-001 interview summary; read §3 version limits, not frozen v2.1",
+      "key": "DR-001:DR-Q41",
+      "summary": "等待保持有效原任务；高影响单位细粒度授权",
+      "source": {
+        "path": "docs/research/DR-001-ENGINEERING-SUPPLEMENT.zh.md",
+        "line": 114
+      },
+      "source_reference": "RM-016",
+      "aliases": [],
+      "related": [],
+      "routes": [
+        "AUTH-04",
+        "LIFE-01",
+        "ORG-08"
+      ]
+    },
+    {
+      "namespace": "DR-001",
+      "id": "DR-Q42",
+      "status": "QUALIFIED",
+      "authority": "DR-001 interview summary; read §3 version limits, not frozen v2.1",
+      "key": "DR-001:DR-Q42",
+      "summary": "线程池类比、最低/标准/条件扩充容量",
+      "source": {
+        "path": "docs/research/DR-001-ENGINEERING-SUPPLEMENT.zh.md",
+        "line": 115
+      },
+      "source_reference": "RM-018",
+      "aliases": [],
+      "related": [
+        "DR-002:DR2-D04",
+        "DR-002:DR2-D08"
+      ],
+      "routes": [
+        "ORG-04",
+        "ORG-07",
+        "ORG-10"
+      ],
+      "note": "最小/标准/条件扩容只是例子，12辆上限为历史暂定解释。D04 明确其他数量、比例、零预留亦可。"
+    },
+    {
+      "namespace": "DR-001",
+      "id": "DR-Q43",
+      "status": "PARTIAL_OR_OPEN",
+      "authority": "DR-001 interview summary; read §3 version limits, not frozen v2.1",
+      "key": "DR-001:DR-Q43",
+      "summary": "“L1如果显式运行的话L2自行组织”；暂按管理授权解释",
+      "source": {
+        "path": "docs/research/DR-001-ENGINEERING-SUPPLEMENT.zh.md",
+        "line": 116
+      },
+      "source_reference": "RM-016、018",
+      "aliases": [
+        "显式运行",
+        "explicit running"
+      ],
+      "related": [
+        "DR-001:DR-Q17",
+        "DR-002:DR2-D04",
+        "DR-002:DR2-D08"
+      ],
+      "routes": [],
+      "note": "确切原话的语义有歧义；不能把暂定管理授权解释当成批准。"
+    },
+    {
+      "namespace": "DR-001",
+      "id": "DR-Q44",
+      "status": "CONFIRMED_DIRECTION",
+      "authority": "DR-001 interview summary; read §3 version limits, not frozen v2.1",
+      "key": "DR-001:DR-Q44",
+      "summary": "L1 可用 IF/ELSE/THEN 条件策略，不锁定容量口径",
+      "source": {
+        "path": "docs/research/DR-001-ENGINEERING-SUPPLEMENT.zh.md",
+        "line": 117
+      },
+      "source_reference": "RM-018",
+      "aliases": [],
+      "related": [
+        "DR-002:DR2-D04",
+        "DR-002:DR2-D08"
+      ],
+      "routes": [
+        "ORG-07",
+        "ORG-10"
+      ]
+    },
+    {
+      "namespace": "DR-001",
+      "id": "DR-Q45",
+      "status": "CONFIRMED_DIRECTION",
+      "authority": "DR-001 interview summary; read §3 version limits, not frozen v2.1",
+      "key": "DR-001:DR-Q45",
+      "summary": "允许嵌套；管理工具由 L0 实现、L2 使用",
+      "source": {
+        "path": "docs/research/DR-001-ENGINEERING-SUPPLEMENT.zh.md",
+        "line": 118
+      },
+      "source_reference": "RM-018、019",
+      "aliases": [],
+      "related": [
+        "DR-002:DR2-D04",
+        "DR-002:DR2-D05",
+        "DR-002:DR2-D08"
+      ],
+      "routes": [
+        "ORG-07",
+        "ENG-01",
+        "ORG-10"
+      ]
+    },
+    {
+      "namespace": "DR-001",
+      "id": "DR-S01",
+      "status": "QUALIFIED",
+      "authority": "DR-001 interview summary; read §3 version limits, not frozen v2.1",
+      "key": "DR-001:DR-S01",
+      "summary": "显式指定必须；有效职责内未指定细节最大自治，信任下层能力",
+      "source": {
+        "path": "docs/research/DR-001-ENGINEERING-SUPPLEMENT.zh.md",
+        "line": 119
+      },
+      "source_reference": "RM-016–019",
+      "aliases": [
+        "没有明确指定",
+        "没有指定",
+        "没告诉",
+        "不告诉",
+        "没给指令",
+        "没写方法",
+        "上层不懂",
+        "上层不指定",
+        "自己决定",
+        "默认自治",
+        "默认委托",
+        "自由选择方法",
+        "unspecified method",
+        "no instruction",
+        "没有指令",
+        "没指令",
+        "上层未指定",
+        "上层沉默",
+        "L1没说",
+        "L1没有告诉"
+      ],
+      "related": [
+        "BASELINE:Q09",
+        "BASELINE:Q46",
+        "DR-002:DR2-D01",
+        "DR-002:DR2-D03"
+      ],
+      "routes": [
+        "AUTH-02",
+        "AUTH-03",
+        "AUTH-06"
+      ],
+      "note": "DR-001 §3 版本关系：仅在有效任务与合法默认委托内自主，无默示新控制权。"
+    },
+    {
+      "namespace": "DR-002",
+      "id": "DR2-D01",
+      "status": "CONFIRMED_DIRECTION",
+      "authority": "DR-002 §1 maintainer direction; candidate A/P/M details and §6 version boundary remain separate",
+      "key": "DR-002:DR2-D01",
+      "summary": "L1、L2、L3、L4 在共同目的、合法授权及互相信任的前提下各自独立工作，合理交互。",
+      "source": {
+        "path": "docs/research/DR-002-ENGINEERING-SUPPLEMENT.zh.md",
+        "line": 13
+      },
+      "source_reference": null,
+      "aliases": [
+        "五层各自",
+        "五层职责",
+        "职责边界",
+        "五层解耦",
+        "五层独立",
+        "五层进程",
+        "五个进程",
+        "每层都要模块化",
+        "five layers",
+        "five processes",
+        "五层必须"
+      ],
+      "related": [],
+      "routes": [
+        "AUTH-02",
+        "AUTH-03",
+        "ORG-09",
+        "AUTH-06",
+        "ENG-15"
+      ]
+    },
+    {
+      "namespace": "DR-002",
+      "id": "DR2-D02",
+      "status": "CONFIRMED_DIRECTION",
+      "authority": "DR-002 §1 maintainer direction; candidate A/P/M details and §6 version boundary remain separate",
+      "key": "DR-002:DR2-D02",
+      "summary": "上层有足够精细的控制能力；L1 可以直接向 L4 提交精细原生操作意图。跨层直接控制是可选方法，不是默认或必经路径。",
+      "source": {
+        "path": "docs/research/DR-002-ENGINEERING-SUPPLEMENT.zh.md",
+        "line": 14
+      },
+      "source_reference": null,
+      "aliases": [
+        "L1直接指挥L4",
+        "L1能直接",
+        "L1可以直接",
+        "L1直接向L4",
+        "L1跨层",
+        "跨层控制",
+        "越级控制",
+        "跨层直接",
+        "谭雅",
+        "精细化操作",
+        "direct L1 to L4"
+      ],
+      "related": [
+        "DR-002:DR2-D03",
+        "DR-002:DR2-D06"
+      ],
+      "routes": [
+        "EXEC-01",
+        "ENG-09",
+        "AUTH-05"
+      ],
+      "note": "一般 L1→L4 直接精细控制是确认的下一版本方向；A03 移交协议仍候选，v2.0 不静默改变。"
+    },
+    {
+      "namespace": "DR-002",
+      "id": "DR2-D03",
+      "status": "CONFIRMED_DIRECTION",
+      "authority": "DR-002 §1 maintainer direction; candidate A/P/M details and §6 version boundary remain separate",
+      "key": "DR-002:DR2-D03",
+      "summary": "多余的下层请示、批准、调度请求和上层监控、约束、替代决定都会增加整个组织的负担；应考虑其代价，而非禁止跨层通信。",
+      "source": {
+        "path": "docs/research/DR-002-ENGINEERING-SUPPLEMENT.zh.md",
+        "line": 15
+      },
+      "source_reference": null,
+      "aliases": [
+        "过度干预",
+        "过分干预",
+        "逐层审批",
+        "每次请示",
+        "每一步都",
+        "组织负担",
+        "审批压力",
+        "上层微管",
+        "微观控制",
+        "micromanagement",
+        "every action approval"
+      ],
+      "related": [],
+      "routes": [
+        "AUTH-02",
+        "AUTH-04",
+        "VALUE-01",
+        "DIAG-01",
+        "ORG-08",
+        "ORG-09",
+        "LIFE-04",
+        "ENG-10",
+        "AUTH-05",
+        "AUTH-06",
+        "ENG-15"
+      ]
+    },
+    {
+      "namespace": "DR-002",
+      "id": "DR2-D04",
+      "status": "CONFIRMED_DIRECTION",
+      "authority": "DR-002 §1 maintainer direction; candidate A/P/M details and §6 version boundary remain separate",
+      "key": "DR-002:DR2-D04",
+      "summary": "L1 使用 L0 提供的工具编排、调整 L2 的组织政策；比例、固定数量、指定类型、指定个体、最低保留、共享、动态扩缩只是选择，不是固定模板。",
+      "source": {
+        "path": "docs/research/DR-002-ENGINEERING-SUPPLEMENT.zh.md",
+        "line": 16
+      },
+      "source_reference": null,
+      "aliases": [
+        "运输池",
+        "10%",
+        "5%",
+        "15%",
+        "8个运输",
+        "8辆IFV",
+        "4辆运输",
+        "零预留",
+        "不预留",
+        "最低预留",
+        "资源池比例",
+        "固定数量",
+        "线程池式",
+        "zero reserve",
+        "transport pool"
+      ],
+      "related": [
+        "DR-001:DR-Q42",
+        "DR-001:DR-Q44",
+        "DR-002:DR2-D08"
+      ],
+      "routes": [
+        "ORG-04",
+        "ORG-05",
+        "ORG-06",
+        "ORG-07",
+        "ENG-08",
+        "ORG-10",
+        "ORG-11"
+      ],
+      "note": "比例、数量、指定个体、共享、零预留均可；无固定阈值或 DSL。"
+    },
+    {
+      "namespace": "DR-002",
+      "id": "DR2-D05",
+      "status": "CONFIRMED_DIRECTION",
+      "authority": "DR-002 §1 maintainer direction; candidate A/P/M details and §6 version boundary remain separate",
+      "key": "DR-002:DR2-D05",
+      "summary": "L0 必须面向模块化、可注册、可发现、可组合的工程设计；加入新的已知语义应尽可能复用其他层，无须重写每层。L1–L4 不要求同等程度的插件化，仍须解耦职责、状态和运行路径。",
+      "source": {
+        "path": "docs/research/DR-002-ENGINEERING-SUPPLEMENT.zh.md",
+        "line": 17
+      },
+      "source_reference": null,
+      "aliases": [
+        "L0模块化",
+        "L0注册",
+        "L0插入",
+        "插件管理",
+        "mod管理器",
+        "总线",
+        "热插拔",
+        "dynamic plugin",
+        "modular L0",
+        "所有层都必须模块化",
+        "每层必须插件化",
+        "插件化",
+        "L0新模块"
+      ],
+      "related": [
+        "BASELINE:Q44",
+        "DR-002:DR2-D07"
+      ],
+      "routes": [
+        "CAP-01",
+        "ENG-01",
+        "ENG-07",
+        "ENG-14",
+        "CAP-04",
+        "CAP-05",
+        "ENG-15"
+      ]
+    },
+    {
+      "namespace": "DR-002",
+      "id": "DR2-D06",
+      "status": "CONFIRMED_DIRECTION",
+      "authority": "DR-002 §1 maintainer direction; candidate A/P/M details and §6 version boundary remain separate",
+      "key": "DR-002:DR2-D06",
+      "summary": "控制权颗粒度依赖真实场景与控制拓扑，不强制按能力拆分。Minecraft 中把一个 Actor 的行为分割交给不同控制者通常会产生问题；有多个可独立控制能力的载具则可以适当拆分。是否独立以实际 Host 机制验证。",
+      "source": {
+        "path": "docs/research/DR-002-ENGINEERING-SUPPLEMENT.zh.md",
+        "line": 18
+      },
+      "source_reference": null,
+      "aliases": [
+        "控制颗粒度",
+        "只接管",
+        "部分能力",
+        "多个开火能力",
+        "多个独立入口",
+        "能力拆分",
+        "分别控制",
+        "独立控制",
+        "Minecraft单个",
+        "分开控制",
+        "partial control",
+        "control granularity"
+      ],
+      "related": [
+        "BASELINE:Q43",
+        "BASELINE:Q57",
+        "DR-002:DR2-D02"
+      ],
+      "routes": [
+        "LIFE-03",
+        "CAP-03",
+        "EXEC-01",
+        "ENG-09",
+        "AUTH-05",
+        "ENG-15"
+      ]
+    },
+    {
+      "namespace": "DR-002",
+      "id": "DR2-D07",
+      "status": "CONFIRMED_DIRECTION",
+      "authority": "DR-002 §1 maintainer direction; candidate A/P/M details and §6 version boundary remain separate",
+      "key": "DR-002:DR2-D07",
+      "summary": "L0 对同一对象可提供多个信息维度、不同精细度的机制描述、丰富分类和标准化工具方法。优先用可组合、语义明确的细颗粒度机制，而不把玩法标签作为唯一理解入口。新对象仍有已知属性时保留相应理解与有证据的能力，未知效果单独表示。",
+      "source": {
+        "path": "docs/research/DR-002-ENGINEERING-SUPPLEMENT.zh.md",
+        "line": 19
+      },
+      "source_reference": null,
+      "aliases": [
+        "外星武器",
+        "手枪",
+        "霰弹枪",
+        "狙击枪",
+        "开火速度",
+        "射速",
+        "新武器",
+        "伤害射程",
+        "多信息维度",
+        "多精度",
+        "多维度",
+        "颗粒度机制",
+        "新对象",
+        "未知特效",
+        "未知效果",
+        "标签识别",
+        "分类标签",
+        "alien weapon",
+        "semantic projection",
+        "multiple views",
+        "fine grained mechanism",
+        "陌生名称",
+        "不认识的对象",
+        "不认识的武器",
+        "没有标签",
+        "标签未知",
+        "已知属性"
+      ],
+      "related": [
+        "BASELINE:Q44",
+        "BASELINE:Q50",
+        "DR-002:DR2-D05"
+      ],
+      "routes": [
+        "CAP-01",
+        "CAP-03",
+        "HOST-01",
+        "ENG-05",
+        "ENG-14",
+        "CAP-04",
+        "CAP-05",
+        "ENG-15"
+      ]
+    },
+    {
+      "namespace": "DR-002",
+      "id": "DR2-D08",
+      "status": "CONFIRMED_DIRECTION",
+      "authority": "DR-002 §1 maintainer direction; candidate A/P/M details and §6 version boundary remain separate",
+      "key": "DR-002:DR2-D08",
+      "summary": "L1 如何利用编排工具不受固定方式限制；可用这些工具向 L2 安排持久任务、也可自行下达包含流程的 Task。开发要求是提供可用的工具和任务承诺能力，不强制政策引擎、DSL、编辑器或固定工作流。",
+      "source": {
+        "path": "docs/research/DR-002-ENGINEERING-SUPPLEMENT.zh.md",
+        "line": 20
+      },
+      "source_reference": null,
+      "aliases": [
+        "流程化任务",
+        "流程Task",
+        "流程任务",
+        "直接Task",
+        "直接下达任务",
+        "持久化任务",
+        "持久任务",
+        "编排工具",
+        "必须DSL",
+        "必须规则引擎",
+        "政策引擎",
+        "可视化编辑器",
+        "procedural task",
+        "mandatory dsl"
+      ],
+      "related": [
+        "BASELINE:Q21",
+        "BASELINE:Q36",
+        "DR-001:DR-Q44",
+        "DR-002:DR2-D04"
+      ],
+      "routes": [
+        "ORG-01",
+        "ORG-07",
+        "ENG-08",
+        "ORG-10"
+      ]
+    },
+    {
+      "namespace": "BASELINE",
+      "id": "FORMAL-VERIFICATION",
+      "status": "BASELINE_DIRECTION",
+      "authority": "approval of research methods, not a host result",
+      "key": "BASELINE:FORMAL-VERIFICATION",
+      "summary": "设计者同意引入，之前以实际效果判断为主",
+      "source": {
+        "path": "docs/research/RESEARCH-INDEX.md",
+        "line": 94
+      },
+      "source_reference": "TR-001 §1–4",
+      "aliases": [
+        "形式化验证",
+        "formal verification"
+      ],
+      "related": [],
+      "routes": [
+        "ENG-02"
+      ]
+    },
+    {
+      "namespace": "POST-V2",
+      "id": "ACADEMIC-CREDIT",
+      "status": "GOVERNANCE_DECISION",
+      "authority": "actual RESEARCH-INTEGRITY policy; not a runtime rule",
+      "key": "POST-V2:ACADEMIC-CREDIT",
+      "summary": "无 DOI 仍须按实际来源引用；不得改名冒充原创；独立创新无需强制合著",
+      "source": {
+        "path": "docs/research/POST-V2-DESIGN.md",
+        "line": 22
+      },
+      "source_reference": "[RESEARCH-INTEGRITY](../../RESEARCH-INTEGRITY.md)",
+      "aliases": [
+        "学术信用",
+        "引用",
+        "DOI",
+        "合著",
+        "citation"
+      ],
+      "related": [],
+      "routes": []
+    },
+    {
+      "namespace": "POST-V2",
+      "id": "REPRESENTATION",
+      "status": "GOVERNANCE_DECISION",
+      "authority": "actual REPRESENTATION-POLICY; not a runtime rule",
+      "key": "POST-V2:REPRESENTATION",
+      "summary": "代表 SkyLyn 及其贡献者必须预先沟通并取得相关项目及人员授权；正常引用无需授权",
+      "source": {
+        "path": "docs/research/POST-V2-DESIGN.md",
+        "line": 23
+      },
+      "source_reference": "[REPRESENTATION-POLICY](../../REPRESENTATION-POLICY.md)",
+      "aliases": [
+        "代表权",
+        "代表SkyLyn",
+        "representation"
+      ],
+      "related": [],
+      "routes": []
+    },
+    {
+      "namespace": "POST-V2",
+      "id": "RESOURCE-CASE",
+      "status": "CONFIRMED_DIRECTION",
+      "authority": "post-v2.0 research; not a fixed capacity or utility formula",
+      "key": "POST-V2:RESOURCE-CASE",
+      "summary": "时间、场景、外部资源及行动引起的未来机会变化都应纳入价值分析",
+      "source": {
+        "path": "docs/research/POST-V2-DESIGN.md",
+        "line": 24
+      },
+      "source_reference": "[RM-013](../note/SkyLyn-RM-013-行动经济性场景资源与机会保留.md) §3，VERA20K 3/10 容量驻扎案例",
+      "aliases": [
+        "3/10",
+        "驻扎容量",
+        "外部资源",
+        "机会价值",
+        "external resource"
+      ],
+      "related": [],
+      "routes": [
+        "VALUE-01",
+        "ORG-08"
+      ]
+    },
+    {
+      "namespace": "DR-002",
+      "id": "DR2-O01",
+      "status": "ENGINEERING_OPEN",
+      "authority": "§7 open implementation/research question, not an unresolved design direction",
+      "key": "DR-002:DR2-O01",
+      "summary": "1. 各 Host 的冲突域、独立入口、共享资源、结束信号及可抢占/在途效果怎样实测与表达？不预设细分控制或逐级审批。",
+      "source": {
+        "path": "docs/research/DR-002-ENGINEERING-SUPPLEMENT.zh.md",
+        "line": 85
+      },
+      "source_reference": null,
+      "aliases": [],
+      "related": [],
+      "routes": []
+    },
+    {
+      "namespace": "DR-002",
+      "id": "DR2-O02",
+      "status": "ENGINEERING_OPEN",
+      "authority": "§7 open implementation/research question, not an unresolved design direction",
+      "key": "DR-002:DR2-O02",
+      "summary": "2. 直接定义的持久 Task、工具组合结果与长期 Policy 如何复用同一 L2 生命周期？同优先级冲突、无解及后备规则如何声明？类型/函数、DSL、序列化、编辑器仅随实现需求选择。",
+      "source": {
+        "path": "docs/research/DR-002-ENGINEERING-SUPPLEMENT.zh.md",
+        "line": 86
+      },
+      "source_reference": null,
+      "aliases": [],
+      "related": [],
+      "routes": []
+    },
+    {
+      "namespace": "DR-002",
+      "id": "DR2-O03",
+      "status": "ENGINEERING_OPEN",
+      "authority": "§7 open implementation/research question, not an unresolved design direction",
+      "key": "DR-002:DR2-O03",
+      "summary": "3. 如何明确多种机制视图的共享证据、不同精度的语义映射、未知效果对特定查询的影响？L0 模块跨 Host 的语义 ID 及版本如何发布；是否需要热插拔/不可信插件及何种隔离成本？",
+      "source": {
+        "path": "docs/research/DR-002-ENGINEERING-SUPPLEMENT.zh.md",
+        "line": 87
+      },
+      "source_reference": null,
+      "aliases": [],
+      "related": [],
+      "routes": []
+    },
+    {
+      "namespace": "DR-002",
+      "id": "DR2-O04",
+      "status": "ENGINEERING_OPEN",
+      "authority": "§7 open implementation/research question, not an unresolved design direction",
+      "key": "DR-002:DR2-O04",
+      "summary": "4. 怎样确定干预的合理程度及自治信任范围？先以同局面真实结果与成本对照，而不硬编码全局审批额度、成熟度或风险阈值。",
+      "source": {
+        "path": "docs/research/DR-002-ENGINEERING-SUPPLEMENT.zh.md",
+        "line": 88
+      },
+      "source_reference": null,
+      "aliases": [],
+      "related": [],
+      "routes": []
+    }
+  ],
+  "requests": []
+}

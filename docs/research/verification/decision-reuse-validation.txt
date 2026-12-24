@@ -1,0 +1,32 @@
+Source: explicit repository | /workspace/scratch/c1e829cbb557/work-skylyn-dr002
+PASS: structural checks for 48 routes, 52 cases and 134 decision/open pointers; no host conformance implied
+test_cli_stale_or_inaccessible_source_is_blocked (test_decisions.DecisionTests.test_cli_stale_or_inaccessible_source_is_blocked) ... ok
+test_exact_namespace_not_same_number (test_decisions.DecisionTests.test_exact_namespace_not_same_number) ... ok
+test_gaps_or_invalid_metadata_fail_review (test_decisions.DecisionTests.test_gaps_or_invalid_metadata_fail_review) ... ok
+test_generated_index_and_all_namespaces (test_decisions.DecisionTests.test_generated_index_and_all_namespaces) ... ok
+test_no_match_not_unresolved (test_decisions.DecisionTests.test_no_match_not_unresolved) ... ok
+test_no_silent_approval_of_candidates (test_decisions.DecisionTests.test_no_silent_approval_of_candidates) ... ok
+test_old_answer_points_to_actual_correction (test_decisions.DecisionTests.test_old_answer_points_to_actual_correction) ... ok
+test_open_list_not_confirmed_direction (test_decisions.DecisionTests.test_open_list_not_confirmed_direction) ... ok
+test_pending_request_is_reused_and_not_a_decision (test_decisions.DecisionTests.test_pending_request_is_reused_and_not_a_decision) ... ok
+test_repeated_question_paraphrases (test_decisions.DecisionTests.test_repeated_question_paraphrases) ... ok
+test_report_when_truncated (test_decisions.DecisionTests.test_report_when_truncated) ... ok
+test_route_association_is_only_related (test_decisions.DecisionTests.test_route_association_is_only_related) ... ok
+test_unreviewed_numbered_source_answer_refused (test_decisions.DecisionTests.test_unreviewed_numbered_source_answer_refused) ... ok
+test_cap_failure_routes (test_knowledge.NavigationTests.test_cap_failure_routes) ... ok
+test_catalog_namespace (test_knowledge.NavigationTests.test_catalog_namespace) ... ok
+test_dr002_routes_and_catalog (test_knowledge.NavigationTests.test_dr002_routes_and_catalog) ... ok
+test_duplicate_and_missing_source (test_knowledge.NavigationTests.test_duplicate_and_missing_source) ... ok
+test_exact_id (test_knowledge.NavigationTests.test_exact_id) ... ok
+test_integrity (test_knowledge.NavigationTests.test_integrity) ... ok
+test_invalid_case_evidence (test_knowledge.NavigationTests.test_invalid_case_evidence) ... ok
+test_keyword_chinese (test_knowledge.NavigationTests.test_keyword_chinese) ... ok
+test_keyword_english (test_knowledge.NavigationTests.test_keyword_english) ... ok
+test_no_match (test_knowledge.NavigationTests.test_no_match) ... ok
+test_exclusive_and_idempotent (test_knowledge.TeachingModelTests.test_exclusive_and_idempotent) ... ok
+test_revocation_rejects_stale (test_knowledge.TeachingModelTests.test_revocation_rejects_stale) ... ok
+
+----------------------------------------------------------------------
+Ran 25 tests in 0.237s
+
+OK

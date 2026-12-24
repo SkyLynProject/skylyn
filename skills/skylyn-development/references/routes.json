@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "baseline": "v2.0",
-  "revision": "0.3.1",
+  "revision": "0.5.0",
   "routes": [
     {
       "id": "AUTH-01",
@@ -1854,6 +1854,356 @@
       "cases": [
         "C11",
         "C15"
+      ]
+    },
+    {
+      "id": "AUTH-05",
+      "title": "可选 L1 到 L4 直接控制",
+      "keywords": [
+        "L1→L4",
+        "直接控制",
+        "控制权",
+        "direct control",
+        "issuer",
+        "移交",
+        "控制颗粒度",
+        "独立控制入口",
+        "冲突域",
+        "control scope"
+      ],
+      "owner": "L1 / L2 / L3 / L4 / Host",
+      "answer": "显式细粒度直接控制为版本扩展候选；一次定域排他移交，不逐次审批；任务、历史效果及 Host 核对保留。 按 Host 实际拓扑确定控制冲突域，耦合行为不可人为拆分、经验证独立入口可局部接管。",
+      "authority": "research",
+      "invariants": [
+        "AUTH-01",
+        "ASYNC-02",
+        "ACTOR-02",
+        "EFFECT-01",
+        "ACTOR-06"
+      ],
+      "sources": [
+        {
+          "path": "INVARIANTS.md",
+          "locator": "AUTH-01, ASYNC-02, ACTOR-02, EFFECT-01, ACTOR-06",
+          "authority": "normative"
+        },
+        {
+          "path": "docs/research/DR-002-ENGINEERING-SUPPLEMENT.zh.md",
+          "locator": "§3 DR2-A02/03/03a",
+          "authority": "research"
+        },
+        {
+          "path": "docs/note/SkyLyn-RM-021-五层权责解耦持续委托与干预经济性.md",
+          "locator": "场景及论证",
+          "authority": "research"
+        }
+      ],
+      "cases": [
+        "R21-S03",
+        "R21-S04",
+        "R21-S09",
+        "R21-S10"
+      ]
+    },
+    {
+      "id": "AUTH-06",
+      "title": "持续委托、局部升级与干预经济性",
+      "keywords": [
+        "干预",
+        "持续委托",
+        "局部阻塞",
+        "上报",
+        "overcontrol",
+        "autonomy",
+        "intervention"
+      ],
+      "owner": "L1–L4",
+      "answer": "有效委托下自主推进；区分报告与审批，局部异常只影响真实依赖；分别衡量干预收益、游戏及计算成本。",
+      "authority": "research",
+      "invariants": [
+        "LAYER-01",
+        "DEC-02",
+        "TASK-05",
+        "DIAG-01"
+      ],
+      "sources": [
+        {
+          "path": "INVARIANTS.md",
+          "locator": "LAYER-01, DEC-02, TASK-05, DIAG-01",
+          "authority": "normative"
+        },
+        {
+          "path": "docs/research/DR-002-ENGINEERING-SUPPLEMENT.zh.md",
+          "locator": "§3 DR2-A01/04/05/06/07",
+          "authority": "research"
+        },
+        {
+          "path": "docs/note/SkyLyn-RM-021-五层权责解耦持续委托与干预经济性.md",
+          "locator": "场景及论证",
+          "authority": "research"
+        }
+      ],
+      "cases": [
+        "R21-S01",
+        "R21-S02",
+        "R21-S05",
+        "R21-S06",
+        "R21-S07"
+      ]
+    },
+    {
+      "id": "ORG-10",
+      "title": "L1 资源政策编排",
+      "keywords": [
+        "政策编排",
+        "资源池",
+        "零预留",
+        "比例",
+        "IFV",
+        "policy",
+        "quota",
+        "reserve",
+        "流程化任务",
+        "持久Task",
+        "直接Task",
+        "task workflow"
+      ],
+      "owner": "L1 / L0 / L2",
+      "answer": "L1 自选 L0 工具编排政策；固定数量、比例、ID、条件扩缩和零预留均可表达，分母、单位、舍入及无解须明确。 L1 可直接下达持久流程 Task 或借助工具，不强制 Policy/DSL。",
+      "authority": "research",
+      "invariants": [
+        "DEC-02",
+        "DEC-04",
+        "RES-01",
+        "RES-06"
+      ],
+      "sources": [
+        {
+          "path": "INVARIANTS.md",
+          "locator": "DEC-02, DEC-04, RES-01, RES-06",
+          "authority": "normative"
+        },
+        {
+          "path": "docs/research/DR-002-ENGINEERING-SUPPLEMENT.zh.md",
+          "locator": "§4 DR2-P01/01a/02",
+          "authority": "research"
+        },
+        {
+          "path": "docs/note/SkyLyn-RM-022-政策编排与通用资源池.md",
+          "locator": "场景及论证",
+          "authority": "research"
+        }
+      ],
+      "cases": [
+        "R22-S01",
+        "R22-S02",
+        "R22-S03",
+        "R22-S04",
+        "R22-S08"
+      ]
+    },
+    {
+      "id": "ORG-11",
+      "title": "多用途池、角色与可用容量",
+      "keywords": [
+        "多用途",
+        "资源池",
+        "容量",
+        "租约",
+        "召回",
+        "pool",
+        "lease",
+        "capacity"
+      ],
+      "owner": "L2",
+      "answer": "池角色非第二 Mission；正式唯一分派、占用、预约、消耗及可召回分别记账；已有授权内自助，无重复采购。",
+      "authority": "research",
+      "invariants": [
+        "RES-01",
+        "RES-06",
+        "RES-07",
+        "ACTOR-02"
+      ],
+      "sources": [
+        {
+          "path": "INVARIANTS.md",
+          "locator": "RES-01, RES-06, RES-07, ACTOR-02",
+          "authority": "normative"
+        },
+        {
+          "path": "docs/research/DR-002-ENGINEERING-SUPPLEMENT.zh.md",
+          "locator": "§4 DR2-P03/04/05",
+          "authority": "research"
+        },
+        {
+          "path": "docs/note/SkyLyn-RM-022-政策编排与通用资源池.md",
+          "locator": "场景及论证",
+          "authority": "research"
+        }
+      ],
+      "cases": [
+        "R22-S05",
+        "R22-S06",
+        "R22-S07"
+      ]
+    },
+    {
+      "id": "CAP-04",
+      "title": "L0 模块注册与发现",
+      "keywords": [
+        "L0模块",
+        "注册",
+        "发现",
+        "MOD",
+        "plugin",
+        "registry",
+        "discovery",
+        "模块化",
+        "多维度",
+        "多精度",
+        "semantic view",
+        "projection"
+      ],
+      "owner": "L0 / Host",
+      "answer": "候选模块 ID、版本、依赖、类型及支持描述；冲突拒绝、一致发布。注册不授权，启动期注册可用，不强制动态加载。 同一对象可多种语义视图、按实际维度注册工具，不要求按层固定视图。",
+      "authority": "research",
+      "invariants": [
+        "KNOW-01",
+        "KNOW-09",
+        "EXT-01",
+        "AUTH-01"
+      ],
+      "sources": [
+        {
+          "path": "INVARIANTS.md",
+          "locator": "KNOW-01, KNOW-09, EXT-01, AUTH-01",
+          "authority": "normative"
+        },
+        {
+          "path": "docs/research/DR-002-ENGINEERING-SUPPLEMENT.zh.md",
+          "locator": "§5 DR2-M01/02/02a/03/06",
+          "authority": "research"
+        },
+        {
+          "path": "docs/note/SkyLyn-RM-023-L0模块注册能力发现与组合.md",
+          "locator": "场景及论证",
+          "authority": "research"
+        }
+      ],
+      "cases": [
+        "R23-S01",
+        "R23-S02",
+        "R23-S03",
+        "R23-S07",
+        "R23-S08",
+        "R23-S11"
+      ]
+    },
+    {
+      "id": "CAP-05",
+      "title": "L0 机制组合、未知与求解预算",
+      "keywords": [
+        "组合",
+        "新机制",
+        "求解",
+        "compose",
+        "mechanism",
+        "capability",
+        "未知",
+        "外星武器",
+        "细颗粒度",
+        "部分理解",
+        "未知效果",
+        "semantic granularity"
+      ],
+      "owner": "L0 / caller / L4",
+      "answer": "已知实例和组合优先复用契约；真正未知显式缺口；条件、消耗、时效、全部已得候选与未探索分开，实际执行仍须支持。 陌生对象保留已知细粒度机制，丰富标签并存，未知效果按相关查询限制结论。",
+      "authority": "research",
+      "invariants": [
+        "KNOW-02",
+        "KNOW-07",
+        "KNOW-08",
+        "EXT-02"
+      ],
+      "sources": [
+        {
+          "path": "INVARIANTS.md",
+          "locator": "KNOW-02, KNOW-07, KNOW-08, EXT-02",
+          "authority": "normative"
+        },
+        {
+          "path": "docs/research/DR-002-ENGINEERING-SUPPLEMENT.zh.md",
+          "locator": "§5 DR2-M02a/04/05/07",
+          "authority": "research"
+        },
+        {
+          "path": "docs/note/SkyLyn-RM-023-L0模块注册能力发现与组合.md",
+          "locator": "场景及论证",
+          "authority": "research"
+        }
+      ],
+      "cases": [
+        "R23-S04",
+        "R23-S05",
+        "R23-S06",
+        "R23-S10"
+      ]
+    },
+    {
+      "id": "ENG-15",
+      "title": "DR-002 真实路径回归与干预对照",
+      "keywords": [
+        "DR-002",
+        "五层解耦",
+        "干预成本",
+        "回归",
+        "module regression",
+        "benchmark"
+      ],
+      "owner": "All / verification",
+      "answer": "追踪实际 writer、规则/软否决、任务及资源效果；对照合法成果、游戏与计算开销，不能以导航或模型 PASS 代替真实 Host。",
+      "authority": "research",
+      "invariants": [
+        "LAYER-02",
+        "EFFECT-01",
+        "FAIR-01",
+        "KNOW-09"
+      ],
+      "sources": [
+        {
+          "path": "INVARIANTS.md",
+          "locator": "LAYER-02, EFFECT-01, FAIR-01, KNOW-09",
+          "authority": "normative"
+        },
+        {
+          "path": "docs/research/DR-002-ENGINEERING-SUPPLEMENT.zh.md",
+          "locator": "§8 verification",
+          "authority": "research"
+        },
+        {
+          "path": "docs/note/SkyLyn-RM-021-五层权责解耦持续委托与干预经济性.md",
+          "locator": "场景及论证",
+          "authority": "research"
+        },
+        {
+          "path": "docs/note/SkyLyn-RM-023-L0模块注册能力发现与组合.md",
+          "locator": "R23-S09",
+          "authority": "research"
+        },
+        {
+          "path": "docs/research/verification/dr002-verification.md",
+          "locator": "Independent examples / Real project evidence collection",
+          "authority": "research"
+        },
+        {
+          "path": "docs/research/工程化参考.md",
+          "locator": "DR-002 / DR2-REF01–07",
+          "authority": "research"
+        }
+      ],
+      "cases": [
+        "R21-S08",
+        "R23-S09"
       ]
     }
   ]

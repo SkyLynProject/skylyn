@@ -52,3 +52,9 @@
 
 ## 工程化参考（非规范）
 [工程化参考](research/工程化参考.md) · [离线复现记录](research/verification/engineering-reference-repro.txt)。主题化整理参考库研究成果、审查取舍与自主实现；Skill 0.3.1 路由 ENG-05–ENG-14 可检索。真实宿主与跨项目采用 UNTESTED。
+
+## DR-002 修订 0.2（2026-12-24）
+[中文详细开发约定](research/DR-002-ENGINEERING-SUPPLEMENT.zh.md) · [English](research/DR-002-ENGINEERING-SUPPLEMENT.md) · [RM-021 权责与干预经济性](note/SkyLyn-RM-021-五层权责解耦持续委托与干预经济性.md) · [RM-022 组织政策和资源池](note/SkyLyn-RM-022-政策编排与通用资源池.md) · [RM-023 L0 模块化](note/SkyLyn-RM-023-L0模块注册能力发现与组合.md) · [验证回执](research/verification/dr002-verification.md)。当前研究与开发评审入口（D01–D08）；v2.0 冻结不变。
+
+## 已确认决定复用 / Decision reuse
+[中文开发流程](research/DECISION-WORKFLOW.zh.md) · [English](research/DECISION-WORKFLOW.md) · [生成决策索引](../skills/skylyn-development/references/DECISION-INDEX.md)。面向新会话及独立领域项目，先查已有答案、范围和修正关系，再询问新增差额。

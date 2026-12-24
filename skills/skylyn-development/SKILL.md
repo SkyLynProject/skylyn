@@ -1,14 +1,17 @@
 ---
 name: skylyn-development
-description: Develop, review, debug, test, and maintain SkyLyn architecture bots and reusable components across VERA20K, SC2, Minecraft or new hosts. 查找五层权责、授权自治、资源池、协作、能力成熟度、经验、宿主接口、测试回归和共享工具；用于实现新功能、定位缺陷、迁移以及贡献新案例。
+description: Develop, review, debug, test, and maintain SkyLyn architecture bots and reusable components across VERA20K, SC2, Minecraft or new hosts. 查找五层权责、授权自治、资源池、协作、能力成熟度、经验、宿主接口、测试回归和共享工具；用于实现新功能、定位缺陷、迁移、贡献新案例，以及复用已确认决策避免重复提问。
 metadata:
-  version: "0.3.1"
+  version: "0.5.0"
   architecture-baseline: "v2.0"
 ---
 
 # SkyLyn Development
 
 Use this skill for work affecting SkyLyn behavior, contracts, reusable tools, host adaptation or validation. It is a navigation/workflow layer for developers, **not an additional runtime layer or a new frozen specification**.
+
+## Before asking / 先查决定再提问
+Use [decision workflow](../../docs/research/DECISION-WORKFLOW.zh.md) ([English](../../docs/research/DECISION-WORKFLOW.md)) and [DECISION-INDEX.md](references/DECISION-INDEX.md). Reuse settled applicable answers; verify original source and later qualifications. Ordinary authorized reversible implementation choices need not be referred back to the maintainer. Ask only a material unresolved difference, real conflict or required access/authority, not the whole previously answered question. Missing/old index is not proof of no decision. Record explicit new replies in canonical DR/RM or approved version changes; questions stay pending until actual resolution. No automatic client or sibling-repository loading is assumed.
 
 ## Start here / 开发前必查
 1. Read the current project's AGENTS.md and establish which SkyLyn source version applies. Prefer the actual pinned main repository. Do not silently use an outdated snapshot; if unavailable, use the explicit bundled snapshot only for research/navigation and report limits.
@@ -20,12 +23,16 @@ Use this skill for work affecting SkyLyn behavior, contracts, reusable tools, ho
 ## Lookup
 From this Skill directory:
 ```
+python scripts/knowledge.py --repo <skylyn-root> decision "L1没有明确指示，L3可以自己决定吗"
+python scripts/knowledge.py --repo <skylyn-root> decision DR-002:DR2-D07
+python scripts/knowledge.py --repo <skylyn-root> decision --open
+python scripts/knowledge.py --repo <skylyn-root> decision --requests
 python scripts/knowledge.py --repo <skylyn-root> lookup "资源池 运输 预约"
 python scripts/knowledge.py --repo <skylyn-root> show ORG-05
 python scripts/knowledge.py --repo <skylyn-root> case C05
 python scripts/knowledge.py --repo <skylyn-root> catalog DR-Q35
 ```
-`--repo` refers to the actual architecture repository, not the domain project. With no `--repo`, the script uses the containing main repo if present, otherwise an explicit exported source snapshot. It never fetches network data. Inspect reported source origin; snapshot use does not prove current repository parity. Without Python, read routes.json/cases.json and open the named original documents manually.
+`--repo` refers to the actual architecture repository, not the domain project. With no `--repo`, the script uses the containing main repo if present, otherwise an explicit exported source snapshot. It never fetches network data. Inspect reported source origin; snapshot use does not prove current repository parity. Without Python, read DECISION-INDEX.md and routes.json/cases.json and open the named original documents manually. The decision command checks source identity and does not silently return stale decision summaries.
 
 ## Decision boundaries (short)
 - Player grants and Host actual rules/effects constrain all action. Legal mechanism, implementation support, authorization, current feasibility, admission and actual effect differ.
@@ -46,3 +53,6 @@ Use the main repo `sharing/README.md` and `sharing/INDEX.md` for contributions. 
 
 ## Engineering reference / 工程化参考
 For cross-domain engineering questions — dynamic rule knowledge, bounded query completeness, planning/joint-feasibility limits, reliability counterexamples, regression gates and cost decomposition — read `docs/research/工程化参考.md` in the main repository, then routes ENG-05–ENG-14 and cases C13–C16. It records reference research, offline re-runs and independently authored workshop examples with evidence boundaries. The original `crates/skylyn-tools::regression` candidate reported unit tests; the corrected candidate has Rust checks BLOCKED pending a toolchain (no host validation, no calibrated thresholds); it does not replace the real host path or frozen specification. Reference-library originals stay external and permission-bound: do not copy unlicensed or restricted code.
+
+## DR-002 current development direction
+For five-layer ownership, interventions, direct control, policy and L0 extension, read [delegation-and-l0.md](references/delegation-and-l0.md) and routes AUTH-05/06, ORG-10/11, CAP-04/05, ENG-15. DR2-D01–08 are maintainer-confirmed; A/P/M are candidate development contracts. General L1→L4 fine control is an optional version-extension candidate; never impose serial approval or bypass Host admission. L0 modular discovery/composition must not confer control or assign resources. Control granularity follows actual Host topology, L0 multiple semantic projections coexist, and L1 may issue a procedural Task directly or use tools without mandated Policy/DSL. The 29 new host scenario designs remain UNTESTED; independent synthetic examples do not prove runtime behavior.

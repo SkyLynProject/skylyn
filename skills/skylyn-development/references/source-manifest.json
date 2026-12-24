@@ -61,7 +61,7 @@
     },
     {
       "path": "docs/note/SkyLyn-RM-004-工程参考架构与场景化实现.md",
-      "sha256": "620783762388a1352ac3ab245eadd7db1cdde665f0c5ad0328d1b16e7a1ad6f7"
+      "sha256": "c684203e6d03128a1b335b775de4b9b5c2a28d801999a17d97fd41f2a0ff7fcf"
     },
     {
       "path": "docs/note/SkyLyn-RM-005-智能自洽性后果感知与组织协作.md",
@@ -85,7 +85,7 @@
     },
     {
       "path": "docs/note/SkyLyn-RM-010-宿主交互抽象接口契约与智能迁移.md",
-      "sha256": "09aaa811889babc9621c1f5caa61ee9b6f4e13752be01aca0620166af5480d7a"
+      "sha256": "990eb11fbbe28b9390d8a36640997a425704a1af27c14da5ecc2a96e45425247"
     },
     {
       "path": "docs/note/SkyLyn-RM-011-公平性能力优势与最终设计澄清.md",
@@ -128,20 +128,44 @@
       "sha256": "f234993693788baa21a16c44d72aca9c67036e423da88796934facb4b41ee467"
     },
     {
+      "path": "docs/note/SkyLyn-RM-021-五层权责解耦持续委托与干预经济性.md",
+      "sha256": "7ba9570cc6bf87031497eb938b63e7195bebf485d453efd6f6cfb95f23bef714"
+    },
+    {
+      "path": "docs/note/SkyLyn-RM-022-政策编排与通用资源池.md",
+      "sha256": "7093bda75a9c1cd2877420da93f9568de2832043f37c9dbcc54a2a4939324c2e"
+    },
+    {
+      "path": "docs/note/SkyLyn-RM-023-L0模块注册能力发现与组合.md",
+      "sha256": "e43e2fe1b9e45f133f5df0f2185988387d30897bf12b7109f790d925429d5e07"
+    },
+    {
+      "path": "docs/proposals/DECISION-REQUESTS.md",
+      "sha256": "9165ecb8aa9f053c7fad78886c9046d892d82265354dff73c027239cf7efac25"
+    },
+    {
       "path": "docs/research/DR-001-ENGINEERING-SUPPLEMENT.zh.md",
       "sha256": "5a9a97aad9dceffe58309090fb98da838778c14fe9860e26fe3f6c0ce28a58ca"
     },
     {
+      "path": "docs/research/DR-002-ENGINEERING-SUPPLEMENT.zh.md",
+      "sha256": "c69276fb24c1db9bbf355153db39523dd57b55b44d7e99548939f75753bc7c1b"
+    },
+    {
       "path": "docs/research/POST-V2-DESIGN.md",
-      "sha256": "40186a884ba833fa8f16bccbdd3b4d3e69e54bc490b1920f29ddaea0e6779b7a"
+      "sha256": "c4362db2a7ca2a4d52db1dbb2710389582dbf20ecf6770e5bd7b195aa5c68389"
     },
     {
       "path": "docs/research/RESEARCH-INDEX.md",
-      "sha256": "8f13b04870f146f46ac89d688793b6b05c6347d6a69c51a0c631161d2045a7ed"
+      "sha256": "550152d6a432e0c179105befddd9b297e92ab2bc5344756ccebfcb839b6d4653"
+    },
+    {
+      "path": "docs/research/verification/dr002-verification.md",
+      "sha256": "75770d05e0f9569626ae5bb583bb0a2e3d7dc92b7398042bd5841d2b47bad529"
     },
     {
       "path": "docs/research/工程化参考.md",
-      "sha256": "355e456c30b69abd6604de6480bd9833041f18c51e59600b4748ced3bc6e9c58"
+      "sha256": "7c8ef6d6b1de5f8c6db9d47d442831ad13a4affb72cfe272f81e129bcfaf6770"
     },
     {
       "path": "sharing/INDEX.md",

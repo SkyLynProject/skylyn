@@ -328,6 +328,501 @@
       "memo": "工程化参考 T11",
       "status": "UNTESTED",
       "evidence_scope": "scenario-design"
+    },
+    {
+      "id": "R21-S03",
+      "title": "候选直接 L1→L4",
+      "primary_route": "AUTH-05",
+      "setup": "候选直接 L1→L4",
+      "oracle": "精准操作具有合法授权，L2/L3 无逐次再批准，冲突控制所有者唯一。",
+      "variants": "正常条件、权限/版本变更、资源或条件缺失；按 RM 原表及实际宿主增补并发/性能反例。",
+      "invariants": [
+        "AUTH-01",
+        "ASYNC-02",
+        "ACTOR-02",
+        "EFFECT-01"
+      ],
+      "memo": "RM-021",
+      "status": "UNTESTED",
+      "evidence_scope": "scenario-design"
+    },
+    {
+      "id": "R21-S04",
+      "title": "直接控制期间撤权、旧异步结果及原生在途效果",
+      "primary_route": "AUTH-05",
+      "setup": "直接控制期间撤权、旧异步结果及原生在途效果",
+      "oracle": "拒绝新旧代次命令；真实历史独立结算，交回不复活失效任务。",
+      "variants": "正常条件、权限/版本变更、资源或条件缺失；按 RM 原表及实际宿主增补并发/性能反例。",
+      "invariants": [
+        "AUTH-01",
+        "ASYNC-02",
+        "ACTOR-02",
+        "EFFECT-01"
+      ],
+      "memo": "RM-021",
+      "status": "UNTESTED",
+      "evidence_scope": "scenario-design"
+    },
+    {
+      "id": "R21-S01",
+      "title": "L1 暂停决策且既有委托有效",
+      "primary_route": "AUTH-06",
+      "setup": "L1 暂停决策且既有委托有效",
+      "oracle": "普通工程继续，未授权新战略不发生。",
+      "variants": "正常条件、权限/版本变更、资源或条件缺失；按 RM 原表及实际宿主增补并发/性能反例。",
+      "invariants": [
+        "LAYER-01",
+        "DEC-02",
+        "TASK-05",
+        "DIAG-01"
+      ],
+      "memo": "RM-021",
+      "status": "UNTESTED",
+      "evidence_scope": "scenario-design"
+    },
+    {
+      "id": "R21-S02",
+      "title": "L1 显式锁定对象或方法",
+      "primary_route": "AUTH-06",
+      "setup": "L1 显式锁定对象或方法",
+      "oracle": "L2/L3 尊重约束；未指定参数在委托内自主，不能为方便覆盖固定条件。",
+      "variants": "正常条件、权限/版本变更、资源或条件缺失；按 RM 原表及实际宿主增补并发/性能反例。",
+      "invariants": [
+        "LAYER-01",
+        "DEC-02",
+        "TASK-05",
+        "DIAG-01"
+      ],
+      "memo": "RM-021",
+      "status": "UNTESTED",
+      "evidence_scope": "scenario-design"
+    },
+    {
+      "id": "R21-S05",
+      "title": "一名成员请求支援",
+      "primary_route": "AUTH-06",
+      "setup": "一名成员请求支援",
+      "oracle": "仅相关依赖受影响，其他成员继续并产生真实成果；必要全局冲突仍报告。",
+      "variants": "正常条件、权限/版本变更、资源或条件缺失；按 RM 原表及实际宿主增补并发/性能反例。",
+      "invariants": [
+        "LAYER-01",
+        "DEC-02",
+        "TASK-05",
+        "DIAG-01"
+      ],
+      "memo": "RM-021",
+      "status": "UNTESTED",
+      "evidence_scope": "scenario-design"
+    },
+    {
+      "id": "R21-S06",
+      "title": "下层局部更换工具/目标或路线",
+      "primary_route": "AUTH-06",
+      "setup": "下层局部更换工具/目标或路线",
+      "oracle": "授权内不重建项目；固定约束/新资源冲突正确升级。",
+      "variants": "正常条件、权限/版本变更、资源或条件缺失；按 RM 原表及实际宿主增补并发/性能反例。",
+      "invariants": [
+        "LAYER-01",
+        "DEC-02",
+        "TASK-05",
+        "DIAG-01"
+      ],
+      "memo": "RM-021",
+      "status": "UNTESTED",
+      "evidence_scope": "scenario-design"
+    },
+    {
+      "id": "R21-S07",
+      "title": "合法有效局部操作与软性风险建议、真实硬危险冲突",
+      "primary_route": "AUTH-06",
+      "setup": "合法有效局部操作与软性风险建议、真实硬危险冲突",
+      "oracle": "决策 owner 唯一，真实危险仍被处理；不以少 veto 自称增强。",
+      "variants": "正常条件、权限/版本变更、资源或条件缺失；按 RM 原表及实际宿主增补并发/性能反例。",
+      "invariants": [
+        "LAYER-01",
+        "DEC-02",
+        "TASK-05",
+        "DIAG-01"
+      ],
+      "memo": "RM-021",
+      "status": "UNTESTED",
+      "evidence_scope": "scenario-design"
+    },
+    {
+      "id": "R22-S01",
+      "title": "比例政策及极小队伍",
+      "primary_route": "ORG-10",
+      "setup": "比例政策及极小队伍",
+      "oracle": "使用明确分母/单位/舍入；不可行报告，不制造或双计资源。",
+      "variants": "正常条件、权限/版本变更、资源或条件缺失；按 RM 原表及实际宿主增补并发/性能反例。",
+      "invariants": [
+        "DEC-02",
+        "DEC-04",
+        "RES-01",
+        "RES-06"
+      ],
+      "memo": "RM-022",
+      "status": "UNTESTED",
+      "evidence_scope": "scenario-design"
+    },
+    {
+      "id": "R22-S02",
+      "title": "8辆 IFV、指定4辆运输、充裕扩为16",
+      "primary_route": "ORG-10",
+      "setup": "8辆 IFV、指定4辆运输、充裕扩为16",
+      "oracle": "其他成员可合法支援/防御；真实承诺、占用及预算一致。",
+      "variants": "正常条件、权限/版本变更、资源或条件缺失；按 RM 原表及实际宿主增补并发/性能反例。",
+      "invariants": [
+        "DEC-02",
+        "DEC-04",
+        "RES-01",
+        "RES-06"
+      ],
+      "memo": "RM-022",
+      "status": "UNTESTED",
+      "evidence_scope": "scenario-design"
+    },
+    {
+      "id": "R22-S03",
+      "title": "4辆共享、零专用预留",
+      "primary_route": "ORG-10",
+      "setup": "4辆共享、零专用预留",
+      "oracle": "允许在政策内全派；竞争正确排他，不自加最低预留。",
+      "variants": "正常条件、权限/版本变更、资源或条件缺失；按 RM 原表及实际宿主增补并发/性能反例。",
+      "invariants": [
+        "DEC-02",
+        "DEC-04",
+        "RES-01",
+        "RES-06"
+      ],
+      "memo": "RM-022",
+      "status": "UNTESTED",
+      "evidence_scope": "scenario-design"
+    },
+    {
+      "id": "R22-S04",
+      "title": "固定 ID 与委托筛选、损失/撤权/换人",
+      "primary_route": "ORG-10",
+      "setup": "固定 ID 与委托筛选、损失/撤权/换人",
+      "oracle": "固定不可用报告；可替代才补员，保留 task 产出。",
+      "variants": "正常条件、权限/版本变更、资源或条件缺失；按 RM 原表及实际宿主增补并发/性能反例。",
+      "invariants": [
+        "DEC-02",
+        "DEC-04",
+        "RES-01",
+        "RES-06"
+      ],
+      "memo": "RM-022",
+      "status": "UNTESTED",
+      "evidence_scope": "scenario-design"
+    },
+    {
+      "id": "R22-S05",
+      "title": "同一多用途成员被两池请求；货物和座位、设施槽与消耗品",
+      "primary_route": "ORG-11",
+      "setup": "同一多用途成员被两池请求；货物和座位、设施槽与消耗品",
+      "oracle": "真实账本不重叠，预约与实际消耗分离。",
+      "variants": "正常条件、权限/版本变更、资源或条件缺失；按 RM 原表及实际宿主增补并发/性能反例。",
+      "invariants": [
+        "RES-01",
+        "RES-06",
+        "RES-07",
+        "ACTOR-02"
+      ],
+      "memo": "RM-022",
+      "status": "UNTESTED",
+      "evidence_scope": "scenario-design"
+    },
+    {
+      "id": "R22-S06",
+      "title": "条件变化、预测资金与当前钱包",
+      "primary_route": "ORG-11",
+      "setup": "条件变化、预测资金与当前钱包",
+      "oracle": "已付/在途/真实产品分开；重复求值不重复采购，无授权扩张不发生。",
+      "variants": "正常条件、权限/版本变更、资源或条件缺失；按 RM 原表及实际宿主增补并发/性能反例。",
+      "invariants": [
+        "RES-01",
+        "RES-06",
+        "RES-07",
+        "ACTOR-02"
+      ],
+      "memo": "RM-022",
+      "status": "UNTESTED",
+      "evidence_scope": "scenario-design"
+    },
+    {
+      "id": "R22-S07",
+      "title": "L0 组合工具替换、组织事务自助和 L1 暂缺",
+      "primary_route": "ORG-11",
+      "setup": "L0 组合工具替换、组织事务自助和 L1 暂缺",
+      "oracle": "既有有效政策持续、授权内匹配；冲突隔离，实际服务吞吐与游戏成本对照。",
+      "variants": "正常条件、权限/版本变更、资源或条件缺失；按 RM 原表及实际宿主增补并发/性能反例。",
+      "invariants": [
+        "RES-01",
+        "RES-06",
+        "RES-07",
+        "ACTOR-02"
+      ],
+      "memo": "RM-022",
+      "status": "UNTESTED",
+      "evidence_scope": "scenario-design"
+    },
+    {
+      "id": "R23-S01",
+      "title": "仅新增已知机制对象/配方",
+      "primary_route": "CAP-04",
+      "setup": "仅新增已知机制对象/配方",
+      "oracle": "发现与候选组合，不改 L1–L4 核心，在授权后真实产生效果。",
+      "variants": "正常条件、权限/版本变更、资源或条件缺失；按 RM 原表及实际宿主增补并发/性能反例。",
+      "invariants": [
+        "KNOW-01",
+        "KNOW-09",
+        "EXT-01",
+        "AUTH-01"
+      ],
+      "memo": "RM-023",
+      "status": "UNTESTED",
+      "evidence_scope": "scenario-design"
+    },
+    {
+      "id": "R23-S02",
+      "title": "两个 provider 同 ID/不兼容依赖",
+      "primary_route": "CAP-04",
+      "setup": "两个 provider 同 ID/不兼容依赖",
+      "oracle": "明确失败或隔离，不静默覆盖；已验证无关模块可用。",
+      "variants": "正常条件、权限/版本变更、资源或条件缺失；按 RM 原表及实际宿主增补并发/性能反例。",
+      "invariants": [
+        "KNOW-01",
+        "KNOW-09",
+        "EXT-01",
+        "AUTH-01"
+      ],
+      "memo": "RM-023",
+      "status": "UNTESTED",
+      "evidence_scope": "scenario-design"
+    },
+    {
+      "id": "R23-S03",
+      "title": "同语义可替换实现",
+      "primary_route": "CAP-04",
+      "setup": "同语义可替换实现",
+      "oracle": "调用者按适用版本选择，输出、证据与授权契约一致；不假成熟。",
+      "variants": "正常条件、权限/版本变更、资源或条件缺失；按 RM 原表及实际宿主增补并发/性能反例。",
+      "invariants": [
+        "KNOW-01",
+        "KNOW-09",
+        "EXT-01",
+        "AUTH-01"
+      ],
+      "memo": "RM-023",
+      "status": "UNTESTED",
+      "evidence_scope": "scenario-design"
+    },
+    {
+      "id": "R23-S07",
+      "title": "规则/模块更新、版本冲突及失败",
+      "primary_route": "CAP-04",
+      "setup": "规则/模块更新、版本冲突及失败",
+      "oracle": "不发布混合分析；核实有效一致版本才恢复，旧授权不复活。",
+      "variants": "正常条件、权限/版本变更、资源或条件缺失；按 RM 原表及实际宿主增补并发/性能反例。",
+      "invariants": [
+        "KNOW-01",
+        "KNOW-09",
+        "EXT-01",
+        "AUTH-01"
+      ],
+      "memo": "RM-023",
+      "status": "UNTESTED",
+      "evidence_scope": "scenario-design"
+    },
+    {
+      "id": "R23-S08",
+      "title": "L1–L4 各查询同一合法知识",
+      "primary_route": "CAP-04",
+      "setup": "L1–L4 各查询同一合法知识",
+      "oracle": "不经逐层转发；低权限不能借共享缓存获额外观察，描述不授予执行权。",
+      "variants": "正常条件、权限/版本变更、资源或条件缺失；按 RM 原表及实际宿主增补并发/性能反例。",
+      "invariants": [
+        "KNOW-01",
+        "KNOW-09",
+        "EXT-01",
+        "AUTH-01"
+      ],
+      "memo": "RM-023",
+      "status": "UNTESTED",
+      "evidence_scope": "scenario-design"
+    },
+    {
+      "id": "R23-S04",
+      "title": "多步依赖含工具、主体、条件失效、容量和互斥",
+      "primary_route": "CAP-05",
+      "setup": "多步依赖含工具、主体、条件失效、容量和互斥",
+      "oracle": "联合可行性、预期/实际效果分开，未知不当成功。",
+      "variants": "正常条件、权限/版本变更、资源或条件缺失；按 RM 原表及实际宿主增补并发/性能反例。",
+      "invariants": [
+        "KNOW-02",
+        "KNOW-07",
+        "KNOW-08",
+        "EXT-02"
+      ],
+      "memo": "RM-023",
+      "status": "UNTESTED",
+      "evidence_scope": "scenario-design"
+    },
+    {
+      "id": "R23-S05",
+      "title": "新的完全未知特殊机制",
+      "primary_route": "CAP-05",
+      "setup": "新的完全未知特殊机制",
+      "oracle": "缺解释/L4 支持时显式缺口，保留合法已知基础能力。",
+      "variants": "正常条件、权限/版本变更、资源或条件缺失；按 RM 原表及实际宿主增补并发/性能反例。",
+      "invariants": [
+        "KNOW-02",
+        "KNOW-07",
+        "KNOW-08",
+        "EXT-02"
+      ],
+      "memo": "RM-023",
+      "status": "UNTESTED",
+      "evidence_scope": "scenario-design"
+    },
+    {
+      "id": "R23-S06",
+      "title": "顾问预算耗尽、取消、不完全搜索",
+      "primary_route": "CAP-05",
+      "setup": "顾问预算耗尽、取消、不完全搜索",
+      "oracle": "保留已得有效候选，拒绝迟到结果；宿主不阻塞。",
+      "variants": "正常条件、权限/版本变更、资源或条件缺失；按 RM 原表及实际宿主增补并发/性能反例。",
+      "invariants": [
+        "KNOW-02",
+        "KNOW-07",
+        "KNOW-08",
+        "EXT-02"
+      ],
+      "memo": "RM-023",
+      "status": "UNTESTED",
+      "evidence_scope": "scenario-design"
+    },
+    {
+      "id": "R21-S08",
+      "title": "Minecraft 1/4/16 Actor 与 RTS 对应多规模对照",
+      "primary_route": "ENG-15",
+      "setup": "Minecraft 1/4/16 Actor 与 RTS 对应多规模对照",
+      "oracle": "分开统计有效成果、组织负担、硬边界，保留退化反例。",
+      "variants": "正常条件、权限/版本变更、资源或条件缺失；按 RM 原表及实际宿主增补并发/性能反例。",
+      "invariants": [
+        "LAYER-02",
+        "EFFECT-01",
+        "FAIR-01",
+        "KNOW-09"
+      ],
+      "memo": "RM-021",
+      "status": "UNTESTED",
+      "evidence_scope": "scenario-design"
+    },
+    {
+      "id": "R23-S09",
+      "title": "既有高频工具换实现及增加新模块",
+      "primary_route": "ENG-15",
+      "setup": "既有高频工具换实现及增加新模块",
+      "oracle": "对照真实耗时、有效产出、旧行为及上下文一致性；没有中央竞争性 issuer。",
+      "variants": "正常条件、权限/版本变更、资源或条件缺失；按 RM 原表及实际宿主增补并发/性能反例。",
+      "invariants": [
+        "LAYER-02",
+        "EFFECT-01",
+        "FAIR-01",
+        "KNOW-09"
+      ],
+      "memo": "RM-023",
+      "status": "UNTESTED",
+      "evidence_scope": "scenario-design"
+    },
+    {
+      "id": "R21-S09",
+      "title": "紧耦合 Minecraft Actor 的移动、交互和工具状态遭不同控制者同时请求。",
+      "primary_route": "AUTH-05",
+      "setup": "紧耦合 Minecraft Actor 的移动、交互和工具状态遭不同控制者同时请求。",
+      "oracle": "识别冲突域，整段控制移交或原生等价协调；不人为拆分竞争控制者，无关 Actor 继续。",
+      "variants": "状态变化、撤权、工具相互阻塞、旧意图恢复。",
+      "invariants": [
+        "AUTH-01",
+        "ASYNC-02",
+        "ACTOR-02",
+        "EFFECT-01",
+        "ACTOR-06"
+      ],
+      "memo": "RM-021",
+      "status": "UNTESTED",
+      "evidence_scope": "scenario-design"
+    },
+    {
+      "id": "R21-S10",
+      "title": "载具原生已有多个经过验证的独立能力入口。",
+      "primary_route": "AUTH-05",
+      "setup": "载具原生已有多个经过验证的独立能力入口。",
+      "oracle": "可局部移交，不影响其他有效范围；共享资源或互斥按真实拓扑协调，不虚构 Actor/Mission。",
+      "variants": "实际入口缺失、共享资源不足、模式变化、撤权。",
+      "invariants": [
+        "AUTH-01",
+        "ASYNC-02",
+        "ACTOR-02",
+        "EFFECT-01",
+        "ACTOR-06"
+      ],
+      "memo": "RM-021",
+      "status": "UNTESTED",
+      "evidence_scope": "scenario-design"
+    },
+    {
+      "id": "R22-S08",
+      "title": "L1 直接下达流程 Task、工具生成 Task、或 Policy 触发任务。",
+      "primary_route": "ORG-10",
+      "setup": "L1 直接下达流程 Task、工具生成 Task、或 Policy 触发任务。",
+      "oracle": "统一 L2 承诺和效果生命周期，不增加强制编排器；保留固定/委托/结束条件；无重复承诺。",
+      "variants": "重复触发、不同来源、修订、重启、明确结束。",
+      "invariants": [
+        "DEC-02",
+        "DEC-04",
+        "RES-01",
+        "RES-06"
+      ],
+      "memo": "RM-022",
+      "status": "UNTESTED",
+      "evidence_scope": "scenario-design"
+    },
+    {
+      "id": "R23-S10",
+      "title": "陌生游戏内对象具兼容属性和未知特殊效果，原分类缺失。",
+      "primary_route": "CAP-05",
+      "setup": "陌生游戏内对象具兼容属性和未知特殊效果，原分类缺失。",
+      "oracle": "已知相关问题可如实回答；未知影响结论时限制或报告缺口；不凭合法查询推定原生执行支持。",
+      "variants": "未知分类、特效与价格无关或与机制相关、缺原生支持。",
+      "invariants": [
+        "KNOW-02",
+        "KNOW-07",
+        "KNOW-08",
+        "EXT-02"
+      ],
+      "memo": "RM-023",
+      "status": "UNTESTED",
+      "evidence_scope": "scenario-design"
+    },
+    {
+      "id": "R23-S11",
+      "title": "同一对象的多视图与同名异义属性并存。",
+      "primary_route": "CAP-04",
+      "setup": "同一对象的多视图与同名异义属性并存。",
+      "oracle": "视图身份/证据/版本可追溯，不重复资源/效果；语义不兼容字段不合并；明确精度与假设。",
+      "variants": "不同规则版本、不同单位、已知分类改名、多个 provider。",
+      "invariants": [
+        "KNOW-01",
+        "KNOW-09",
+        "EXT-01",
+        "AUTH-01"
+      ],
+      "memo": "RM-023",
+      "status": "UNTESTED",
+      "evidence_scope": "scenario-design"
     }
   ]
 }

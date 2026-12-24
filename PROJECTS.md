@@ -53,3 +53,6 @@
 - 尚无远端的本地仓库如实标注「尚未发布远端」，不要臆造 URL。
 - 领域实现统一采用 `skylyn-<domain>` 命名；历史项目保留原名。
 - 本文件只记录关联与状态，不宣称任何实现已通过符合性验证。验证结论以 CONFORMANCE.md 与各仓库实测记录为准。
+
+## 开发 Agent 知识接入
+独立实现仓库须将 [主仓库接入模板](skills/skylyn-development/assets/adoption.md) 合入自己的 AGENTS.md，保持真实可读的主仓库固定来源路径、Skill 版本和现行规范版本。见 [决策复用流程](docs/research/DECISION-WORKFLOW.zh.md)；项目链接不是自动指令加载，也不要求复制整个设计库或重写领域工程规则。

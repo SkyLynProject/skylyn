@@ -32,6 +32,19 @@ class NavigationTests(unittest.TestCase):
         self.assertTrue(any(r["id"]=="R18-S03" and r["namespace"]=="RM-018" for r in rows))
         self.assertEqual(k.load("source-catalog.json"),k.build_catalog(self.repo))
 
+    def test_dr002_routes_and_catalog(self):
+        ids={r["id"] for r in self.routes}
+        self.assertTrue({"AUTH-05","AUTH-06","ORG-10","ORG-11","CAP-04","CAP-05","ENG-15"} <= ids)
+        cases={c["id"]:c for c in self.cases}
+        rows=k.build_catalog(self.repo)["rows"]
+        for i in range(1,9):
+            self.assertTrue(any(r["id"]==f"DR2-D{i:02}" and r["namespace"]=="DR-002" for r in rows))
+        for n,limit in ((21,10),(22,8),(23,11)):
+            for i in range(1,limit+1):
+                ident=f"R{n}-S{i:02}"
+                self.assertEqual(cases[ident]["status"],"UNTESTED")
+                self.assertTrue(any(r["id"]==ident and r["namespace"]==f"RM-{n:03}" for r in rows))
+
     def test_cap_failure_routes(self):
         ids={r["id"] for r in k.lookup(self.routes,"CAP-001 AP120")}
         self.assertTrue({"ORG-08","ORG-09","LIFE-04","ENG-03","ENG-04"} <= ids)

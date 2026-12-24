@@ -1,0 +1,22 @@
+test_atomic_invalid_module_and_duplicates (__main__.ContractExamples.test_atomic_invalid_module_and_duplicates) ... ok
+test_capacity_is_not_readiness (__main__.ContractExamples.test_capacity_is_not_readiness) ... ok
+test_coupled_ports_are_not_split_by_label (__main__.ContractExamples.test_coupled_ports_are_not_split_by_label) ... ok
+test_direct_and_composed_tasks_share_one_commitment (__main__.ContractExamples.test_direct_and_composed_tasks_share_one_commitment) ... ok
+test_direct_control_is_optional_scoped_handoff (__main__.ContractExamples.test_direct_control_is_optional_scoped_handoff) ... ok
+test_fixed_identity_unavailable (__main__.ContractExamples.test_fixed_identity_unavailable) ... ok
+test_fixed_pool_and_expansion (__main__.ContractExamples.test_fixed_pool_and_expansion) ... ok
+test_independent_ports_allow_scoped_handoff (__main__.ContractExamples.test_independent_ports_allow_scoped_handoff) ... ok
+test_multiple_candidates_and_budget (__main__.ContractExamples.test_multiple_candidates_and_budget) ... ok
+test_new_known_module_no_consumer_changes (__main__.ContractExamples.test_new_known_module_no_consumer_changes) ... ok
+test_ratio_explicit_rounding_and_impossibility (__main__.ContractExamples.test_ratio_explicit_rounding_and_impossibility) ... ok
+test_revocation_does_not_erase_effects (__main__.ContractExamples.test_revocation_does_not_erase_effects) ... ok
+test_unknown_and_changed_precondition (__main__.ContractExamples.test_unknown_and_changed_precondition) ... ok
+test_unknown_label_and_effects_preserve_known_dimensions (__main__.ContractExamples.test_unknown_label_and_effects_preserve_known_dimensions) ... ok
+test_version_and_queries_do_not_mutate_snapshot (__main__.ContractExamples.test_version_and_queries_do_not_mutate_snapshot) ... ok
+test_views_not_extra_objects_or_semantics (__main__.ContractExamples.test_views_not_extra_objects_or_semantics) ... ok
+test_zero_reservation_and_no_double_allocation (__main__.ContractExamples.test_zero_reservation_and_no_double_allocation) ... ok
+
+----------------------------------------------------------------------
+Ran 17 tests in 0.001s
+
+OK

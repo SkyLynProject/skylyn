@@ -1,6 +1,6 @@
 # SkyLyn Research Index / 研究索引
 
-更新：2026-12-22。Q01–Q63 为 v2.0 已确认设计；Q64–Q72 与后续资源思想作为研究补充。v2.0 仍为冻结开发基线。研究导航（informative），不替代规范。
+更新：2026-12-24。Q01–Q63 为 v2.0 已确认设计；Q64–Q72 与后续资源思想作为研究补充。v2.0 仍为冻结开发基线；DR-002 修订 0.2（D01–D08）为当前维护者确认方向与后续候选合同。研究导航（informative），不替代规范。
 
 ## 1. 权威顺序 / Authority order
 
@@ -10,6 +10,8 @@
 4. 工程参考、候选算法、实验假设与相关工作，不等于冻结条款。
 
 [PROVENANCE](../../PROVENANCE.md) 记录冻结文件来源；[设计澄清及变更提案](../proposals/post-v1.0-design-clarifications.md) 记录历史提案（已被 v2.0 取代）；[版本迁移说明](V2-MIGRATION.md) 给出规范差异。文档中的 P 编号是研究工作索引，不是 MUST。历史 MANIFESTO 的 P1–P6、RESEARCH 的 H1–H6 和 CONFORMANCE 的同名假设分别用 `MANIFESTO:P1`、`RESEARCH:H1`、`CONFORMANCE:H1` 之类的完整限定名引用，避免混淆。
+
+**先查决定再问（Skill 0.5.0）**：[决策工作流](DECISION-WORKFLOW.zh.md) / [English](DECISION-WORKFLOW.md) · [生成决策索引](../../skills/skylyn-development/references/DECISION-INDEX.md)。编号索引不是独立规范；以实际来源和后续更正为准。历史 RM-004 中 Q46、RM-010 中 Q46–Q53 的“未答”措辞是当时状态，现已由 RM-011/v2.0 回答；不重新列为待决。
 
 ## 2. 研究材料 / Reading map
 
@@ -29,6 +31,10 @@
 - [RM-013：013-行动经济性场景资源与机会保留](../note/SkyLyn-RM-013-行动经济性场景资源与机会保留.md)
 - [RM-014：014-生产目的溯源与局内决策复盘](../note/SkyLyn-RM-014-生产目的溯源与局内决策复盘.md)
 - [RM-015：015-退化抑制与Rust公共工具库](../note/SkyLyn-RM-015-退化抑制与Rust公共工具库.md)
+- [RM-021：五层权责解耦持续委托与干预经济性](../note/SkyLyn-RM-021-五层权责解耦持续委托与干预经济性.md) — DR-002 新研究。
+- [RM-022：政策编排与通用资源池](../note/SkyLyn-RM-022-政策编排与通用资源池.md) — DR-002 新研究。
+- [RM-023：L0模块注册能力发现与组合](../note/SkyLyn-RM-023-L0模块注册能力发现与组合.md) — DR-002 新研究。
+- [DR-002 中文详细开发约定](DR-002-ENGINEERING-SUPPLEMENT.zh.md) / [English](DR-002-ENGINEERING-SUPPLEMENT.md) — 当前开发研究方向与下一版本候选；[验证](verification/dr002-verification.md)。
 - [POST-V2-DESIGN](POST-V2-DESIGN.md) — 最新确认方向、开放治理与工程验收入口。
 - [TR-001：形式化验证与实证研究体系](TR-001-形式化验证与实证研究体系.md) — 有限模型、随机化测试、评价及实验模板。
 - [RELATED-WORK：相关文献](RELATED-WORK.md) — 理论背景、比较方向与证据边界。
@@ -194,7 +200,7 @@ English navigation: this index records the Chinese working memoranda, research s
 
 ## 9. AI 开发检索入口
 
-[SkyLyn Development Skill](../../skills/skylyn-development/SKILL.md) 和 [研发速查表](../../skills/skylyn-development/references/QUICK-REFERENCE.md) 为任务导向入口。可用 `knowledge.py catalog` 按 DR-Q、历史 Q 或场景 ID 定位已有表行；保留源路径、章节、行号和编号空间。未自动抽取的散文案例仍以原文为准。该索引不提升任何场景证据状态。
+[SkyLyn Development Skill](../../skills/skylyn-development/SKILL.md) 和 [研发速查表](../../skills/skylyn-development/references/QUICK-REFERENCE.md) 为任务导向入口。可用 `knowledge.py decision` 按原始编号或自然表述定位已答方向和限制，`catalog` 按 DR-Q、历史 Q 或场景 ID 定位已有表行；保留源路径、章节、行号和编号空间。未自动抽取的散文案例仍以原文为准。该索引不提升任何场景证据状态。
 
 ## CAP-001 工程失败经验
 [RM-020](../note/SkyLyn-RM-020-机会生命周期动态前置条件与跨任务连续性.md) · [贡献索引](../../sharing/INDEX.md)。CAP-S01–07：UNTESTED；原始证据状态见贡献记录。

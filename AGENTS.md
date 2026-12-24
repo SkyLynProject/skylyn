@@ -7,6 +7,12 @@
 - 本文件适用于主仓库。进入关联实现仓库前检查其独立规范、Git 状态和提交边界；不得默认主仓库规则会被所有工具跨仓库加载。仓库清单见 `PROJECTS.md`。
 - Follow explicit maintainer instructions; report conflicts with frozen specifications rather than silently changing them. / 遇到维护者要求与冻结规范冲突时，报告并请求明确设计变更。
 
+## Check before asking / 已确认设计不要重复询问（开发入口）
+
+- For any SkyLyn design/behavior question or meaningful implementation choice, first consult the pinned main repository's [decision workflow](docs/research/DECISION-WORKFLOW.zh.md), targeted entries in the [decision index](skills/skylyn-development/references/DECISION-INDEX.md) and relevant Skill routes. Use `python skills/skylyn-development/scripts/knowledge.py --repo . decision "question or keywords"` or exact decision ID. Read actual original source and later qualifiers; a no-match or stale index is not an unresolved design decision.
+- 已答且适用的原则直接复用，不问维护者重述。已委托的、可逆可验证的工程细节由开发者依据真实代码/Host 选择并报告。仅在真正新增的重大差额、未授权操作、规范冲突或阻塞时提出最小具体问题，附已查决定与证据。历史“待回答”用后续确答/更正核对；不凭沉默推断批准、拒绝或取消。
+- New explicit maintainer answers: update the existing authoritative DR/RM or independently approved version, preserve IDs and limits, refresh reviewed indexes. Don't invent a decision from an assistant suggestion. Cross-repo projects need explicit local adoption and a pinned readable path; do not assume automatic knowledge access. No mandatory lookup ceremony for unrelated trivial edits.
+
 ## Sources of truth / 权威来源
 - Read `README.md`, `ARCHITECTURE.md`, `CONTRACTS.md`, `INVARIANTS.md`, `INTERACTION.md`, `L0-SDK.md`, `REFERENCE.md`, `CONFORMANCE.md`, `PROVENANCE.md` before architecture work.
 - v2.0 is the current behavioral baseline. Original v1.0 is byte-preserved under `docs/archive/v1.0/`; v0.1 manifesto and research memos explain motivation, not implementation conformance.
@@ -67,7 +73,11 @@ The sole active contribution catalog is `sharing/` in the SkyLyn umbrella reposi
 
 Before implementing default autonomy, capability maturity/experience, resource pools or service coordination, read `docs/research/DR-001-ENGINEERING-SUPPLEMENT.zh.md` (English navigation: `docs/research/DR-001-ENGINEERING-SUPPLEMENT.md`) and RM-016–019. These are research guidance, not v2.1 MUST. Use existing grants/default policies, keep L2 allocation ownership, preserve actual effects and validate against the real host. All 48 proposed scenarios are UNTESTED. Do not treat these memos as implemented SDKs or silently alter frozen semantics. / 优先按真实运行瓶颈增量改进，记录证据和回归；不得强制全面池化或将下层自治扩张为新战略权限。
 
-## SkyLyn development skill / AI 开发速查（0.3.1）
+## DR-002 current design research / 五层自治与 L0 模块开发
+
+Before tasks allocating responsibility, implementing direct control, composing organizational policy or adding L0 modules, consult [DR-002](docs/research/DR-002-ENGINEERING-SUPPLEMENT.zh.md) ([English](docs/research/DR-002-ENGINEERING-SUPPLEMENT.md)), RM-021–023 and the Skill checklist. Maintainer-confirmed DR2-D01–08 are the development direction; A/P/M are candidate contracts. Preserve default autonomy under valid grant, localize disruption, distinguish policy and L2 owned allocations, discover and compose typed/versioned L0 tools. L1-to-L4 fine control is optional and an explicit version-extension candidate; do not add per-action approvals or bypass equivalent Host checks. Derive control granularity from actual Host topology; do not split coupled behavior by skill name. L0 exposes multiple semantic dimensions and precision levels for one object while retaining only supported inferences. L1 may author a procedural Task directly or use composition tools; neither mandates Policy/DSL. No mandatory DSL, dynamic loading or bus for high-frequency tools. / 先追踪真实控制与状态写入，区分技术路由和决策权；候选合同不得静默改写 v2.0，29项 Host 场景未测试，模型结果不算领域验收。
+
+## SkyLyn development skill / AI 开发速查（0.5.0）
 
 For every task affecting SkyLyn behavior, architecture, host adaptation, reusable tools or validation, first read `skills/skylyn-development/SKILL.md` and `skills/skylyn-development/references/QUICK-REFERENCE.md`; identify relevant route IDs and inspect their actual sources and local call paths. First-time integration still requires the complete baseline reading set above. Report the relevant route IDs, actual sources read, ownership, tested paths, test results/limits, and reusable findings. Do not require this receipt for unrelated trivial edits.
 

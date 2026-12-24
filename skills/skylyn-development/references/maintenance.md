@@ -24,3 +24,8 @@
 使用 `assets/finding-template.md`、`assets/case-template.json`、`assets/route-template.json`、`assets/verification-template.md`、`assets/tool-proposal.md`。模板是候选记录，不是已通过测试或正式贡献 schema 的替代品。
 
 主仓库单一登记：以 `sharing/README.md` 和 `CONTRIBUTION-SCHEMA.md` 为入口，登记原始贡献 ID/修订及真实来源；不要另造 Reference 仓库或独立索引。历史 Reference 的原件按需受控迁移，身份与证据不升级。CAP-001 是负面经验登记示例，原件限制不因摘要录入解除。
+
+## 决策知识维护（0.5.0 起）
+从实际已确认的权威来源更新单一原文，`decision-map.json` 只登记来源分组/ID、限定状态/说明、同义词和 route 关联；`decision-index.json` 与 `DECISION-INDEX.md` 由脚本生成，禁止手填第二份答案。既有源分组新增编号须显式更新映射，状态、历史关联及部分未决须核对；新来源可以追加分组或明确行。不把候选 A/P/M、实验 PASS 或助手提出的问题当成维护者确答。源变化先复核，再 refresh --reviewed、validate、测试；真实新回复写回所属原文，无法写主仓库则提出带来源与 scope 的候选变更。开发流程见 [Decision Workflow](../../../docs/research/DECISION-WORKFLOW.zh.md)。
+
+真正提交、需跨会话裁决的新增请求在 `docs/proposals/DECISION-REQUESTS.md` 使用稳定 REQ ID；登记状态及实际出处，不为已委托工程选择建立待批事项。ANSWERED 只链接已进入权威来源的决策 ID；拒绝、暂停、取消须有实际用户证据。刷新索引使请求可被其他项目发现。

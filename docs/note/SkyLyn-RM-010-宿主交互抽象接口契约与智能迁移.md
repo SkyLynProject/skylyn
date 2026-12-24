@@ -1,5 +1,7 @@
 # SkyLyn RM-010：宿主交互抽象、接口契约与智能迁移
 
+> **后续阅读导航（2026-12-24，不改历史正文）**：本备忘录原撰写时的 Q46 或 Q46–Q53 待确认措辞已由 [RM-011 / Q46–Q63](../research/RESEARCH-INDEX.md) 与 v2.0 回答；如遇“尚未获得答复”，查阅 [决策索引](../../skills/skylyn-development/references/DECISION-INDEX.md) 的最新语义与限定。不将历史未答状态重新列为待决。
+
 > **版本说明（2026-12-20）**：本备忘录为 v2.0 形成之前的研究记录，保留原设计语境。现行权责以 [v2.0](../../ARCHITECTURE.md) 与 [最终答复 RM-011](../note/SkyLyn-RM-011-公平性能力优势与最终设计澄清.md) 为准；历史待决事项不再视为现行未决。原 v1.0 规范见 [归档](../archive/v1.0/README.md)。
 
 *Host Interaction Abstraction, Interface Contracts and Intelligence Portability*

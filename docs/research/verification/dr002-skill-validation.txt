@@ -1,0 +1,19 @@
+Source: explicit repository | /workspace/scratch/c1e829cbb557/work-skylyn-dr002
+PASS: structural checks for 48 routes and 52 cases; no host conformance implied
+test_cap_failure_routes (test_knowledge.NavigationTests.test_cap_failure_routes) ... ok
+test_catalog_namespace (test_knowledge.NavigationTests.test_catalog_namespace) ... ok
+test_dr002_routes_and_catalog (test_knowledge.NavigationTests.test_dr002_routes_and_catalog) ... ok
+test_duplicate_and_missing_source (test_knowledge.NavigationTests.test_duplicate_and_missing_source) ... ok
+test_exact_id (test_knowledge.NavigationTests.test_exact_id) ... ok
+test_integrity (test_knowledge.NavigationTests.test_integrity) ... ok
+test_invalid_case_evidence (test_knowledge.NavigationTests.test_invalid_case_evidence) ... ok
+test_keyword_chinese (test_knowledge.NavigationTests.test_keyword_chinese) ... ok
+test_keyword_english (test_knowledge.NavigationTests.test_keyword_english) ... ok
+test_no_match (test_knowledge.NavigationTests.test_no_match) ... ok
+test_exclusive_and_idempotent (test_knowledge.TeachingModelTests.test_exclusive_and_idempotent) ... ok
+test_revocation_rejects_stale (test_knowledge.TeachingModelTests.test_revocation_rejects_stale) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 0.083s
+
+OK

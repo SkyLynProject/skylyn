@@ -17,3 +17,6 @@
 
 ## CAP-001 的测试治理
 有效采集、功能恢复、强度通过分别记账。预先批准的观察模式可记录弱于历史强度的完整运行，但不允许缺测、越权、无效构建或虚构效果被当作通过。真实零值与缺测、解析失败、拒绝、未执行分开。CAP-S01–07 尚未执行；源报告的 Python PASS 不是本次独立验证。
+
+## DR-002
+Check R21-S01–10, R22-S01–08, R23-S01–11. Synthetic teaching tests do not upgrade UNTESTED real-host designs. Require coupled/independent real control topology, direct vs tool-authored persistent Task, partial semantic compatibility and multi-view identity, scoped interference, stale command/effect separation, resource-contention tests, known-object registration without consumer changes, unknown mechanics, real effects and regression. See [verification](../../../docs/research/verification/dr002-verification.md).

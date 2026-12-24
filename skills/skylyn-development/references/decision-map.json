@@ -1,0 +1,1153 @@
+{
+  "schema_version": 1,
+  "groups": [
+    {
+      "path": "docs/research/RESEARCH-INDEX.md",
+      "namespace": "BASELINE",
+      "ids": [
+        "Q01",
+        "Q02",
+        "Q03",
+        "Q04",
+        "Q05",
+        "Q06",
+        "Q07",
+        "Q08",
+        "Q09",
+        "Q10",
+        "Q11",
+        "Q12",
+        "Q13",
+        "Q14",
+        "Q15",
+        "Q16",
+        "Q17",
+        "Q18",
+        "Q19",
+        "Q20",
+        "Q21",
+        "Q22",
+        "Q23",
+        "Q24",
+        "Q25",
+        "Q26",
+        "Q27",
+        "Q28",
+        "Q29",
+        "Q30",
+        "Q31",
+        "Q32",
+        "Q33",
+        "Q34",
+        "Q35",
+        "Q36",
+        "Q37",
+        "Q38",
+        "Q39",
+        "Q40",
+        "Q41",
+        "Q42",
+        "Q43",
+        "Q44",
+        "Q45",
+        "Q46",
+        "Q47",
+        "Q48",
+        "Q49",
+        "Q50",
+        "Q51",
+        "Q52",
+        "Q53",
+        "Q54",
+        "Q55",
+        "Q56",
+        "Q57",
+        "Q58",
+        "Q59",
+        "Q60",
+        "Q61",
+        "Q62",
+        "Q63"
+      ],
+      "status": "BASELINE_DIRECTION",
+      "authority": "v2.0: read original normative clauses; RESEARCH-INDEX is informative"
+    },
+    {
+      "path": "docs/research/POST-V2-DESIGN.md",
+      "namespace": "POST-V2",
+      "ids": [
+        "Q64",
+        "Q65",
+        "Q66",
+        "Q67",
+        "Q68",
+        "Q69",
+        "Q70",
+        "Q71",
+        "Q72"
+      ],
+      "status": "CONFIRMED_DIRECTION",
+      "authority": "post-v2.0 research direction or governance; no new frozen MUST"
+    },
+    {
+      "path": "docs/research/DR-001-ENGINEERING-SUPPLEMENT.zh.md",
+      "namespace": "DR-001",
+      "ids": [
+        "DR-Q01",
+        "DR-Q02",
+        "DR-Q03",
+        "DR-Q04",
+        "DR-Q05",
+        "DR-Q06",
+        "DR-Q07",
+        "DR-Q08",
+        "DR-Q09",
+        "DR-Q10",
+        "DR-Q11",
+        "DR-Q12",
+        "DR-Q13",
+        "DR-Q14",
+        "DR-Q15",
+        "DR-Q16",
+        "DR-Q17",
+        "DR-Q18",
+        "DR-Q19",
+        "DR-Q20",
+        "DR-Q21",
+        "DR-Q22",
+        "DR-Q23",
+        "DR-Q24",
+        "DR-Q25",
+        "DR-Q26",
+        "DR-Q27",
+        "DR-Q28",
+        "DR-Q29",
+        "DR-Q30",
+        "DR-Q31",
+        "DR-Q32",
+        "DR-Q33",
+        "DR-Q34",
+        "DR-Q35",
+        "DR-Q36",
+        "DR-Q37",
+        "DR-Q38",
+        "DR-Q39",
+        "DR-Q40",
+        "DR-Q41",
+        "DR-Q42",
+        "DR-Q43",
+        "DR-Q44",
+        "DR-Q45",
+        "DR-S01"
+      ],
+      "status": "CONFIRMED_DIRECTION",
+      "authority": "DR-001 interview summary; read §3 version limits, not frozen v2.1"
+    },
+    {
+      "path": "docs/research/DR-002-ENGINEERING-SUPPLEMENT.zh.md",
+      "namespace": "DR-002",
+      "ids": [
+        "DR2-D01",
+        "DR2-D02",
+        "DR2-D03",
+        "DR2-D04",
+        "DR2-D05",
+        "DR2-D06",
+        "DR2-D07",
+        "DR2-D08"
+      ],
+      "status": "CONFIRMED_DIRECTION",
+      "authority": "DR-002 §1 maintainer direction; candidate A/P/M details and §6 version boundary remain separate"
+    }
+  ],
+  "extra_rows": [
+    {
+      "id": "FORMAL-VERIFICATION",
+      "label": "形式化验证",
+      "namespace": "BASELINE",
+      "path": "docs/research/RESEARCH-INDEX.md",
+      "status": "BASELINE_DIRECTION",
+      "authority": "approval of research methods, not a host result"
+    },
+    {
+      "id": "ACADEMIC-CREDIT",
+      "label": "学术信用",
+      "namespace": "POST-V2",
+      "path": "docs/research/POST-V2-DESIGN.md",
+      "status": "GOVERNANCE_DECISION",
+      "authority": "actual RESEARCH-INTEGRITY policy; not a runtime rule"
+    },
+    {
+      "id": "REPRESENTATION",
+      "label": "代表权",
+      "namespace": "POST-V2",
+      "path": "docs/research/POST-V2-DESIGN.md",
+      "status": "GOVERNANCE_DECISION",
+      "authority": "actual REPRESENTATION-POLICY; not a runtime rule"
+    },
+    {
+      "id": "RESOURCE-CASE",
+      "label": "新增资源思想",
+      "namespace": "POST-V2",
+      "path": "docs/research/POST-V2-DESIGN.md",
+      "status": "CONFIRMED_DIRECTION",
+      "authority": "post-v2.0 research; not a fixed capacity or utility formula"
+    }
+  ],
+  "open_topics": [
+    {
+      "id": "DR2-O01",
+      "namespace": "DR-002",
+      "path": "docs/research/DR-002-ENGINEERING-SUPPLEMENT.zh.md",
+      "prefix": "1. 各 Host 的冲突域",
+      "status": "ENGINEERING_OPEN",
+      "authority": "§7 open implementation/research question, not an unresolved design direction"
+    },
+    {
+      "id": "DR2-O02",
+      "namespace": "DR-002",
+      "path": "docs/research/DR-002-ENGINEERING-SUPPLEMENT.zh.md",
+      "prefix": "2. 直接定义的持久 Task",
+      "status": "ENGINEERING_OPEN",
+      "authority": "§7 open implementation/research question, not an unresolved design direction"
+    },
+    {
+      "id": "DR2-O03",
+      "namespace": "DR-002",
+      "path": "docs/research/DR-002-ENGINEERING-SUPPLEMENT.zh.md",
+      "prefix": "3. 如何明确多种机制视图",
+      "status": "ENGINEERING_OPEN",
+      "authority": "§7 open implementation/research question, not an unresolved design direction"
+    },
+    {
+      "id": "DR2-O04",
+      "namespace": "DR-002",
+      "path": "docs/research/DR-002-ENGINEERING-SUPPLEMENT.zh.md",
+      "prefix": "4. 怎样确定干预的合理程度",
+      "status": "ENGINEERING_OPEN",
+      "authority": "§7 open implementation/research question, not an unresolved design direction"
+    }
+  ],
+  "qualifications": {
+    "BASELINE:Q34": {
+      "status": "QUALIFIED",
+      "note": "历史搭载问题已由 Q43、Q57 纠正；按实际独立控制入口判断，不按实体名。",
+      "related": [
+        "BASELINE:Q43",
+        "BASELINE:Q57",
+        "DR-002:DR2-D06"
+      ]
+    },
+    "BASELINE:Q41": {
+      "status": "QUALIFIED",
+      "note": "不能因 L1 低能力/不可信擅自否决合法固定决定；Q46 澄清边界。",
+      "related": [
+        "BASELINE:Q46",
+        "BASELINE:Q27",
+        "DR-001:DR-Q12",
+        "DR-001:DR-S01"
+      ]
+    },
+    "BASELINE:Q44": {
+      "note": "D07 进一步明确多维度、多精度和丰富分类可同时存在。",
+      "related": [
+        "DR-002:DR2-D07"
+      ]
+    },
+    "BASELINE:Q46": {
+      "related": [
+        "BASELINE:Q41",
+        "DR-001:DR-Q12",
+        "DR-002:DR2-D01",
+        "DR-002:DR2-D03"
+      ]
+    },
+    "BASELINE:Q50": {
+      "related": [
+        "BASELINE:Q44",
+        "DR-002:DR2-D07"
+      ]
+    },
+    "BASELINE:Q57": {
+      "related": [
+        "BASELINE:Q43",
+        "DR-002:DR2-D06"
+      ]
+    },
+    "POST-V2:Q64": {
+      "note": "合法观察范围、全部已得有效候选及截止等仍适用；调用者可以显式限定。",
+      "related": [
+        "BASELINE:Q54",
+        "BASELINE:Q61"
+      ]
+    },
+    "POST-V2:Q66": {
+      "related": [
+        "DR-002:DR2-D03"
+      ]
+    },
+    "POST-V2:Q67": {
+      "note": "领域限定：不强制 Minecraft 初始 Actor；权重算法未冻结。"
+    },
+    "POST-V2:Q69": {
+      "status": "QUALIFIED",
+      "note": "独立公共工具方向明确，完整运行框架范围未定，不强制所有领域直接依赖 Rust。"
+    },
+    "DR-001:DR-Q01": {
+      "status": "CONTEXT_ONLY",
+      "note": "研究动机及非正式访谈，不是效果验证。"
+    },
+    "DR-001:DR-Q07": {
+      "status": "CONTEXT_ONLY",
+      "note": "作者报告的示例，不是新的可复现实验或性能结果。"
+    },
+    "DR-001:DR-Q26": {
+      "status": "PARTIAL_OR_OPEN",
+      "note": "组合工具方向明确；组合成熟度管理尚未决定。",
+      "related": [
+        "DR-002:DR2-D05",
+        "DR-002:DR2-D07"
+      ]
+    },
+    "DR-001:DR-Q27": {
+      "status": "PARTIAL_OR_OPEN",
+      "note": "仅允许原题实验方案 B；通用门控和选型未获确认，勿猜方案细节。"
+    },
+    "DR-001:DR-Q29": {
+      "status": "QUALIFIED",
+      "note": "DR-001 §3 的已确定经验运行配置；不能静默删除 v2.0 可选经验服务。",
+      "related": [
+        "DR-001:DR-Q28",
+        "DR-001:DR-Q30",
+        "DR-001:DR-Q32",
+        "BASELINE:Q28",
+        "BASELINE:Q29"
+      ]
+    },
+    "DR-001:DR-Q39": {
+      "status": "QUALIFIED",
+      "note": "共享计算、超界协调方向明确；毫秒性能仍未实测。"
+    },
+    "DR-001:DR-Q42": {
+      "status": "QUALIFIED",
+      "note": "最小/标准/条件扩容只是例子，12辆上限为历史暂定解释。D04 明确其他数量、比例、零预留亦可。",
+      "related": [
+        "DR-002:DR2-D04",
+        "DR-002:DR2-D08"
+      ]
+    },
+    "DR-001:DR-Q43": {
+      "status": "PARTIAL_OR_OPEN",
+      "note": "确切原话的语义有歧义；不能把暂定管理授权解释当成批准。",
+      "related": [
+        "DR-001:DR-Q17",
+        "DR-002:DR2-D04",
+        "DR-002:DR2-D08"
+      ]
+    },
+    "DR-001:DR-Q44": {
+      "related": [
+        "DR-002:DR2-D04",
+        "DR-002:DR2-D08"
+      ]
+    },
+    "DR-001:DR-Q45": {
+      "related": [
+        "DR-002:DR2-D04",
+        "DR-002:DR2-D05",
+        "DR-002:DR2-D08"
+      ]
+    },
+    "DR-001:DR-S01": {
+      "status": "QUALIFIED",
+      "note": "DR-001 §3 版本关系：仅在有效任务与合法默认委托内自主，无默示新控制权。",
+      "related": [
+        "BASELINE:Q09",
+        "BASELINE:Q46",
+        "DR-002:DR2-D01",
+        "DR-002:DR2-D03"
+      ]
+    },
+    "DR-002:DR2-D02": {
+      "note": "一般 L1→L4 直接精细控制是确认的下一版本方向；A03 移交协议仍候选，v2.0 不静默改变。",
+      "related": [
+        "DR-002:DR2-D03",
+        "DR-002:DR2-D06"
+      ]
+    },
+    "DR-002:DR2-D04": {
+      "note": "比例、数量、指定个体、共享、零预留均可；无固定阈值或 DSL。",
+      "related": [
+        "DR-001:DR-Q42",
+        "DR-001:DR-Q44",
+        "DR-002:DR2-D08"
+      ]
+    },
+    "DR-002:DR2-D05": {
+      "related": [
+        "BASELINE:Q44",
+        "DR-002:DR2-D07"
+      ]
+    },
+    "DR-002:DR2-D06": {
+      "related": [
+        "BASELINE:Q43",
+        "BASELINE:Q57",
+        "DR-002:DR2-D02"
+      ]
+    },
+    "DR-002:DR2-D07": {
+      "related": [
+        "BASELINE:Q44",
+        "BASELINE:Q50",
+        "DR-002:DR2-D05"
+      ]
+    },
+    "DR-002:DR2-D08": {
+      "related": [
+        "BASELINE:Q21",
+        "BASELINE:Q36",
+        "DR-001:DR-Q44",
+        "DR-002:DR2-D04"
+      ]
+    },
+    "POST-V2:Q70": {
+      "status": "GOVERNANCE_DECISION",
+      "note": "读取对应现行治理政策；不新增许可限制或实时架构权限。"
+    },
+    "POST-V2:Q71": {
+      "status": "GOVERNANCE_DECISION",
+      "note": "读取对应现行治理政策；不新增许可限制或实时架构权限。"
+    },
+    "POST-V2:Q72": {
+      "status": "GOVERNANCE_DECISION",
+      "note": "读取对应现行治理政策；不新增许可限制或实时架构权限。"
+    }
+  },
+  "aliases": {
+    "DR-002:DR2-D01": [
+      "五层各自",
+      "五层职责",
+      "职责边界",
+      "五层解耦",
+      "五层独立",
+      "五层进程",
+      "五个进程",
+      "每层都要模块化",
+      "five layers",
+      "five processes",
+      "五层必须"
+    ],
+    "DR-002:DR2-D02": [
+      "L1直接指挥L4",
+      "L1能直接",
+      "L1可以直接",
+      "L1直接向L4",
+      "L1跨层",
+      "跨层控制",
+      "越级控制",
+      "跨层直接",
+      "谭雅",
+      "精细化操作",
+      "direct L1 to L4"
+    ],
+    "DR-002:DR2-D03": [
+      "过度干预",
+      "过分干预",
+      "逐层审批",
+      "每次请示",
+      "每一步都",
+      "组织负担",
+      "审批压力",
+      "上层微管",
+      "微观控制",
+      "micromanagement",
+      "every action approval"
+    ],
+    "DR-002:DR2-D04": [
+      "运输池",
+      "10%",
+      "5%",
+      "15%",
+      "8个运输",
+      "8辆IFV",
+      "4辆运输",
+      "零预留",
+      "不预留",
+      "最低预留",
+      "资源池比例",
+      "固定数量",
+      "线程池式",
+      "zero reserve",
+      "transport pool"
+    ],
+    "DR-002:DR2-D05": [
+      "L0模块化",
+      "L0注册",
+      "L0插入",
+      "插件管理",
+      "mod管理器",
+      "总线",
+      "热插拔",
+      "dynamic plugin",
+      "modular L0",
+      "所有层都必须模块化",
+      "每层必须插件化",
+      "插件化",
+      "L0新模块"
+    ],
+    "DR-002:DR2-D06": [
+      "控制颗粒度",
+      "只接管",
+      "部分能力",
+      "多个开火能力",
+      "多个独立入口",
+      "能力拆分",
+      "分别控制",
+      "独立控制",
+      "Minecraft单个",
+      "分开控制",
+      "partial control",
+      "control granularity"
+    ],
+    "DR-002:DR2-D07": [
+      "外星武器",
+      "手枪",
+      "霰弹枪",
+      "狙击枪",
+      "开火速度",
+      "射速",
+      "新武器",
+      "伤害射程",
+      "多信息维度",
+      "多精度",
+      "多维度",
+      "颗粒度机制",
+      "新对象",
+      "未知特效",
+      "未知效果",
+      "标签识别",
+      "分类标签",
+      "alien weapon",
+      "semantic projection",
+      "multiple views",
+      "fine grained mechanism",
+      "陌生名称",
+      "不认识的对象",
+      "不认识的武器",
+      "没有标签",
+      "标签未知",
+      "已知属性"
+    ],
+    "DR-002:DR2-D08": [
+      "流程化任务",
+      "流程Task",
+      "流程任务",
+      "直接Task",
+      "直接下达任务",
+      "持久化任务",
+      "持久任务",
+      "编排工具",
+      "必须DSL",
+      "必须规则引擎",
+      "政策引擎",
+      "可视化编辑器",
+      "procedural task",
+      "mandatory dsl"
+    ],
+    "DR-001:DR-S01": [
+      "没有明确指定",
+      "没有指定",
+      "没告诉",
+      "不告诉",
+      "没给指令",
+      "没写方法",
+      "上层不懂",
+      "上层不指定",
+      "自己决定",
+      "默认自治",
+      "默认委托",
+      "自由选择方法",
+      "unspecified method",
+      "no instruction",
+      "没有指令",
+      "没指令",
+      "上层未指定",
+      "上层沉默",
+      "L1没说",
+      "L1没有告诉"
+    ],
+    "BASELINE:Q46": [
+      "不信任L1",
+      "L1不可靠",
+      "L1很弱",
+      "L1错误",
+      "L1判断差",
+      "下层纠正",
+      "否决上级",
+      "L2擅改",
+      "weak L1",
+      "unreliable L1"
+    ],
+    "BASELINE:Q27": [
+      "L1缺席",
+      "L1不运行",
+      "L1暂时不可用",
+      "没有L1",
+      "L1停机",
+      "基础发展",
+      "L1 unavailable"
+    ],
+    "BASELINE:Q25": [
+      "删除任务",
+      "任务存根",
+      "任务记录",
+      "移除任务",
+      "task stub"
+    ],
+    "BASELINE:Q26": [
+      "跨重启",
+      "重启保存",
+      "恢复存档",
+      "持久状态",
+      "restart recovery"
+    ],
+    "BASELINE:Q43": [
+      "乘员",
+      "搭载",
+      "炮手",
+      "战斗要塞",
+      "多人载具",
+      "passenger"
+    ],
+    "BASELINE:Q54": [
+      "全部候选",
+      "全部有效",
+      "完整候选",
+      "不随机选择",
+      "所有候选",
+      "all valid candidates"
+    ],
+    "BASELINE:Q61": [
+      "截止",
+      "超时",
+      "deadline",
+      "time budget"
+    ],
+    "BASELINE:Q58": [
+      "规则更新",
+      "更新规则",
+      "规则变化",
+      "rule update"
+    ],
+    "BASELINE:Q62": [
+      "FATAL",
+      "局部隔离",
+      "其他任务继续",
+      "局部问题",
+      "全局阻塞"
+    ],
+    "BASELINE:Q63": [
+      "非对称",
+      "作弊",
+      "公平性",
+      "asymmetric",
+      "fairness"
+    ],
+    "DR-001:DR-Q29": [
+      "经验积累",
+      "运行时学习",
+      "盖棺定论",
+      "自动学习",
+      "经验生成",
+      "runtime learning",
+      "online learning"
+    ],
+    "DR-001:DR-Q26": [
+      "组合成熟度",
+      "组合能力成熟",
+      "composition maturity"
+    ],
+    "DR-001:DR-Q27": [
+      "通用门控",
+      "通用选型",
+      "方案B",
+      "general gate"
+    ],
+    "DR-001:DR-Q43": [
+      "显式运行",
+      "explicit running"
+    ],
+    "POST-V2:Q69": [
+      "Rust公用库",
+      "统一Rust",
+      "统一框架",
+      "公共工具",
+      "共享框架",
+      "Rust library",
+      "common runtime",
+      "必须Rust",
+      "都用Rust",
+      "统一的Rust框架"
+    ],
+    "POST-V2:Q67": [
+      "生产目的",
+      "原始目的",
+      "Minecraft初始Actor",
+      "production purpose"
+    ],
+    "POST-V2:Q64": [
+      "返回内容",
+      "全部内容",
+      "标准回答",
+      "显式限定返回",
+      "full response"
+    ],
+    "POST-V2:RESOURCE-CASE": [
+      "3/10",
+      "驻扎容量",
+      "外部资源",
+      "机会价值",
+      "external resource"
+    ],
+    "BASELINE:FORMAL-VERIFICATION": [
+      "形式化验证",
+      "formal verification"
+    ],
+    "POST-V2:ACADEMIC-CREDIT": [
+      "学术信用",
+      "引用",
+      "DOI",
+      "合著",
+      "citation"
+    ],
+    "POST-V2:REPRESENTATION": [
+      "代表权",
+      "代表SkyLyn",
+      "representation"
+    ],
+    "POST-V2:Q70": [
+      "参赛",
+      "比赛许可",
+      "competition"
+    ],
+    "POST-V2:Q71": [
+      "专利",
+      "防御公开",
+      "patent"
+    ],
+    "POST-V2:Q72": [
+      "DCO",
+      "版权转让",
+      "治理",
+      "governance"
+    ]
+  },
+  "route_links": {
+    "AUTH-01": [
+      "BASELINE:Q22",
+      "BASELINE:Q23",
+      "BASELINE:Q24",
+      "DR-001:DR-Q11"
+    ],
+    "AUTH-02": [
+      "BASELINE:Q09",
+      "BASELINE:Q10",
+      "BASELINE:Q46",
+      "DR-001:DR-S01",
+      "DR-001:DR-Q16",
+      "DR-001:DR-Q12",
+      "DR-002:DR2-D01",
+      "DR-002:DR2-D03"
+    ],
+    "AUTH-03": [
+      "BASELINE:Q27",
+      "BASELINE:Q39",
+      "BASELINE:Q41",
+      "BASELINE:Q46",
+      "DR-001:DR-Q12",
+      "DR-001:DR-Q16",
+      "DR-001:DR-S01",
+      "DR-002:DR2-D01"
+    ],
+    "AUTH-04": [
+      "BASELINE:Q03",
+      "BASELINE:Q17",
+      "BASELINE:Q56",
+      "DR-001:DR-Q15",
+      "DR-001:DR-Q39",
+      "DR-001:DR-Q40",
+      "DR-001:DR-Q41",
+      "DR-002:DR2-D03"
+    ],
+    "ORG-01": [
+      "BASELINE:Q01",
+      "BASELINE:Q21",
+      "BASELINE:Q25",
+      "BASELINE:Q36",
+      "DR-002:DR2-D08"
+    ],
+    "ORG-02": [
+      "BASELINE:Q04",
+      "BASELINE:Q51",
+      "DR-001:DR-Q21"
+    ],
+    "ORG-03": [
+      "BASELINE:Q06",
+      "BASELINE:Q07",
+      "BASELINE:Q08",
+      "BASELINE:Q14",
+      "BASELINE:Q47",
+      "BASELINE:Q55",
+      "BASELINE:Q62"
+    ],
+    "ORG-04": [
+      "BASELINE:Q05",
+      "BASELINE:Q10",
+      "BASELINE:Q16",
+      "DR-001:DR-Q35",
+      "DR-001:DR-Q36",
+      "DR-001:DR-Q42",
+      "DR-002:DR2-D04"
+    ],
+    "ORG-05": [
+      "BASELINE:Q04",
+      "BASELINE:Q05",
+      "BASELINE:Q10",
+      "DR-001:DR-Q35",
+      "DR-001:DR-Q36",
+      "DR-001:DR-Q38",
+      "DR-002:DR2-D04"
+    ],
+    "ORG-06": [
+      "BASELINE:Q13",
+      "BASELINE:Q17",
+      "POST-V2:Q67",
+      "DR-001:DR-Q35",
+      "DR-001:DR-Q38",
+      "DR-002:DR2-D04"
+    ],
+    "ORG-07": [
+      "BASELINE:Q21",
+      "BASELINE:Q36",
+      "DR-001:DR-Q42",
+      "DR-001:DR-Q44",
+      "DR-001:DR-Q45",
+      "DR-002:DR2-D04",
+      "DR-002:DR2-D08"
+    ],
+    "LIFE-01": [
+      "BASELINE:Q18",
+      "BASELINE:Q25",
+      "BASELINE:Q56",
+      "DR-001:DR-Q41"
+    ],
+    "LIFE-02": [
+      "BASELINE:Q13",
+      "BASELINE:Q26",
+      "BASELINE:Q34",
+      "BASELINE:Q35",
+      "BASELINE:Q43"
+    ],
+    "LIFE-03": [
+      "BASELINE:Q34",
+      "BASELINE:Q43",
+      "BASELINE:Q57",
+      "DR-002:DR2-D06"
+    ],
+    "CAP-01": [
+      "BASELINE:Q28",
+      "BASELINE:Q44",
+      "BASELINE:Q50",
+      "BASELINE:Q53",
+      "DR-002:DR2-D05",
+      "DR-002:DR2-D07"
+    ],
+    "CAP-02": [
+      "DR-001:DR-Q23",
+      "DR-001:DR-Q24",
+      "DR-001:DR-Q25",
+      "DR-001:DR-Q26",
+      "DR-001:DR-Q27"
+    ],
+    "CAP-03": [
+      "BASELINE:Q01",
+      "BASELINE:Q48",
+      "DR-001:DR-Q26",
+      "DR-002:DR2-D06",
+      "DR-002:DR2-D07"
+    ],
+    "KNOW-01": [
+      "BASELINE:Q11",
+      "BASELINE:Q28",
+      "BASELINE:Q29",
+      "BASELINE:Q47",
+      "BASELINE:Q54",
+      "POST-V2:Q64",
+      "DR-001:DR-Q33"
+    ],
+    "KNOW-02": [
+      "BASELINE:Q28",
+      "BASELINE:Q29",
+      "DR-001:DR-Q28",
+      "DR-001:DR-Q29",
+      "DR-001:DR-Q30",
+      "DR-001:DR-Q31",
+      "DR-001:DR-Q32",
+      "DR-001:DR-Q33"
+    ],
+    "KNOW-03": [
+      "BASELINE:Q32",
+      "BASELINE:Q33",
+      "BASELINE:Q37",
+      "BASELINE:Q45",
+      "BASELINE:Q49",
+      "BASELINE:Q58",
+      "BASELINE:Q61",
+      "POST-V2:Q64"
+    ],
+    "VALUE-01": [
+      "BASELINE:Q38",
+      "POST-V2:Q65",
+      "POST-V2:Q66",
+      "POST-V2:Q68",
+      "POST-V2:RESOURCE-CASE",
+      "DR-001:DR-Q03",
+      "DR-002:DR2-D03"
+    ],
+    "DIAG-01": [
+      "BASELINE:Q03",
+      "BASELINE:Q46",
+      "BASELINE:Q55",
+      "BASELINE:Q62",
+      "DR-001:DR-Q15",
+      "DR-001:DR-Q19",
+      "DR-002:DR2-D03"
+    ],
+    "EXEC-01": [
+      "BASELINE:Q01",
+      "BASELINE:Q02",
+      "BASELINE:Q48",
+      "BASELINE:Q50",
+      "BASELINE:Q56",
+      "DR-002:DR2-D02",
+      "DR-002:DR2-D06"
+    ],
+    "HOST-01": [
+      "BASELINE:Q44",
+      "BASELINE:Q48",
+      "BASELINE:Q49",
+      "BASELINE:Q50",
+      "BASELINE:Q51",
+      "BASELINE:Q52",
+      "BASELINE:Q53",
+      "BASELINE:Q59",
+      "BASELINE:Q63",
+      "DR-002:DR2-D07"
+    ],
+    "ENG-01": [
+      "BASELINE:Q59",
+      "POST-V2:Q69",
+      "DR-001:DR-Q14",
+      "DR-001:DR-Q18",
+      "DR-001:DR-Q37",
+      "DR-001:DR-Q45",
+      "DR-002:DR2-D05"
+    ],
+    "ENG-02": [
+      "BASELINE:Q40",
+      "BASELINE:Q60",
+      "BASELINE:FORMAL-VERIFICATION",
+      "DR-001:DR-Q13",
+      "DR-001:DR-Q25",
+      "DR-001:DR-Q37"
+    ],
+    "ORG-08": [
+      "POST-V2:Q65",
+      "POST-V2:Q66",
+      "POST-V2:RESOURCE-CASE",
+      "DR-001:DR-Q41",
+      "DR-002:DR2-D03"
+    ],
+    "ORG-09": [
+      "BASELINE:Q07",
+      "BASELINE:Q08",
+      "BASELINE:Q25",
+      "BASELINE:Q51",
+      "DR-002:DR2-D01",
+      "DR-002:DR2-D03"
+    ],
+    "LIFE-04": [
+      "BASELINE:Q03",
+      "BASELINE:Q25",
+      "BASELINE:Q33",
+      "BASELINE:Q56",
+      "BASELINE:Q61",
+      "DR-002:DR2-D03"
+    ],
+    "ENG-03": [
+      "BASELINE:Q40",
+      "BASELINE:Q60",
+      "DR-001:DR-Q25",
+      "DR-001:DR-Q37"
+    ],
+    "ENG-04": [
+      "BASELINE:Q40",
+      "BASELINE:Q60",
+      "DR-001:DR-Q25"
+    ],
+    "ENG-05": [
+      "BASELINE:Q28",
+      "BASELINE:Q44",
+      "BASELINE:Q50",
+      "BASELINE:Q58",
+      "DR-002:DR2-D07"
+    ],
+    "ENG-06": [
+      "BASELINE:Q11",
+      "BASELINE:Q47",
+      "BASELINE:Q54",
+      "BASELINE:Q61",
+      "POST-V2:Q64"
+    ],
+    "ENG-07": [
+      "BASELINE:Q07",
+      "BASELINE:Q08",
+      "BASELINE:Q47",
+      "BASELINE:Q48",
+      "DR-001:DR-Q26",
+      "DR-002:DR2-D05"
+    ],
+    "ENG-08": [
+      "BASELINE:Q05",
+      "BASELINE:Q18",
+      "BASELINE:Q25",
+      "BASELINE:Q26",
+      "BASELINE:Q51",
+      "POST-V2:Q67",
+      "DR-002:DR2-D04",
+      "DR-002:DR2-D08"
+    ],
+    "ENG-09": [
+      "BASELINE:Q26",
+      "BASELINE:Q34",
+      "BASELINE:Q35",
+      "BASELINE:Q48",
+      "BASELINE:Q57",
+      "DR-002:DR2-D02",
+      "DR-002:DR2-D06"
+    ],
+    "ENG-10": [
+      "BASELINE:Q32",
+      "BASELINE:Q33",
+      "BASELINE:Q37",
+      "BASELINE:Q49",
+      "BASELINE:Q61",
+      "POST-V2:Q65",
+      "DR-002:DR2-D03"
+    ],
+    "ENG-11": [
+      "BASELINE:Q04",
+      "BASELINE:Q19",
+      "BASELINE:Q20",
+      "BASELINE:Q42",
+      "BASELINE:Q51",
+      "POST-V2:Q68"
+    ],
+    "ENG-12": [
+      "BASELINE:Q28",
+      "BASELINE:Q29",
+      "BASELINE:Q63",
+      "DR-001:DR-Q28",
+      "DR-001:DR-Q29",
+      "DR-001:DR-Q30",
+      "DR-001:DR-Q31",
+      "DR-001:DR-Q32"
+    ],
+    "ENG-13": [
+      "BASELINE:Q40",
+      "BASELINE:Q59",
+      "BASELINE:Q60",
+      "DR-001:DR-Q25",
+      "DR-001:DR-Q37"
+    ],
+    "ENG-14": [
+      "BASELINE:Q44",
+      "BASELINE:Q50",
+      "BASELINE:Q53",
+      "BASELINE:Q59",
+      "DR-001:DR-Q26",
+      "DR-002:DR2-D05",
+      "DR-002:DR2-D07"
+    ],
+    "AUTH-05": [
+      "BASELINE:Q43",
+      "BASELINE:Q57",
+      "DR-002:DR2-D02",
+      "DR-002:DR2-D03",
+      "DR-002:DR2-D06"
+    ],
+    "AUTH-06": [
+      "BASELINE:Q03",
+      "BASELINE:Q09",
+      "BASELINE:Q10",
+      "BASELINE:Q46",
+      "BASELINE:Q56",
+      "BASELINE:Q62",
+      "POST-V2:Q66",
+      "DR-001:DR-Q16",
+      "DR-001:DR-S01",
+      "DR-002:DR2-D01",
+      "DR-002:DR2-D03"
+    ],
+    "ORG-10": [
+      "BASELINE:Q21",
+      "BASELINE:Q36",
+      "DR-001:DR-Q42",
+      "DR-001:DR-Q44",
+      "DR-001:DR-Q45",
+      "DR-002:DR2-D04",
+      "DR-002:DR2-D08"
+    ],
+    "ORG-11": [
+      "BASELINE:Q05",
+      "BASELINE:Q13",
+      "POST-V2:Q67",
+      "DR-001:DR-Q35",
+      "DR-001:DR-Q36",
+      "DR-001:DR-Q38",
+      "DR-002:DR2-D04"
+    ],
+    "CAP-04": [
+      "BASELINE:Q28",
+      "BASELINE:Q44",
+      "BASELINE:Q50",
+      "BASELINE:Q53",
+      "DR-001:DR-Q23",
+      "DR-001:DR-Q24",
+      "DR-002:DR2-D05",
+      "DR-002:DR2-D07"
+    ],
+    "CAP-05": [
+      "BASELINE:Q44",
+      "BASELINE:Q48",
+      "BASELINE:Q50",
+      "BASELINE:Q54",
+      "BASELINE:Q61",
+      "DR-001:DR-Q26",
+      "DR-002:DR2-D05",
+      "DR-002:DR2-D07"
+    ],
+    "ENG-15": [
+      "BASELINE:Q40",
+      "BASELINE:Q60",
+      "POST-V2:Q65",
+      "POST-V2:Q66",
+      "DR-002:DR2-D01",
+      "DR-002:DR2-D03",
+      "DR-002:DR2-D05",
+      "DR-002:DR2-D06",
+      "DR-002:DR2-D07"
+    ]
+  }
+}
